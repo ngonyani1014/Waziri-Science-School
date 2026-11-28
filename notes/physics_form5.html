@@ -1,1 +1,2337 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Physics Form 5 Notes </title>
+    <link rel="stylesheet" href="physics_form2.css">
+</head>
+<body>
+<div class="notes-container">
+    <div class="topic-header">
+        <h2>TOPIC-07: OSCILLATIONS AND WAVES</h2>
+        <h3>7.1 Simple Harmonic Motion</h3>
+    </div>
+ <h4>Concept of Vibrations</h4>
+    <p>Vibrations are mechanical oscillations in dynamic systems that repeat within a time period and can carry energy. They are characterized by repeated back-and-forth motion at regular frequencies, amplitudes, and accelerations. The design of string instruments such as guitars is based on strings vibrating at a certain frequency. As the string vibrates, it possesses both kinetic and potential energy.</p>
+    <p>These energies are continually being exchanged within the system of the vibrating string:</p>
+    <ul>
+        <li>At the instant of <strong>maximum displacement</strong> (far from equilibrium), the <strong>potential energy is maximum</strong> while kinetic energy is minimum.</li>
+        <li>Conversely, at the instant the string passes through its <strong>equilibrium position</strong>, the <strong>kinetic energy is maximum</strong> and potential energy is minimum.</li>
+    </ul>
+
+    <p>An example of vibration is the sound vibrations from a human voice that transfer energy from one person's vocal cord to another person's ear drum by repeated vibrations of air molecules.</p>
+
+     <h4>Simple Harmonic Motion</h4>
+    <p>Simple harmonic motion (SHM) is a special case of periodic motion. It occurs in mechanical systems when the force acting on an object is proportional to the displacement of the object relative to the equilibrium position. The force is always directed towards the equilibrium position.</p>
+
+    <p>SHM forms a basic building block for more complicated periodic motion and provides a basis for understanding mechanical waves essential for explaining phenomena in nature and man-made structures (e.g., bridges and tall buildings).</p>
+
+        <h4>The Spring-Mass Model</h4>
+    <p>As a model of simple harmonic motion, consider a block of mass \(m\) attached to the end of a spring, with the block free to move on a horizontal frictionless surface (Figure 7.1).</p>
+
+    <!-- Placeholder for Figure 7.1 -->
+    <img src="fig7_1.png" alt="Figure 7.1: A block of mass m attached to a spring" class="note-image">
+
+    <p>When the spring is neither compressed nor stretched, the block is at the <strong>equilibrium position</strong>, that is, \(x = 0\). When the block is displaced to a position \(x\) (stretched or compressed), the spring exerts on the block a force \(F_s\), that is proportional to the displacement and is given by Hooke's law:</p>
+
+    <div class="formula-box">
+        \[
+F_s = -kx
+\]
+    </div>
+
+    <p>This force is called a <strong>restoring force</strong> because it is directed towards the equilibrium position, hence opposing the displacement from equilibrium.</p>
+
+    <p>Applying Newton's second law, \(\sum F_x = ma_x\), to the motion of the block, the net restoring force in the direction of \(x\) will be \(-kx = ma_x\), thus:</p>
+
+    <div class="formula-box">
+        \[
+a_x = -\frac{k}{m}x
+\]
+    </div>
+
+    <p>This implies that the acceleration is proportional to the displacement of the block, and its direction is opposite to the direction of the displacement from equilibrium.</p>
+
+    <div class="law-quote">
+        Any system that behaves in this manner is said to exhibit simple harmonic motion. An object moves with simple harmonic motion whenever its acceleration is proportional to its displacement and is always directed towards the equilibrium position.
+    </div>
+   
+    <img src="fig7_1.png" alt="Figure 7.1: A block of mass m attached to a spring" class="note-image">
+
+    <p>Applying Newton's second law, \(\sum F_x = ma_x\) to the motion of the block, the net restoring force in the direction of \(x\) will be \(-kx = ma_x\), thus \(a_x = -\frac{k}{m}x\).</p>
+    
+    <p>This implies that the acceleration is proportional to the displacement of the block, and its direction is opposite to the direction of the displacement from equilibrium.</p>
+    <h4>Sinusoidal representation of SHM</h4>
+    <p>A sinusoidal expression for simple harmonic motion can be derived by considering the motion of an object moving uniformly in a circle. There is nothing actually moving in a circle when a spring oscillates linearly, but it is the mathematical similarity that finds it useful.</p>
+
+    <p>Consider a small object of mass \(m\) revolving counterclockwise in a circle of radius \(A\), with constant speed \(v\) on a table (Figure 7.2).</p>
+
+    <img src="fig7_2.png" alt="Figure 7.2: View of circular motion from (a) above and (b) sideways" class="note-image">
+
+    <p>As viewed from above, the motion is circular in the x-y plane. But a person who looks at the motion from the edge of the table sees an oscillatory motion back and forth, and this one-dimensional motion corresponds precisely to simple harmonic motion. What the person sees, is the projection of the circular motion onto the x-axis (Figure 7.2 (b)). The position of an object undergoing simple harmonic motion as a function of time can be found using the reference circle. From (Figure 7.2 (a)), it can be seen that, \(\cos\theta = \frac{x}{A}\), so the projection of the object's position on the x-axis is \(x = A\cos\theta\).</p>
+
+    <p>The object in the reference circle (Figure 7.2) is rotating with uniform angular velocity \(\omega\). This can then be written as \(\theta = \omega t\) where \(\theta\) is in radians. Thus, \(x = A\cos\omega t\). Furthermore, since the angular velocity (specified in radians per second) can be written as \(\omega = 2\pi f\), where \(f\) is the frequency, then, \(x = A\cos(2\pi f)t\). Because the cosine function varies between 1 and -1, x-component equation shows that \(x\) varies between \(A\) and \(-A\). If a pen is attached to a vibrating object as a sheet of paper is moved at a steady rate beneath it, a sinusoidal curve will be drawn. This curve accurately follows the cosine (sinusoidal) function. Figure 7.3 demonstrates how an oscillating mass models sinusoidal wavelike signal.</p>
+
+    <img src="fig7_3.png" alt="Figure 7.3: A pen attached to an oscillating object of mass m" class="note-image">
+
+    <div class="example-box">
+        <h4>Example 7.1</h4>
+        <p>Which of the following forces would cause an object to move in simple harmonic motion?</p>
+        <p>(a) \(F = -0.5x^2\)</p>
+        <p>(b) \(F = -2.5y\)</p>
+        <p>(c) \(F = 9.8x\)</p>
+        <p>(d) \(F = -5\theta\)</p>
+        
+        <p><strong>Solution</strong></p>
+        <p>Both (b) and (d) will give simple harmonic motion because they give force which is proportional to displacement, and minus sign indicates acceleration towards the centre. (a) does not produce SHM since its motion is not proportional to displacement. Similarly, (c) does not produce SHM since its motion is not towards the centre.</p>
+    </div>
+        <h4>7.1.2 Equations of Simple Harmonic Motion</h4>
+
+    <p>To explore further sinusoidal characteristics of simple harmonic motion, Figure 7.4 will be used to establish its displacement, period, velocity, and acceleration. This figure is a combination of ideas presented in Figure 7.2 and 7.3.</p>
+
+    <img src="fig7_4.png" alt="Figure 7.4: Relationship between SHM and circular motion" class="note-image">
+
+    <h4>(a) Displacement</h4>
+    <p>This is the linear distance of the particle from the equilibrium position of the motion i.e., distance ON (Figure 7.4). It is given by, \(y = A\sin\theta\), but \(\theta = \omega t\)</p>
+    
+    <div class="formula-box">
+        \[
+y = A\sin\omega t \quad (7.1)
+\]
+    </div>
+
+    <p>The displacement time curve is shown in Figure 7.5.</p>
+
+    <img src="fig7_5.png" alt="Figure 7.5: Displacement-time curve" class="note-image">
+
+    <h4>(b) Period</h4>
+    <p>The period \(T\), is the time taken by an oscillating object to complete one oscillation or cycle (Figure 7.5).</p>
+    
+    <div class="formula-box">
+        \[
+T = \frac{\text{circumference of a cycle}}{\text{speed}}
+\]
+        \[
+T = \frac{2\pi r}{v}
+\]
+    </div>
+
+    <p>Since \(v = \omega r\), therefore, \(T = \frac{2\pi}{\omega}\).</p>
+
+    <h4>(c) Linear velocity</h4>
+    <p>Velocity is the rate of change of displacement, that is, \(v = \frac{dy}{dt}\), but \(y = A\sin\omega t\)</p>
+    
+    <div class="formula-box">
+        \[
+\frac{dy}{dt} = A\omega\cos\omega t. \text{ Thus,}
+\]
+        \[
+v = A\omega\cos\omega t \quad (7.2)
+\]
+    </div>
+
+    <p>Alternatively, squaring both sides of equations (7.1) and (7.2) gives,</p>
+    
+    <div class="formula-box">
+        \[
+y^2 = A^2\sin^2\omega t \quad (7.3)
+\]
+        \[
+v^2 = A^2\omega^2\cos^2\omega t \quad (7.4)
+\]
+    </div>
+
+    <p>Multiplying equation (7.3) by \(\omega^2\), and adding equations (7.3) and (7.4) then solving for \(v\) gives,</p>
+
+    <div class="formula-box">
+        \[
+v = \pm\omega\sqrt{A^2 - y^2} \quad (7.5)
+\]
+    </div>
+
+    <p>The velocity time graph is shown in Figure 7.6.</p>
+
+    <img src="fig7_6.png" alt="Figure 7.6: (a) Velocity-time curve against time and, (b) Velocity-displacement curve" class="note-image">
+
+    <div class="example-box">
+        <h4>Example 7.2</h4>
+        <p>A particle executing simple harmonic motion has a period of 4 seconds and an amplitude of 2 cm. Find: (a) Maximum velocity; and (b) Velocity at half way of its maximum displacement.</p>
+        
+        <p><strong>Solution</strong></p>
+        <p>(a) Using the relation \(v = \omega\sqrt{A^2 - y^2}\), maximum velocity is obtained when \(y = 0\), hence \(v_{max} = \omega A = \frac{2\pi}{T} \times A\),</p>
+        <div class="formula-box">
+            \[
+v_{max} = \frac{2\pi}{4s} \times 2 \times 10^{-2}\text{ m} = 3.14 \times 10^{-2}\text{ ms}^{-1}
+\]
+        </div>
+        
+        <p>(b) The velocity of the particle when \(y = \frac{A}{2}\) is given by \(v = \frac{2\pi}{T}\sqrt{A^2 - \left(\frac{1}{2}A\right)^2}\)</p>
+        <div class="formula-box">
+            \[
+v = \frac{2\pi}{4s}\sqrt{(0.02\text{ m})^2 - \left(\frac{1}{2} \times 0.02\text{ m}\right)^2}
+\]
+        </div>
+        <p>Hence, \(v = 2.72 \times 10^{-2}\text{ ms}^{-1}\).</p>
+        <p>Therefore, the maximum velocity is \(3.14 \times 10^{-2}\text{ ms}^{-1}\) and velocity at a position half way is \(2.72 \times 10^{-2}\text{ ms}^{-1}\).</p>
+    </div>
+
+    <h4>(d) Acceleration</h4>
+    <p>Acceleration is defined as the time rate of change of velocity, i.e., \(a = \frac{dv}{dt}\).</p>
+    
+    <p>Thus, \(a = \frac{d}{dt}(A\omega\cos\omega t)\),</p>
+    
+    <div class="formula-box">
+        \[
+a = -\omega^2(A\sin\omega t)
+\]
+        \[
+a = -\omega^2y \quad (7.6)
+\]
+    </div>
+
+    <p>If the angular speed \(\omega\) is constant, then acceleration of a body performing SHM varies linearly with displacement, \(y\) (Figure 7.7 (b)). Thus, SHM can be defined as a to-and-fro motion of an object about an equilibrium position whose acceleration is directly proportional to the displacement.</p>
+
+    <img src="fig7_7.png" alt="Figure 7.7: Variation of (a) acceleration with time, and (b) acceleration with displacement" class="note-image">
+
+    <div class="example-box">
+        <h4>Example 7.3</h4>
+        <p>Calculate the period for a particle executing simple harmonic motion with acceleration of \(16\text{ cms}^{-2}\) at a distance of \(4\text{ cm}\) from the equilibrium position.</p>
+        <p><strong>Solution</strong></p>
+        <p>Using the relation \(a = -\omega^2y\)</p>
+        <div class="formula-box">
+            \[
+|a| = \left|\left(\frac{2\pi}{T}\right)^2 y\right|, \text{ hence } T = 2\pi\sqrt{\frac{y}{a}}
+\]
+        </div>
+        <p>Substituting values of \(a = 16\text{ cms}^{-2}\) and \(y = 4\text{ cm}\) gives \(T = 3.14\text{ s}\)</p>
+        <p>Therefore, the period of oscillation of the particle is \(3.14\text{ s}\).</p>
+    </div>
+
+    <div class="example-box">
+        <h4>Example 7.4</h4>
+        <p>The velocity of a particle executing simple harmonic motion is \(16\text{ cms}^{-1}\) at a distance of \(8\text{ cm}\) and \(8\text{ cms}^{-1}\) at a distance \(12\text{ cm}\) from mean position. Determine the amplitude of the motion.</p>
+        <p><strong>Solution</strong></p>
+        <p>Using the relation \(v = \omega\sqrt{A^2 - y^2}\)</p>
+        <div class="formula-box">
+            \[
+16\text{ cms}^{-1} = \omega\sqrt{A^2 - (8\text{ cm})^2} \quad (i)
+\]
+            \[
+8\text{ cms}^{-1} = \omega\sqrt{A^2 - (12\text{ cm})^2} \quad (ii)
+\]
+        </div>
+        <p>Dividing equation (i) by (ii) gives, \(A = \pm 13.06\text{ cm}\)</p>
+        <p>Hence, the amplitude of the system is \(\pm 13.06\text{ cm}\).</p>
+    </div>
+        <h4>7.1.3 Examples of Simple Harmonic Motion</h4>
+
+    <p>Simple harmonic motion can be well explained using various examples including: vertical oscillations of a loaded helical spring, oscillations of a liquid in a U-tube, simple pendulum, and floating of loaded test tube.</p>
+
+    <h4>(a) Vertical oscillations of a loaded helical spring</h4>
+    <p>Consider a massless helical spring suspended vertically as in Figure 7.8 (a). When a mass \(m\) is attached on it, the spring stretches to point O (Figure 7.8 (b)). Suppose the system is stretched to a further displacement y and then released (Figure 7.8 (c)). The resulting vertical oscillation is approximately simple harmonic motion.</p>
+
+    <img src="fig7_8.png" alt="Figure 7.8: Suspended helical spring with mass m" class="note-image">
+
+    <p>If the system is in equilibrium, then net vertical force is zero. That is, \(T_1 = mg\), where \(T_1\) is the tension in the spring given by Hooke's law as \(T_1 = -ke\), where \(e\) is the extension.</p>
+    
+    <p>Therefore,</p>
+    <div class="formula-box">
+        \[
+-ke = mg, \quad (7.7)
+\]
+    </div>
+    <p>where \(k\) is spring constant or force constant.</p>
+
+    <p>Vertical forces in Figure 7.8 (c) when the mass is displaced downwards by the length y is given by;</p>
+    
+    <div class="formula-box">
+        \[
+\sum F_y = T_2 - mg \quad (7.8)
+\]
+    </div>
+    <p>where \(T_2 = -k(e + y)\)</p>
+
+    <p>\(\sum F_y\) is called restoring force since it is directed opposite to displacement \(y\) and towards the equilibrium position (point D). It is responsible in bringing the system back to the equilibrium. Since \(\sum F_y\) is a net force, it can be written as,</p>
+
+    <div class="formula-box">
+        \[
+\sum F_y = ma \quad (7.9)
+\]
+    </div>
+
+    <p>Equating equations (7.8) and (7.9), gives, \(ma = -mg - ke - ky\), but \(mg = -ke\)</p>
+    
+    <div class="formula-box">
+        \[
+a = -\frac{k}{m}y \quad (7.10)
+\]
+    </div>
+
+    <p>Since \(k\) and \(m\) are constants, then \(a \propto -y\). Hence a loaded helical spring executes simple harmonic motion. Comparing equations (7.6) with (7.10) gives,</p>
+
+    <div class="formula-box">
+        \[
+\omega^2 = \frac{k}{m} \quad (7.11)
+\]
+    </div>
+
+    <p>The period of oscillation \(T\) is obtained from equation (7.11). Since \(\omega = \frac{2\pi}{T}; T = \frac{2\pi}{\omega}\)</p>
+    
+    <p>Therefore,</p>
+    <div class="formula-box">
+        \[
+T = 2\pi\sqrt{\frac{m}{k}} \quad (7.12)
+\]
+    </div>
+    <p>also, \(ke = mg; \frac{e}{g} = \frac{m}{k}\)</p>
+    
+    <p>Therefore,</p>
+    <div class="formula-box">
+        \[
+T = 2\pi\sqrt{\frac{e}{g}} \quad (7.13)
+\]
+    </div>
+
+    <p>In practical situations, usually two or more springs are connected either in series or in parallel to each other.</p>
+
+    <div class="example-box">
+        <h4>Example 7.5</h4>
+        <p>A \(3.0\text{ kg}\) ball is attached to a spring of negligible mass and with a spring constant \(k = 40\text{ Nm}^{-1}\). The ball is displaced \(0.10\text{ m}\) from equilibrium and then released. What is the maximum speed of the ball as it undergoes simple harmonic motion?</p>
+        <p><strong>Solution</strong></p>
+        <p>Maximum speed occurs at equilibrium, when \(y = 0\), that is \(v_{max} = \omega A\)</p>
+        <p>But \(\omega = \sqrt{\frac{k}{m}}, v_{max} = \left(\sqrt{\frac{k}{m}}\right)A\),</p>
+        <div class="formula-box">
+            \[
+v_{max} = \sqrt{\frac{40\text{ Nm}^{-1}}{3\text{ kg}}} \times 0.1\text{ m} = 0.37\text{ ms}^{-1}
+\]
+        </div>
+        <p>Therefore, the maximum speed is \(0.37\text{ ms}^{-1}\).</p>
+    </div>
+
+    <p>Consider two springs of force constants \(k_1\) and \(k_2\) respectively, arranged in series and a force \(F\) is applied at a free end of lower spring as shown in Figure 7.9.</p>
+
+    <img src="fig7_9.png" alt="Figure 7.9: Springs connected in series" class="note-image">
+
+    <p>At equilibrium, \(F\) produces different extensions \(e_1\) and \(e_2\) on the springs of \(k_1\) and \(k_2\), respectively. If \(e_T\) is the total extension, then, \(e_T = e_1 + e_2\).</p>
+    <p>But from Hooke's law,</p>
+    <div class="formula-box">
+        \[
+e = -\frac{F}{k} = \frac{F}{k_T} = \frac{F}{k_1} + \frac{F}{k_2}
+\]
+    </div>
+    <p>Dividing both sides by \(F\) gives,</p>
+    <div class="formula-box">
+        \[
+\frac{1}{k_T} = \frac{1}{k_1} + \frac{1}{k_2}
+\]
+    </div>
+    <p>Generally, for \(n\) springs connected in series</p>
+    <div class="formula-box">
+        \[
+\frac{1}{k_T} = \frac{1}{k_1} + \frac{1}{k_2} + \dots + \frac{1}{k_n}
+\]
+    </div>
+    <p>For identical springs \(k_1 = k_2 = k\), then,</p>
+    <div class="formula-box">
+        \[
+\frac{1}{k_T} = \frac{n}{k} \text{ or } k_T = \frac{k}{n}
+\]
+    </div>
+
+    <p>In parallel connections (Figure 7.10), the same extension is produced in both springs, but the force in the springs is different.</p>
+
+    <img src="fig7_10.png" alt="Figure 7.10: Springs connected in parallel" class="note-image">
+
+    <p>Then, \(F = F_1 + F_2, k_Te = k_1e + k_2e\). For \(n\) springs connected in parallel,</p>
+    <div class="formula-box">
+        \[
+k_Te = k_1e + k_2e + \dots + k_ne
+\]
+        \[
+= e\sum_{i=1}^{n} k_i
+\]
+    </div>
+    <p>For \(n\) identical springs,</p>
+    <div class="formula-box">
+        \[
+\sum_{i=1}^{n} k_i = k_T = nk
+\]
+    </div>
+
+    <div class="example-box">
+        <h4>Example 7.6</h4>
+        <p>A car with a mass of \(1300\text{ kg}\) is constructed so that its frame is supported by four springs. Each spring has a force constant of \(20000\text{ Nm}^{-1}\). If two people riding in the car have a combined mass of \(160\text{ kg}\), find the frequency of vibration of the car after it is driven over a pothole in the road.</p>
+        <p><strong>Solution</strong></p>
+        <p>To analyze the problem, we first need to consider the effective spring constant of the four springs combined. For a given extension \(e\) of the springs, the combined force on the car is the sum of the forces from the individual springs:</p>
+        <p>\(F = \sum(-ke) = -(\sum k)e\), where \(e\) has been factored from the sum because it is the same for all four springs.</p>
+        <p>The effective spring constant for the combined stream = \(k_{eff} = (\sum k)\)</p>
+        <p>Frequency, \(f = \frac{1}{2\pi}\sqrt{\frac{k_{eff}}{m}}\), where \(m\) is mass of the car plus people.</p>
+        <div class="formula-box">
+            \[
+f = \frac{1}{2\pi}\sqrt{\frac{4 \times 20000\text{ N/m}}{1460\text{ kg}}} = 1.18\text{ Hz}
+\]
+        </div>
+        <p>Therefore, the frequency of vibration of the car is, \(f = 1.18\text{ Hz}\).</p>
+    </div>
+
+    <h4>(b) Oscillation of liquid in a U-tube</h4>
+    <p>Consider a liquid of density \(\rho\) in a U-tube at equilibrium as shown in Figure 3.24 (a). If the liquid on one side of the U-tube is depressed by blowing gently down as in Figure 7.11 (b) and released, the liquid will oscillate for a short time about the respective initial position O before finally coming to rest.</p>
+
+    <img src="fig7_11.png" alt="Figure 7.11: Liquid in a U-tube" class="note-image">
+
+    <p>At some instant, suppose that the level of the liquid on the left side tube (Figure 7.11 (b)) is at D, a height y above its original (undisturbed) position O. The level B of the liquid on the other arm is then at a depth y below its original position O. So, the excess pressure on the whole liquid is \(2y\rho g\). This excess pressure will exert a force \(F\) on the liquid in the tube and restores equilibrium at O;</p>
+    
+    <p>\(F = -2y\rho gA\) where \(A\) is the cross-section area of the tube. Since \(F = ma\),</p>
+    
+    <div class="formula-box">
+        \[
+a = \frac{-2y\rho gA}{m}
+\]
+    </div>
+    
+    <p>The mass \(m\) of the liquid is given by, \(m = \rho \times A \times 2h\), thus, \(a = \frac{-2\rho Ag}{2\rho Ah}y\).</p>
+    
+    <p>It follows that,</p>
+    <div class="formula-box">
+        \[
+a = -\left(\frac{g}{h}\right)y \quad (7.14)
+\]
+    </div>
+
+    <div class="law-quote">
+        Note that, acceleration '\(a\)' is directly proportional to displacement '\(y\)', then, the oscillations are simple harmonic.
+    </div>
+
+    <p>Comparing equations (7.14) with (7.6) gives,</p>
+    <div class="formula-box">
+        \[
+\omega^2 = \frac{g}{h}, \text{ but } \omega = \frac{2\pi}{T}, \text{ then,}
+\]
+        \[
+T = 2\pi\sqrt{\frac{h}{g}} \quad (7.15)
+\]
+    </div>
+    <p>where \(T\) is the period of oscillation of a liquid in a U-tube.</p>
+
+    <h4>(c) Oscillations of a simple pendulum</h4>
+    <p>A simple pendulum consists of a thread of length \(l\) and a bob of a mass \(m\) attached at its end, leaving the free end of a string attached to a fixed-support as shown in Figure 7.12.</p>
+
+    <img src="fig7_12.png" alt="Figure 7.12: The simple pendulum" class="note-image">
+
+    <p>There are two forces which act on the bob, the weight \(mg\) and the tension \(T\) in the string.</p>
+    <p>Resolving the force \(mg\) along the tangent and along the thread:</p>
+    <p>Along the tangent, \(F = mg\sin\theta\), and along the thread, \(F = mg\cos\theta\). Since the force, \(F = -mg\sin\theta\) tends to take the bob towards an equilibrium position, then this should be the restoring force. Thus, \(a = -g\sin\theta\) where, \(F = ma\).</p>
+    <p>Suppose the bob moving from Q to O accelerates with an acceleration equal to \(a = -g\sin\theta\). For strictly SHM, the setting of oscillating body has to be at small angle, whereby, for small angle \(\sin\theta \approx \theta\). Thus, \(a = -g\theta\). For small oscillations, from arc length, \(\frac{x}{l} = \theta\), this results into \(a = -\frac{g}{l}x\). Hence, from equation (7.6) \(a = -\omega^2x\), then, \(\omega^2 = \frac{g}{l}\)</p>
+    
+    <p>but, \(T = \frac{2\pi}{\omega} = 2\pi\sqrt{\frac{l}{g}}\). Therefore, the period of oscillation of a simple pendulum is</p>
+    <div class="formula-box">
+        \[
+T = 2\pi\sqrt{\frac{l}{g}}.
+\]
+    </div>
+
+    <h4>(d) Floating of loaded test tube</h4>
+    <p>Consider a loaded test tube of total mass \(m\) floating in a liquid of density \(\rho\) (Figure 7.13)</p>
+
+    <img src="fig7_13.png" alt="Figure 7.13: Loaded test tube floating in a liquid" class="note-image">
+
+    <p>When a loaded test tube is placed in the liquid, it is submerged a distance \(h\) below water level. When the tube is slightly pushed down and released (Figure 7.13 (b)), it will oscillate up and down.</p>
+    
+    <p>The restoring force \((F)\) is equal to excess upthrust \((F_{up})\) due to height \(y\) where \(F = ma\) and \(F_{up} = -\rho Ayg\). Hence,</p>
+    
+    <div class="formula-box">
+        \[
+ma = -\rho Ayg \quad (7.16)
+\]
+    </div>
+    <p>but,</p>
+    <div class="formula-box">
+        \[
+m = \rho Ah \quad (7.17)
+\]
+    </div>
+
+    <p>Substituting equation (7.17) into (7.16) gives \(a = -\frac{g}{h}y\), which implies that, \(a \propto -y\).</p>
+    <p>Hence, it is a simple harmonic motion with a period \(T = 2\pi\sqrt{\frac{h}{g}}\).</p>
+        <h4>7.1.4 Energy Changes in Simple Harmonic Motion</h4>
+    <p>When a body oscillates in simple harmonic motion, its energy is constantly changing between potential energy and kinetic energy. But the total energy is always constant according to the law of conservation of mechanical energy.</p>
+
+    <p>Consider a particle of mass \(m\) executing simple harmonic motion with an amplitude A and constant angular velocity \(\omega\). If \(x\) is its displacement at a time \(t\), then the magnitude of restoring force \(F\) is \(F = -m\omega^2x\). Suppose the particle undergoes a further displacement \(dx\), a small amount of work \(dW\) is done against the restoring force. This work is equal to the change in potential energy \(\Delta U\) of the oscillator given by \(\Delta U = -Fdx\). Thus, \(dW = m\omega^2xdx\).</p>
+
+    <p>The total work done for the displacement \(x\) is \(\int_0^w dW = \int_0^x m\omega^2xdx\), \(W = \frac{1}{2}m\omega^2x^2\)</p>
+    <p>But, \(\omega^2 = \frac{k}{m}\), thus, \(W = \frac{1}{2}kx^2\)</p>
+    <p>Therefore, the potential energy</p>
+    <div class="formula-box">
+        \[
+U = \frac{1}{2}kx^2 \quad (7.18)
+\]
+    </div>
+    <p>The kinetic energy is given by the relation \(K = \frac{1}{2}mv^2\), where \(v\) is the velocity when its displacement is \(x\). Then, from equation (7.5), the kinetic energy can be expressed as,</p>
+    <div class="formula-box">
+        \[
+K = \frac{1}{2}m\omega^2(A^2 - x^2) \quad (7.19)
+\]
+    </div>
+
+    <p>The total energy \(E_T\) of the particle at any point is the sum of kinetic energy and potential energy.</p>
+    <div class="formula-box">
+        \[
+E_T = \frac{1}{2}m\omega^2(A^2 - x^2) + \frac{1}{2}m\omega^2x^2
+\]
+        \[
+= \frac{1}{2}m\omega^2A^2
+\]
+    </div>
+
+    <p>Therefore, the total energy of a particle executing SHM is always constant. The variations of total energy between potential energy and kinetic energy with displacement or with time are shown in Figure 7.14.</p>
+
+    <img src="fig7_14.png" alt="Figure 7.14: Energy variation in SHM" class="note-image">
+
+    <p>The periodic functions (sine or cosine) in Figure 7.14(a) reflect the kinetic and potential energies, and they vary in opposite directions. When the potential energy is 0, the kinetic energy is at its maximum point and vice versa. The total energy is represented by a horizontal straight line directly above the curves at the maximum value of both the kinetic or potential energy. The y axis has no negative values since energy is always positive. From Figure 7.14(b), since displacement is a vector, the graph has both positive and negative x values. At the amplitude locations A, the potential energy is always maximum, and at the equilibrium position (\(x = 0\)), it is zero. This is represented by a 'U' shaped curve. In contrast, the kinetic energy is maximal at the equilibrium position, \(x = 0\), and zero at the amplitude positions A. The total energy is represented by a horizontal straight line above the curves.</p>
+
+    <div class="example-box">
+        <h4>Example 7.7</h4>
+        <p>A particle of mass \(0.25\text{ kg}\) vibrates with a period of \(2.0\text{ seconds}\). If its greatest displacement is \(0.4\text{ m}\), what is its maximum kinetic energy?</p>
+        <p><strong>Solution</strong></p>
+        <p>From \(K = \frac{1}{2}m\omega^2(A^2 - x^2)\),</p>
+        <div class="formula-box">
+            \[
+K_{max} = \frac{1}{2}m\omega^2A^2 \quad (\text{at } x=0)
+\]
+            \[
+K_{max} = \frac{1}{2} \times 0.25\text{ kg} \times \left(\frac{2\pi}{2\text{ s}}\right)^2 \times (0.4\text{ m})^2
+\]
+            \[
+= 0.197\text{ J}
+\]
+        </div>
+        <p>Therefore, the maximum kinetic energy is \(0.197\text{ J}\).</p>
+    </div>
+
+        <h4>7.1.5 Applications of Simple Harmonic Motion</h4>
+
+    <p>Simple harmonic motion plays a role in functioning of different appliances. These include clocks, shock absorbers, musical instruments, gravimeters, and seismometer.</p>
+
+    <h4>Clock</h4>
+    <p>A large pendulum clock or vibrating quartz crystal are in periodic motion in order to ensure that indicated time is accurate. This is due to the fact that the oscillator has a constant period because it is in simple harmonic motion, thus, it keeps time accurately.</p>
+
+    <h4>Car shock absorbers</h4>
+    <p>Springs attached to car wheels as shock absorbers, ensure a smooth car ride on roads with bumps. The absence of shock absorbers will make the car to move up and down when it passes over a bump, thus causing unpleasant condition to passengers. When there are springs in the car, the wheel will rise compressing the spring while the car body remain relatively stationary on the compressed spring after passing over the bump. Since the car executes simple harmonic motion, shock absorbers will push the car back to normal place leaving the passengers in a pleasant ride.</p>
+
+    <h4>Musical instruments</h4>
+    <p>In a string instrument, for example violin and guitar, plucking the string provides the force required to make the spring oscillate and produce sound. The vibration produced in the string causes the air column to execute SHM which will result into producing a regular sound.</p>
+
+    <h4>Hearing</h4>
+    <p>The ear functions due to SHM phenomena. The sound waves travel through the air and when they arrive at the eardrum, they cause it to vibrate. This signal from the eardrum is sent to the brain for interpretation.</p>
+
+    <h4>Seismometer</h4>
+    <p>Motion of the ground such as that due to seismic waves from earthquake and volcanic eruption is measured by seismometer. A seismometer consists of a pendulum with stylus at its bottom which is connected to a frame. The pendulum executes simple harmonic motion. During earthquake, the stylus draws a pattern on a paper which describes the ground movement. The pattern represents the strength of the earthquake. Also, gravimeter pendulum executes SHM which will enable measurement of local gravity at a given location.</p>
+
+    <div class="example-box">
+        <h4>Example 7.8</h4>
+        <p>A particle oscillating with SHM has a speed of \(v = 8.0\text{ ms}^{-1}\) and an acceleration of \(a = 12\text{ ms}^{-2}\) when it is \(3\text{ m}\) from its equilibrium position. Find: (a) Amplitude of the motion; (b) Maximum velocity; and (c) Maximum acceleration.</p>
+        <p><strong>Solution</strong></p>
+        <p>(a) Given \(a = \omega^2y; \omega^2 = \frac{a}{y}\).</p>
+        <p>Substituting into \(v = \omega\sqrt{A^2 - y^2}\) gives,</p>
+        <div class="formula-box">
+            \[
+v = \sqrt{\frac{a}{y}} \times \sqrt{A^2 - y^2}, \text{ solving for } A,
+\]
+        </div>
+    </div>
+        <h4>7.1.6 Free and Forced Vibrations</h4>
+
+    <p>Mechanical vibrations of a system can be considered as free or forced oscillation depending on the environment in which the system is subjected to.</p>
+
+    <h4>(a) Free oscillations</h4>
+    <p>A system is said to undergo free oscillations when the only external force acting on it is the restoring force. That is, there is no force to dissipate energy and therefore, the oscillation maintains its amplitude (Figure 7.16), thus, total energy remains constant. Therefore, in free oscillation, the system oscillates at its own natural frequency. Such case can be observed in vacuum where there is an absence of external forces except gravity. Free oscillations are sometimes referred to as un-damped oscillations. Free oscillations are ideal; in practice, the energy of a vibrating system is not dissipated to the surroundings over time and the amplitude remains constant.</p>
+
+    <img src="fig7_16.png" alt="Figure 7.16: Free (un-damped) oscillations" class="note-image">
+
+    <h4>(b) Forced oscillations</h4>
+    <p>A system is said to undergo forced oscillation when it is maintained in a state of oscillation by an external periodic force of frequency other than the natural frequency of the system. Therefore, the system oscillates on a particular definite frequency and period. When the frequency of an external agent is nearly or equal to the natural frequency of the oscillating system, there is a sharp rise in the amplitude of oscillation called resonance. Resonance is useful in radio or television tuning, although it can cause annoying oscillating rattle in a car and an annoying boom or buzz of a loudspeaker.</p>
+        <h4>7.1.7 Damped Oscillations</h4>
+    <p>The oscillation whose amplitude of vibration becomes progressively smaller is said to be damped. Damped oscillations can be underdamped, critical-damped, and over-damped oscillations depending on the level of decay of its amplitude of oscillation.</p>
+  <img src="fig7_17.png" alt="Figure 7.17: Damped oscillations" class="note-image">
+    <h4>(a) Under-damped oscillations</h4>
+    <p>This occurs when the oscillating system overshoots (passes) the equilibrium position and oscillates with decreasing amplitude about the equilibrium position (Figure 7.17). A system is said to be under-damped if its coefficient of damping (\(\delta\)) is less than 1, i.e., \(\delta < 1\). A vibrating string of a guitar or oscillation of a swing are good examples of underdamping.</p>
+      <img src="fig7_18.png" alt="Figure 7.17: Under Damped oscillations" class="note-image">
+    <h4>(b) Critically-damped oscillations</h4>
+    <p>This occurs when the oscillating system is brought to equilibrium quickly without oscillating. It provides the quickest approach to zero amplitude for a damped oscillator (Figure 7.17). A system is considered critically damped when its coefficient of damping is equal to 1, i.e., \(\delta = 1\). Coils of electric meters, for example, are critically-damped in such a way that their oscillations return to equilibrium position quickly to make readings of current in a shortest possible time. Similarly, cars have dampers (shock absorber) connected parallel to or through the springs so that the suspension provides critical-damping and therefore, come to rest in the shortest time possible. This provides comfortable ride, otherwise, the car would move up and down for sometime after hitting a bump on a road.</p>
+    <img src="fig7_19.png" alt="Figure 7.17: Critically Damped oscillations" class="note-image">
+    
+    <h4>(c) Over-damped oscillations</h4>
+    <p>This occurs when the oscillating system is brought to equilibrium slowly without oscillating (Figure 7.17). A system is over-damped if its coefficient of damping is greater than 1, i.e., \(\delta > 1\). Swinging doors are fitted with overdamped system to control them not to overshoot the closing position and hurt someone approaching the door.</p>
+    
+    <img src="fig7_20.png" alt="Figure 7.17: Over Damped oscillations" class="note-image">
+        <h4>7.1.8 Velocity of Vibrations of a String</h4>
+    <p>A key property of a vibration is velocity. The expression for the velocity of mechanical vibration (e.g., vibrating string) can be derived using the method of dimensional analysis. Experiments show that the physical quantities that determine the velocity of vibrations on a string are the tension \(T\) in the string and its linear mass density \(\mu\) (also called mass per unit length). Therefore, the velocity \(v\) can be obtained by method of dimensions as follows:</p>
+
+    <div class="formula-box">
+        \[
+v \propto T^a\mu^b
+\]
+        \[
+v = kT^a\mu^b \quad (7.20)
+\]
+    </div>
+    <p>(where \(k\) is a dimensionless constant)</p>
+
+    <p>The dimensions of \(v, T\), and \(\mu\) can be written as, \(LT^{-1}, MLT^{-2}\) and \(ML^{-1}\), respectively.</p>
+
+    <p>Thus, by the method of dimension analysis, equation (7.20) can be written as;</p>
+    <div class="formula-box">
+        \[
+M^0LT^{-1} = M^{a+b}L^{b-T2a} \quad (7.21)
+\]
+    </div>
+
+    <p>Solving for \(a\) and \(b\) you obtain, \(\frac{1}{2}\) and \(-\frac{1}{2}\), respectively.</p>
+    <p>Substituting values of \(a\) and \(b\) into equation (7.20), you obtain,</p>
+    
+    <div class="formula-box">
+        \[
+v = k\sqrt{\frac{T}{\mu}} \quad (7.22)
+\]
+    </div>
+
+    <p>The equation (7.22) shows that the velocity of vibrations is independent of frequency of the vibrations. The velocity of the vibrations is determined by the mechanical properties of the medium. Experimentally, \(k = 1\), then, (7.22) can be written as,</p>
+    
+    <div class="formula-box">
+        \[
+v = \sqrt{\frac{T}{\mu}} \quad (7.23)
+\]
+    </div>
+    
+    <p>Therefore, the velocity of mechanical vibrations is equal to the square root of the tension per linear mass density.</p>
+        <h4>7.1.9 Applications of Mechanical Vibrations</h4>
+    <p>Mechanical vibrations have several applications in various fields of engineering including: design of machines, structures, foundations, engines, turbines, control systems, and musical instruments.</p>
+
+    <p>In musical instruments such as piano or guitar, the forced vibrations of the struck string cause the sound board of a guitar to vibrate at the string frequency, thus increasing the volume of sound of the guitar. In addition, forced vibrations in reed instruments e.g., saxophone causes air columns to vibrate inside the instrument and amplify the sound. Electric signals force speaker cones in loudspeakers to vibrate, thus, setting up air motion (longitudinal waves) which are heard as sound. Forced vibrations can have repercussion on a machine as they can cause it to vibrate in unwanted frequencies causing overheating, undue wear, and misalignment. Usually, rubber mounts are used to damp the vibrations.</p>
+
+    <p>When the natural and forced vibrations match in frequency; resonance occurs, and the amplitude of vibration greatly increases. Resonance is used extensively in electronic circuits for tuning and phase matching. However, resonance can lead to destructions if not managed well. In engines for example, resonance is minimized using harmonic balancers, precision flywheels, and cylinder firing order.</p>
+
+        <h4>Solved problems</h4>
+    <!-- Question 1 -->
+     <div class="example-box">
+        <h4>Question 1</h4>
+    <p><strong>Problem:</strong> Describe an experiment to illustrate the behavior of a simple pendulum performing forced oscillations. Indicate the results you would expect to observe.</p>
+    
+        <h4>Experimental Setup &amp; Procedure (Barton's Pendulum)</h4>
+        <img src="bartons_pendulum.png" alt="Barton's pendulum experimental setup illustrating forced oscillations and resonance" class="note-image">
+        <ol>
+            <li><strong>Apparatus:</strong> A heavy driver pendulum ($X$), several lighter paper-cone pendulums ($A, B, C, D, E$) of varying lengths, a flexible horizontal string or rubber cord, and two retort stands.</li>
+            <li><strong>Setup:</strong> Stretch the flexible horizontal string tightly between two rigid retort stands. Suspend the heavy driver pendulum $X$ of fixed length $L$ from the string. Alongside it, suspend several lighter pendulums ($A, B, C, D, E$) of different lengths, ensuring that one pendulum (say, $C$) has the exact same length $L$ as the driver pendulum $X$.</li>
+            <li><strong>Execution:</strong> Displace the heavy driver pendulum $X$ perpendicular to the horizontal supporting string and release it so that it oscillates freely at its natural frequency.</li>
+        </ol>
+
+        <h4>Expected Observations</h4>
+        <ul>
+            <li>Energy is transferred through the flexible horizontal string, forcing all the lighter pendulums to oscillate at the driving frequency of pendulum $X$.</li>
+            <li>The pendulums with lengths different from $X$ oscillate with relatively small amplitudes and are out of phase with the driver.</li>
+            <li><strong>Resonance:</strong> Pendulum $C$, which has the same length (and therefore the same natural frequency) as the driver pendulum $X$, oscillates with the <strong>maximum amplitude</strong> and lags behind the driver pendulum by a phase difference of $\frac{\pi}{2}$ radians ($90^\circ$).</li>
+        </ul>
+    </div>
+    
+    <!-- Question 2 -->
+    <div class="example-box">
+        <h4>Question 2</h4>
+    <p><strong>Problem:</strong> What are the factors which determine:</p>
+    <ol type="a">
+        <li>the period of free oscillations of a mechanical system?</li>
+        <li>the amplitude of a system performing forced oscillations?</li>
+    </ol>
+        <h4>(a) Factors Determining the Period of Free Oscillations</h4>
+        <p>The period $T$ of a freely oscillating mechanical system depends on the physical properties of the system itself, specifically:</p>
+        <ul>
+            <li><strong>Inertia of the system:</strong> Such as the mass ($m$) of the oscillating body or its moment of inertia ($I$). Greater inertia results in a longer period ($T \propto \sqrt{m}$).</li>
+            <li><strong>Restoring force constant (stiffness):</strong> Such as the spring constant ($k$) for a mass-spring system, or the acceleration due to gravity ($g$) and length ($l$) for a simple pendulum ($T = 2\pi\sqrt{\frac{l}{g}}$). Greater stiffness or restoring force results in a shorter period.</li>
+        </ul>
+
+        <h4>(b) Factors Determining the Amplitude of Forced Oscillations</h4>
+        <ul>
+            <li><strong>Frequency matching (Driving frequency vs. Natural frequency):</strong> The closer the driving frequency ($f$) is to the natural frequency ($f_0$) of the system, the larger the amplitude. Maximum amplitude occurs at resonance ($f = f_0$).</li>
+            <li><strong>Damping in the system:</strong> The degree of resistive forces (such as air resistance or internal friction). Heavy damping significantly reduces the amplitude at all frequencies, whereas light damping allows a very sharp, large peak amplitude at resonance.</li>
+            <li><strong>Amplitude/Magnitude of the driving force:</strong> A stronger periodic external driving force imparts more energy per cycle, resulting in a larger oscillation amplitude.</li>
+        </ul>
+    </div>
+
+    <!-- Question 3 -->
+    <div class="example-box">
+        <h4>Question 3</h4>
+    <p><strong>Problem:</strong> The speed of a vibration is found to depend on tension $T$ in the string, and mass per unit length $\mu$ (linear mass density). Using dimensional analysis, derive the relationship between $v$, $T$, and $\mu$.</p>
+        <h4>Step-by-Step Derivation</h4>
+        <p>Assume the speed $v$ is proportional to $T^a$ and $\mu^b$:</p>
+        <div class="formula-box">
+            $$v = k T^a \mu^b$$
+        </div>
+        <p>where $k$ is a dimensionless proportionality constant.</p>
+
+        <p>Write down the fundamental dimensions ($[M], [L], [T]$) for each physical quantity:</p>
+        <ul>
+            <li>Speed: $[v] = [L T^{-1}]$</li>
+            <li>Tension (Force): $[T] = [M L T^{-2}]$</li>
+            <li>Linear mass density (mass/length): $[\mu] = [M L^{-1}]$</li>
+        </ul>
+
+        <p>Substitute these dimensions into the equation:</p>
+        <div class="formula-box">
+            $$[M^0 L^1 T^{-1}] = [M L T^{-2}]^a [M L^{-1}]^b$$
+            $$[M^0 L^1 T^{-1}] = [M^{a+b} L^{a-b} T^{-2a}]$$
+        </div>
+
+        <p>Equate the exponents of the corresponding dimensions on both sides:</p>
+        <ol>
+            <li>For Time ($T$): $$-2a = -1 \implies a = \frac{1}{2}$$</li>
+            <li>For Mass ($M$): $$a + b = 0 \implies \frac{1}{2} + b = 0 \implies b = -\frac{1}{2}$$</li>
+            <li>Check with Length ($L$): $$a - b = \frac{1}{2} - \left(-\frac{1}{2}\right) = 1 \quad (\text{Matches})$$</li>
+        </ol>
+
+        <p>Substitute the values of $a$ and $b$ back into the original equation:</p>
+        <div class="formula-box">
+            $$v = k T^{\frac{1}{2}} \mu^{-\frac{1}{2}} = k \sqrt{\frac{T}{\mu}}$$
+        </div>
+        <p>Experimentally, the dimensionless constant $k = 1$, giving the final relationship:</p>
+        <div class="formula-box">
+            $$v = \sqrt{\frac{T}{\mu}}$$
+        </div>
+    </div>
+
+    <!-- Question 4 -->
+    <div class="example-box">
+        <h4>Question 4</h4>
+    <p><strong>Problem:</strong> The steel wire of $0.4\text{ m}$ long and mass $3.0\text{ g}$, is stretched with tension of $800\text{ N}$. What is the velocity of vibration produced by this vibration?</p>
+        <h4>Given Data</h4>
+        <ul>
+            <li>Length of wire, $l = 0.4\text{ m}$</li>
+            <li>Mass of wire, $m = 3.0\text{ g} = 3.0 \times 10^{-3}\text{ kg}$</li>
+            <li>Tension, $T = 800\text{ N}$</li>
+        </ul>
+
+        <h4>Calculation</h4>
+        <p><strong>Step 1:</strong> Calculate the mass per unit length ($\mu$):</p>
+        <div class="formula-box">
+            $$\mu = \frac{m}{l} = \frac{3.0 \times 10^{-3}\text{ kg}}{0.4\text{ m}} = 7.5 \times 10^{-3}\text{ kg/m}$$
+        </div>
+
+        <p><strong>Step 2:</strong> Calculate the velocity of vibration ($v$):</p>
+        <div class="formula-box">
+            $$v = \sqrt{\frac{T}{\mu}}$$
+            $$v = \sqrt{\frac{800\text{ N}}{7.5 \times 10^{-3}\text{ kg/m}}}$$
+            $$v = \sqrt{106666.67\text{ m}^2/\text{s}^2}$$
+            $$v \approx 326.6\text{ m/s}$$
+        </div>
+        <p><strong>Answer:</strong> The velocity of the vibration in the steel wire is approximately <strong>$326.6\text{ m/s}$</strong>.</p>
+    </div>
+    
+
+ 
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   </div>
+<div class="notes-container">
+    <!-- Topic Header -->
+    <div class="topic-header">
+        <h2>TOPIC-08: ELECTROSTATICS</h2>
+        <h3>8.1 Electric Field</h3>
+    </div>
+    <p>To visualize how a charge, or collection of charges, influences the region around it, the concept of an electric field is used. The electric field $\vec{E}$ is analogous to the acceleration due to gravity, $g$, which in reality is gravitational field. Hence, electric field is a region around a charged particle or object within which a force would be exerted on other charged particles or objects.</p>
+
+    <p>A charge $Q$ sets up an electric field in the space around it. If another charge $q$ is brought near $Q$, then electric field of $Q$ exerts a force on $q$. It is important to note that, charge is quantized (exist in discrete units) and is obtained from $ne$, where $n$ is number of electrons and $e$ is elementary charge. Therefore, the electric field due to a point charge $Q$ is defined as <em>"the space around the charge in which any other charge experiences an electrostatic force."</em></p>
+
+    <p>The concept of electric field is described by a quantity called electric field intensity. The electric field intensity at a point is the force experienced by a unit test charge placed at that point. In this section, you will deal with different aspects of electric fields, including Coulomb's law, electric field intensity of a point charge, and electric field intensity of simple symmetrical charge distribution.</p>
+        <h4>Coulomb’s Law</h4>
+    <p>Experiments show that charges interact by exerting forces on each other. A general rule called fundamental law of charges states that, <div class="law-quote">"Like charges repel and unlike charges attract."</div></p>
+
+    <p>Charles de Coulomb investigated the interaction forces of charged particles and found out that, <div class="law-quote">"The electrostatic force between two point charges is directly proportional to the product of their magnitudes and inversely proportional to the square of the distance between their centres."</div></p>
+
+    <p>Consider two point charges $Q_1$ and $Q_2$ held at a distance $r$ apart in a medium.</p>
+
+    <img src="Figure_8.1.png" alt="Interactions between point charges" class="note-image">
+
+    <p>From Coulomb’s findings:</p>
+    <div class="formula-box">
+        $$F \propto \frac{Q_1 Q_2}{r^2}$$
+    </div>
+    <div class="formula-box">
+        $$F = k \frac{Q_1 Q_2}{r^2}$$
+    </div>
+
+    <p>where $k$ is a constant of proportionality called electrostatic force constant whose numerical value depends on the nature of medium into which the charges are placed. Its value and SI unit is approximately $9.0 \times 10^9 \, \text{Nm}^2\text{C}^{-2}$ in a free space or a vacuum, and the constant $k$ is given by:</p>
+    
+    <div class="formula-box">
+        $$k = \frac{1}{4\pi\varepsilon_0}$$
+    </div>
+
+    <p>where $\varepsilon_0$ is another constant called permittivity of free space with a value of $8.854 \times 10^{-12} \, \text{C}^2\text{N}^{-1}\text{m}^{-2}$. Therefore, Coulomb’s Law can now be written as:</p>
+
+    <div class="formula-box">
+        $$F = \frac{Q_1 Q_2}{4\pi\varepsilon_0 r^2}$$
+    </div>
+
+    <p>For a non-free space material, we have relative permittivity given by:</p>
+    <div class="formula-box">
+        $$\text{Relative permittivity } (\varepsilon_r) = \frac{\text{permittivity of material } (\varepsilon)}{\text{permittivity of free space } (\varepsilon_0)}$$
+    </div>
+
+    <h4>Vector form of Coulomb’s Law</h4>
+    <p>Consider Figure 8.1. Let $\vec{F}_{21}$ be force on $Q_2$ due to $Q_1$, $\vec{F}_{12}$ be force on $Q_1$ due to $Q_2$, and $\hat{r}$ be unit vector pointing from $Q_1$ to $Q_2$. According to Coulomb’s law,</p>
+
+    <div class="formula-box">
+        $$\vec{F} = k \frac{Q_1 Q_2}{r^2} \hat{r}$$
+    </div>
+
+    <p>where $\hat{r} = \frac{\vec{r}}{r}$. Therefore, equation (8.3) becomes $\vec{F} = k \frac{Q_1 Q_2}{r^3} \vec{r}$, i.e., force $\vec{F}_{12} = -\vec{F}_{21} = \vec{F}$.</p>
+
+    <p>Experiments show that when two (or more) charges exert forces simultaneously on another point charge, the total force acting on that charge is the vector sum of the forces that the two (or more) charges would exert individually. This property is called the <strong>superposition principle</strong>. The net force acting on one point charge due to a number of interacting charges is given as:</p>
+
+    <div class="formula-box">
+        $$\vec{F} = \vec{F}_1 + \vec{F}_2 + \vec{F}_3 + \dots + \vec{F}_n$$
+    </div>
+
+    <p>Generally, the magnitude of net force acting on a point charge is given by:</p>
+    <div class="formula-box">
+        $$F = \sqrt{(\sum F_x)^2 + (\sum F_y)^2}$$
+    </div>
+        <h4>8.1.2 The electric field of a point charge</h4>
+    <p>The strength of an electric field at a point in space is determined by placing a small charged body (positive test charge) at the point. If the charge experiences a force, then, there is an electric field at that point and its strength is given by:</p>
+
+    <div class="formula-box">
+        $$\vec{E} = \frac{\vec{F}}{q}$$
+    </div>
+
+    <p>where $\vec{F}$ is the electrostatic force experienced by a test charge, $q$ is the magnitude of the test charge and $\vec{E}$ is the strength of the electric field at a point where $q$ is placed. This field is produced by charge other than $q$. Thus, the electric field strength at a point is defined by equation (8.4) as the electric force per unit test charge experienced by a charge at that point.</p>
+
+    <img src="Figure_8.4.png" alt="Relationship between electric field and electrostatic force" class="note-image">
+
+    <p>For example, a source charge $q_0$ is at $O$ in space, a test charge $q$ is at point $P$ at distance $r$ from $O$ (Figure 8.4). The magnitude $F$ of the force is given by Coulomb’s law:</p>
+
+    <div class="formula-box">
+        $$F = \frac{|q_0 q|}{4\pi\varepsilon_0 r^2}$$
+    </div>
+
+    <p>From equation (8.4), the magnitude $E$ of the electric field at $P$ is:</p>
+    <div class="formula-box">
+        $$E = \frac{|F|}{q} = \frac{|q_0 q|}{4\pi\varepsilon_0 r^2 q} = \frac{q_0}{4\pi\varepsilon_0 r^2}$$
+    </div>
+
+    <p>The electric field vector, $\vec{E}$ is in the direction of the force on a unit positive test charge.</p>
+
+    <h4>Electric field lines</h4>
+    <p>An electric field line is a path along which a positive test charge would move if it is free to do so. Electric field lines always originate from a positive charge and terminate at a negative charge. The tangent to the line at a point gives the direction of the electric field intensity at that point. Therefore, electric field lines are sometimes called electric lines of force (see Figure 8.5). The electric lines of force never cross each other, leave and enter the surface of a conductor at right angle. The field lines are far apart where the field is weak and close together where the electric field is strong. This arises from the proportionality of number of lines per unit area and the magnitude of electric field.</p>
+
+    <img src="Figure_8.5.png" alt="Electric field lines" class="note-image">
+        <h4>8.1.3 Electric field due to continuous charge distribution</h4>
+    <p>In practical scenarios charge distribution on bodies are considered to be either along a line, over the surface, or volume. One can speak of linear charge density $\lambda$, surface charge density $\sigma$, and volume charge density $\rho$, given by:</p>
+
+    <div class="formula-box">
+        $$\lambda = \frac{\text{charge}}{\text{length}} = \frac{dQ}{dl}, \quad \sigma = \frac{\text{charge}}{\text{surface area}} = \frac{dQ}{dA}, \quad \rho = \frac{\text{charge}}{\text{volume}} = \frac{dQ}{dV}$$
+    </div>
+
+    <p>These quantities describe the amount of charge per unit length, per unit area, and per unit volume, respectively. In calculating electric field caused by continuous charge distribution, it is necessary to consider that the distribution consist of an infinitesimal charge elements $dQ$.</p>
+
+    <h4>(a) Electric field due to a line of charge</h4>
+    <p>The electric field of a line of charge is found by superposing the point charge fields of infinitesimal charge elements $dQ$. Consider the diagram in Figure 8.8.</p>
+
+    <img src="Figure_8.8.png" alt="Electric field due to a line of charge" class="note-image">
+
+    <p>The electric field at point $P$, due to the charge element $dQ$ is given as:</p>
+    <div class="formula-box">
+        $$dE = k \frac{dQ}{r^2}$$
+    </div>
+    <p>The net horizontal field at $P$ is given by $dE_x = dE \cos\theta$. Thus,</p>
+    <div class="formula-box">
+        $$dE_x = k \frac{dQ}{r^2} \left(\frac{x}{r}\right)$$
+    </div>
+    <p>where $dQ = \lambda \, dy$, $\lambda = \text{linear charge density}$. The net vertical field component at $P$ is zero ($0$), due to field cancellation effect when elements of charge are considered from both sides of the line, about $O$.</p>
+
+    <p>The total field at $P$ is given by:</p>
+    <div class="formula-box">
+        $$E_p = \int_{-a}^{b} dE_x = k\lambda \int_{-a}^{b} \frac{x \, dy}{(x^2 + y^2)^{\frac{3}{2}}}$$
+    </div>
+    <p>Using calculus techniques to integrate the equation, it follows that:</p>
+    <div class="formula-box">
+         <h3>Step-by-Step Derivation of the Electric Field Integral ($E_p$)</h3>
+        <p>The definite integral representing the electric field component $E_p$ is given by:</p>
+        $$E_p = \int_{-a}^{b} dE_x = k \lambda \int_{-a}^{b} \frac{x \, dy}{(x^2 + y^2)^{3/2}}$$
+        <p>Focusing on evaluating the integral part $I$:</p>
+        $$I = \int_{-a}^{b} \frac{x}{(x^2 + y^2)^{3/2}} \, dy$$
+        <h3>Step 1: Choose a Trigonometric Substitution</h3>
+        <p>Since the denominator contains $(x^2 + y^2)^{3/2}$ where $x$ is a constant distance and $y$ is the variable of integration, we use the substitution:</p>
+        $$y = x \tan\theta$$
+        <p>Differentiating both sides with respect to $\theta$:</p>
+        $$dy = x \sec^2\theta \, d\theta$$
+        <h3>Step 2: Simplify the Denominator Term</h3>
+        <p>Substitute $y = x \tan\theta$ into the denominator term:</p>
+        $$x^2 + y^2 = x^2 + x^2 \tan^2\theta = x^2 (1 + \tan^2\theta)$$
+        <p>Using the trigonometric identity $1 + \tan^2\theta = \sec^2\theta$:</p>
+        $$x^2 + y^2 = x^2 \sec^2\theta$$
+        <p>Raising this to the power of $\frac{3}{2}$:</p>
+        $$(x^2 + y^2)^{3/2} = (x^2 \sec^2\theta)^{3/2} = x^3 \sec^3\theta$$
+        <h3>Step 3: Substitute into the Integral</h3>
+        <p>Substitute $dy$, $x$, and the denominator term back into the integral:</p>
+        $$I = \int \frac{x \cdot (x \sec^2\theta \, d\theta)}{x^3 \sec^3\theta}$$
+        <p>Factoring out constants and simplifying:</p>
+        $$I = \frac{1}{x} \int \frac{1}{\sec\theta} \, d\theta = \frac{1}{x} \int \cos\theta \, d\theta$$
+        <h3>Step 4: Integrate with Respect to $\theta$</h3>
+        <p>Integrating $\cos\theta$ yields $\sin\theta$:</p>
+        $$I = \frac{1}{x} \sin\theta + C$$
+        <h3>Step 5: Convert Back to the Variable $y$</h3>
+        <p>From our initial substitution $\tan\theta = \frac{y}{x}$, the trigonometric definitions for a right-angled triangle give:</p>
+        <ul>
+            <li><strong>Opposite side</strong> = $y$</li>
+            <li><strong>Adjacent side</strong> = $x$</li>
+            <li><strong>Hypotenuse</strong> = $\sqrt{x^2 + y^2}$</li>
+        </ul>
+        <p>Therefore, $\sin\theta = \frac{y}{\sqrt{x^2 + y^2}}$, giving:</p>
+        $$I = \frac{1}{x} \left( \frac{y}{\sqrt{x^2 + y^2}} \right)$$
+        <h3>Step 6: Evaluate the Definite Integral Across Limits $(-a$ to $b)$</h3>
+        <p>Applying the lower limit $-a$ and upper limit $b$:</p>
+        $$I = \left[ \frac{y}{x\sqrt{x^2 + y^2}} \right]_{-a}^{b} = \frac{1}{x} \left( \frac{b}{\sqrt{x^2 + b^2}} + \frac{a}{\sqrt{x^2 + a^2}} \right)$$
+        <h3>Step 7: Final Expression for $E_p$</h3>
+        <p>Multiplying by the pre-factor constant $k\lambda$, the final solution is:</p>
+        $$E_p = \frac{k\lambda}{x} \left( \frac{a}{\sqrt{x^2 + a^2}} + \frac{b}{\sqrt{x^2 + b^2}} \right)$$
+        $$E_p = k \frac{\lambda}{x} \left( \frac{b}{(x^2 + b^2)^{\frac{1}{2}}} + \frac{a}{(x^2 + a^2)^{\frac{1}{2}}} \right)$$
+    <p>As the limits $a$ and $b$ approach infinity, equation (8.6) approaches the infinite line of charge expression given as:</p>
+    
+ <h2>Derivation: Finite to Infinite Line of Charge</h2>
+    <p>Starting from the electric field expression for a finite line of charge:</p>
+    
+    $$E_p = k\frac{\lambda}{x} \left( \frac{b}{(x^2+b^2)^{\frac{1}{2}}} + \frac{a}{(x^2+a^2)^{\frac{1}{2}}} \right)$$
+
+    <div class="step">
+        <h3>Step 1: Factor out $b$ and $a$ from the denominators</h3>
+        <p>Rewrite each term inside the parenthesis by factoring out the highest power from the denominator:</p>
+        $$\frac{b}{(x^2 + b^2)^{\frac{1}{2}}} = \frac{1}{\left(1 + \frac{x^2}{b^2}\right)^{\frac{1}{2}}}$$
+        $$\frac{a}{(x^2 + a^2)^{\frac{1}{2}}} = \frac{1}{\left(1 + \frac{x^2}{a^2}\right)^{\frac{1}{2}}}$$
+    </div>
+
+    <div class="step">
+        <h3>Step 2: Take the limit as $a \to \infty$ and $b \to \infty$</h3>
+        <p>Substituting the factored forms back into the expression:</p>
+        $$E_p = k\frac{\lambda}{x} \left( \frac{1}{\left(1 + \frac{x^2}{b^2}\right)^{\frac{1}{2}}} + \frac{1}{\left(1 + \frac{x^2}{a^2}\right)^{\frac{1}{2}}} \right)$$
+        <p>As $a$ and $b$ approach infinity, the fractions $\frac{x^2}{b^2}$ and $\frac{x^2}{a^2}$ go to $0$, making each term inside the parenthesis approach $1$.</p>
+    </div>
+
+    <div class="step">
+        <h3>Step 3: Combine results and express in terms of permittivity</h3>
+        <p>Simplifying the expression yields the electric field for an infinite line of charge:</p>
+        $$E_p = k\frac{\lambda}{x}(1 + 1) = \frac{2k\lambda}{x}$$
+        <p>Substituting Coulomb's constant $k = \frac{1}{4\pi\varepsilon_0}$ gives:</p>
+        $$E_p = \frac{\lambda}{2\pi\varepsilon_0 x}$$
+    </div>
+</div>   
+    
+        $$E_p = \frac{2k\lambda}{x} \quad \text{or} \quad E_p = \frac{\lambda}{2\pi\varepsilon_0 x}$$
+        <h4>Electric Flux and Gauss's Law</h4>
+    <p>From the discussion on electric field lines, it was shown that electric fields can be described by the lines of force. Since the density of lines increases near the charge where the electric field strength ($E$) is high, then $\vec{E}$ at a point can be given as the "number of lines per unit area" through a surface perpendicular to the lines of force at that point. Consider Figure 8.9.</p>
+
+    <img src="Figure_8.9.png" alt="Electric flux through an area A due to a positive point charge" class="note-image">
+
+    <p>The number of lines of force crossing normally a given surface give the values to a quantity called <strong>electric flux</strong>, denoted as $\phi$. Therefore, flux is given as:</p>
+    
+    <div class="formula-box">
+        $$\phi = \vec{E} \cdot \vec{A}$$
+    </div>
+    <div class="formula-box">
+        $$\phi = E \cos\theta \, A$$
+    </div>
+
+    <p>where $\theta$ is measured from a normal to surface. Therefore, the maximum flux is obtained when the angle between $\vec{E}$ and $\vec{A}$ is zero, that is, when $\vec{E}$ and $\vec{A}$ are parallel. If the electric field $\vec{E}$ is not uniform or if $A$ is part of curved surface, then, the surface is divided into small area element $dA$ and the equation (8.8) is integrated to obtain the total flux as:</p>
+
+    <div class="formula-box">
+        $$\phi = \int_S E \cos\theta \, dA$$
+    </div>
+
+    <p>The integral in equation (8.9) is called surface integral of the component $E$ over the area, or surface integral of $\vec{E} \cdot d\vec{A}$.</p>
+    
+        <h4>Gauss's Law</h4>
+
+    <p>Gauss's law establishes a relationship between the total electric flux passing through a closed surface (known as a Gaussian surface) and the net charge enclosed within surface. In other words, the net total electric flux depends on the charge inside that surface.</p>
+
+    <p>Gauss's law states that, <div class="law-quote">"The total electric flux through any closed surface is proportional to the net electric charge inside that surface per unit permittivity in a free space."</div> i.e., The electric flux through any closed surface is equal to the total charge inside divided by $\varepsilon_0$.</p>
+
+    <p>Suppose the surface encloses several charges $Q_1, Q_2, \dots, Q_n$. Let $Q_T$ be the total charge enclosed by the surface; $Q_T = Q_1 + Q_2 + \dots + Q_n$. Also, let $\vec{E}$ be the total electric field at the position of the surface element $dA$.</p>
+
+    <p>Then, Gauss's law can be written in mathematical form as:</p>
+    <div class="formula-box">
+        $$\phi = \frac{Q_T}{\varepsilon_0}$$
+    </div>
+
+    <p>Combining equations (8.9) and (8.10) gives the general form of Gauss's law:</p>
+    <div class="formula-box">
+        $$\oint E \cos\theta \, dA = \frac{Q_T}{\varepsilon_0}$$
+    </div>
+
+    <p>If the electric field and area vector are in the same direction $\theta = 0$ and $\cos\theta = 1$ then, $\oint \vec{E} \cdot d\vec{A} = \frac{Q_T}{\varepsilon_0}$.</p>
+
+    <p>When using Gauss's law, there are some important steps to follow:</p>
+    <ol>
+        <li>Draw an imaginary surface called <strong>Gaussian surface</strong> to enclose the charge. This charge may be a single point charge, a collection of point charges or a given charge distribution.</li>
+        <li>Divide the Gaussian surface into smaller area element $dA$ such that $d\vec{A}$ and $\vec{E}$ at that particular position are parallel.</li>
+        <li>Carry an integration over the entire surface to get the total electric flux.</li>
+    </ol>
+
+    <p>Gauss's law is useful in determining electric fields when the charge distribution is characterized by a high degree of symmetry. The following examples show ways of choosing the Gaussian surface over which the surface integral is applied to determine the electric field. In choosing the surface, always take advantage of the symmetry of the charge distribution so that you can remove $E$ from the integral and solve for it.</p>
+
+    <h4>(b) Electric field due to a sphere of charge</h4>
+    <p>When charge is distributed over a sphere of radius $R$, the electric field due to that charge will have spherical symmetry. However, the flux passing through any closed surface of any shape is always equal to $\frac{Q}{\varepsilon_0}$. That is, the field will have the same value at equal distance $r$ from the centre of the sphere. For a solid insulating sphere, the electric field inside and outside are different. Consider a uniformly charged non-conducting (insulating) solid sphere with centre $O$, radius $R$, volume charge density $\rho$ and total charge $Q$.</p>
+
+    <p><strong>(i) Electric field outside the insulating sphere ($r > R$)</strong></p>
+    <p>Consider Figure 8.11 where charge distribution is spherically symmetric. If $r$ is the radius of a spherical Gaussian surface, concentric with the sphere then, the electric field intensity outside the solid sphere, a distance, $r$ from centre of the surface of the sphere can be found.</p>
+
+    <img src="Figure_8.11.png" alt="Electric field outside the insulating sphere" class="note-image">
+
+    <p>Since it is an insulating sphere, charge will reside entirely in the volume. The net charge $Q = \frac{4}{3}\pi R^3 \rho$. Since $E$ is constant and normal to the spherical Gaussian surface of radius $r$, the surface integral equals, $E \times 4\pi r^2$. Therefore:</p>
+
+    <div class="formula-box">
+        $$E \times 4\pi r^2 = \frac{Q}{\varepsilon_0}$$
+    </div>
+
+    <p>At a distance $r > R$, the electric field is identical to that of a point charge, $Q$ at the centre of the sphere. Hence:</p>
+
+    <div class="formula-box">
+        $$E = \frac{Q}{4\pi\varepsilon_0 r^2}$$
+    </div>
+
+     <!-- Continuation of Insulating Sphere -->
+    <h4>(ii) Electric field inside the insulating sphere ($r < R$)</h4>
+    <p>Since the sphere is not conducting material, a charge $Q'$ will reside inside the sphere as well. For a radius $r < R$, Gaussian surface will enclose less than the total charge and electric field will be less (Figure 8.12).</p>
+
+    <img src="Figure_8.12.png" alt="Electric field inside an insulating solid sphere" class="note-image">
+
+    <p>Therefore, the field $E$ at a distance $r$ from the centre of the sphere is still spherically symmetric and is given by:</p>
+    <div class="formula-box">
+        $$E = \frac{Q'}{4\pi\varepsilon_0 r^2}$$
+    </div>
+
+    <p>Note that, the charge $Q'$ is obtained from the ratio of volumes as follows:</p>
+    <div class="formula-box">
+        $$\frac{Q'}{V'} = \frac{Q}{V}; \quad Q' = \frac{V'Q}{V}, \quad \text{then, } Q' = \frac{Qr^3}{R^3}$$
+    </div>
+    <div class="formula-box">
+        $$E = \frac{Qr}{4\pi\varepsilon_0 R^3} \quad (8.12)$$
+    </div>
+        <h4>(c) Solid conducting sphere</h4>
+    <p>Consider a thin spherical conducting (metal) shell of radius $R$ charged uniformly with charge $Q$. Electric field $E$ can be obtained by considering outside and inside the sphere as follows:</p>
+    <ul>
+        <li><strong>(i) Electric field outside the sphere ($r > R$):</strong> Since charges reside entirely on the surface of a solid conductor, the electric field will have spherical symmetry and will be given by equation (8.11) same as for point charge. This implies that, $E$ outside a uniformly charged conducting sphere is the same as if charge were concentrated as a point charge at the centre of the sphere.</li>
+        <li><strong>(ii) Electric field inside the sphere ($r < R$):</strong> Since there is no charge within a concentric spherical Gaussian surface of a conducting charged shell, then the net flux equals zero from Gauss's law. From symmetry, therefore, the electric field is zero inside the spherical charged shell. Hence, the electric field due to uniformly charged sphere is zero at all points inside the sphere.</li>
+    </ul>
+        <h4>(d) Hollow conducting sphere</h4>
+    <p>Consider a hollow sphere of inner radius $R_1$ and outer radius $R_2$, charged uniformly with total charge $Q$ (Figure 8.13). The electric field at any point, a distance $r$ from the centre can be determined by considering two conditions:</p>
+    <ul>
+        <li><strong>(i) Electric field outside the sphere ($r > R_2$):</strong> From Gauss's law, $E \times 4\pi r^2 = \frac{Q}{\varepsilon_0}; \quad E = \frac{kQ}{r^2}$.</li>
+    </ul>
+
+    <img src="Figure_8.13.png" alt="Electric field variation inside and outside a hollow sphere" class="note-image">
+
+    <p>Therefore, the electric field will resemble that of a point charge for same reason that the charge resides entirely on the surface of a sphere and the field will have spherical symmetry.</p>
+    <ul>
+        <li><strong>(ii) Electric field inside the sphere ($r < R_1$):</strong> The field will be zero. No net charge can reside inside a conductor.</li>
+    </ul>
+        <h4>(e) Hollow insulating sphere</h4>
+    <p>Consider a hollow insulating sphere with uniform charge density $\rho$. Its inner and outer radii are $R_1$ and $R_2$, respectively. The expressions for the magnitude of the electric field in the regions are:</p>
+    <ul>
+        <li><strong>(i) Electric field outside the sphere ($r > R_2$):</strong> The field will be given by equation (8.11) for similar reasoning.</li>
+        <li><strong>(ii) Electric field inside the sphere ($r < R_1$):</strong> Because of the spherical symmetry of the charge distribution and because the net charge inside the surface is zero, application of Gauss's law shows that $E = 0$ in the region $r$.</li>
+        <li><strong>(iii) Electric field within the sphere ($R_1 < r < R_2$):</strong> From Gauss's law,</li>
+    </ul>
+    <div class="formula-box">
+        $$E \times 4\pi r^2 = \frac{4}{3}\pi \times (r^3 - R_1^3)\rho, \quad \text{but } \rho = \frac{Q}{\frac{4}{3}\pi(R_2^3 - R_1^3)}$$
+    </div>
+    <div class="formula-box">
+        $$\text{Therefore, } \quad E = \frac{1}{4\pi\varepsilon_0 r^2} \frac{(r^3 - R_1^3)}{(R_2^3 - R_1^3)} Q$$
+    </div>
+        <h4>(f) Electric field due to plane charge distribution</h4>
+    <p>Consider an infinity plane sheet with charge $Q$ distributed uniformly. The electric field intensity at a distance, $d$ from the sheet of charge can be obtained by choosing Gaussian surface, say cylindrical surface with radius, $r$ (Figure 8.14 (a)).</p>
+
+    <img src="Figure_8.14.png" alt="Electric field due to infinity plane sheet of charge and parallel sheet of charges" class="note-image">
+
+    <p>There are three surfaces, two end surfaces ($A_1$ and $A_2$) and one side surface, $A_3$. Therefore, the total flux is given by:</p>
+    <div class="formula-box">
+        $$\phi = \oint_{A_1} E dA_1 \cos\theta_1 + \oint_{A_2} E dA_2 \cos\theta_2 + \oint_{A_3} E dA_3 \cos\theta_3$$
+    </div>
+    <p>where $\theta_1 = \theta_2 = 0^\circ$, $\theta_3 = 90^\circ$, also, $A_1 = A_2 = A$, which is a circular area.</p>
+
+    <p>Then from Gauss's law:</p>
+    <div class="formula-box">
+        $$\frac{Q}{\varepsilon_0} = 2E \oint_A dA, \quad \frac{Q}{\varepsilon_0} = 2 \times EA, \quad E = \frac{Q}{2A\varepsilon_0} = \frac{\sigma}{2\varepsilon_0} \quad (8.13)$$
+    </div>
+
+    <p>Equation (8.13) shows that electric field intensity due to infinity sheet of charge is independent of distance from the sheet. But it depends on the density of charge distribution only.</p>
+
+    <p>Consider the two parallel sheets with charge densities $\sigma_1$ and $\sigma_2$ (Figure 8.14 (b)). Electric field intensity due to two parallel infinity sheet of charge at three regions (I, II, III) is as follows:</p>
+    <p>The electric fields due to two sheets is the vector sum of that of individual sheets:</p>
+
+    <ul>
+        <li><strong>Region I:</strong> Two vectors acting in negative direction
+            <div class="formula-box">
+                $$\vec{E} = \vec{E}_1 + \vec{E}_2, \quad E = \frac{-\sigma_1}{2\varepsilon_0} + \frac{-\sigma_2}{2\varepsilon_0} = \frac{-1}{2\varepsilon_0}(\sigma_1 + \sigma_2)$$
+            </div>
+        </li>
+        <li><strong>Region II:</strong> Two vectors acting in opposite directions
+            <div class="formula-box">
+                $$\vec{E} = \vec{E}_1 + (-\vec{E}_2), \quad E = \frac{+\sigma_1}{2\varepsilon_0} + \frac{-\sigma_2}{2\varepsilon_0} = \frac{1}{2\varepsilon_0}(\sigma_1 - \sigma_2)$$
+            </div>
+        </li>
+        <li><strong>Region III:</strong> Two vectors acting in the positive direction
+            <div class="formula-box">
+                $$\vec{E} = \vec{E}_1 + \vec{E}_2, \quad E = \frac{\sigma_1}{2\varepsilon_0} + \frac{\sigma_2}{2\varepsilon_0} = \frac{1}{2\varepsilon_0}(\sigma_1 + \sigma_2)$$
+            </div>
+        </li>
+    </ul>
+
+    <p><strong>Special case:</strong> When the charge distribution is the same, i.e., $\sigma_1 = \sigma_2 = \sigma$:</p>
+    <ul>
+        <li><strong>Region I:</strong> Two vectors acting in the negative direction
+            <div class="formula-box">
+                $$E = \frac{-\sigma}{2\varepsilon_0} + \frac{-\sigma}{2\varepsilon_0} = \frac{-\sigma}{\varepsilon_0}$$
+            </div>
+        </li>
+        <li><strong>Region II:</strong> Two vectors acting in opposite directions
+            <div class="formula-box">
+                $$E = \frac{\sigma}{2\varepsilon_0} + \frac{-\sigma}{2\varepsilon_0} = 0$$
+            </div>
+        </li>
+        <li><strong>Region III:</strong> Two vectors acting in the positive direction
+            <div class="formula-box">
+                $$E = \frac{\sigma}{2\varepsilon_0} + \frac{\sigma}{2\varepsilon_0} = \frac{\sigma}{\varepsilon_0}$$
+            </div>
+        </li>
+    </ul>
+
+    <p><strong>Note that,</strong> A parallel plate capacitor which is an arrangement of metal plates connected in parallel and separated from each other by some distance, behaves like a plane with charges distributed uniformly and its electric field can be calculated using the concepts applied in the plane charge distribution.</p>
+        <h4>Problem 1:</h4>
+    <p>Four point charges of $-4\ \mu\text{C}$, $+2\ \mu\text{C}$, $-2\ \mu\text{C}$, and $+4\ \mu\text{C}$ are placed on corners $ABCD$ of a square, respectively. Determine the strength of the electric field at the centre of a square of side $2\text{ m}$.</p>
+
+    <img src="20261116-214157.png" alt="Problem diagram showing four point charges on the corners of a square" class="note-image">
+
+    <div class="example-box">
+        <h4>Solution:</h4>
+        
+        <p><strong>1. Given Data:</strong></p>
+        <ul>
+            <li>Side of the square, $a = 2\text{ m}$</li>
+            <li>Charge at corner $A$, $q_A = -4\ \mu\text{C} = -4 \times 10^{-6}\text{ C}$</li>
+            <li>Charge at corner $B$, $q_B = +2\ \mu\text{C} = +2 \times 10^{-6}\text{ C}$</li>
+            <li>Charge at corner $C$, $q_C = -2\ \mu\text{C} = -2 \times 10^{-6}\text{ C}$</li>
+            <li>Charge at corner $D$, $q_D = +4\ \mu\text{C} = +4 \times 10^{-6}\text{ C}$</li>
+            <li>Coulomb's constant, $k = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$</li>
+        </ul>
+
+        <p><strong>2. Distance from Each Corner to the Centre:</strong></p>
+        <p>The length of the diagonal $d$ of the square is given by:</p>
+        <div class="formula-box">
+            $$d = a\sqrt{2} = 2\sqrt{2}\text{ m}$$
+        </div>
+        <p>The distance $r$ from each corner to the centre is half of the diagonal:</p>
+        <div class="formula-box">
+            $$r = \frac{d}{2} = \frac{2\sqrt{2}}{2} = \sqrt{2}\text{ m}$$
+            $$r^2 = 2\text{ m}^2$$
+        </div>
+
+        <p><strong>3. Electric Field Due to Each Charge:</strong></p>
+        <p>The magnitude of the electric field $E$ is calculated using:</p>
+        <div class="formula-box">
+            $$E = \frac{k|q|}{r^2}$$
+        </div>
+        <ul>
+            <li>$E_A = \frac{(9 \times 10^9) \times (4 \times 10^{-6})}{2} = 1.8 \times 10^4\text{ N/C}$ (directed towards $A$)</li>
+            <li>$E_B = \frac{(9 \times 10^9) \times (2 \times 10^{-6})}{2} = 9 \times 10^3\text{ N/C}$ (directed towards $D$)</li>
+            <li>$E_C = \frac{(9 \times 10^9) \times (2 \times 10^{-6})}{2} = 9 \times 10^3\text{ N/C}$ (directed towards $C$)</li>
+            <li>$E_D = \frac{(9 \times 10^9) \times (4 \times 10^{-6})}{2} = 1.8 \times 10^4\text{ N/C}$ (directed towards $B$)</li>
+        </ul>
+
+        <p><strong>4. Net Electric Field Along Diagonals:</strong></p>
+        <ul>
+            <li>Along diagonal $AC$: 
+                <div class="formula-box">
+                    $$E_{AC} = E_A - E_C = 1.8 \times 10^4 - 0.9 \times 10^4 = 9 \times 10^3\text{ N/C}$$
+                </div>
+            </li>
+            <li>Along diagonal $BD$: 
+                <div class="formula-box">
+                    $$E_{BD} = E_D - E_B = 1.8 \times 10^4 - 0.9 \times 10^4 = 9 \times 10^3\text{ N/C}$$
+                </div>
+            </li>
+        </ul>
+
+        <p><strong>5. Total Net Electric Field at the Centre:</strong></p>
+        <p>Since the diagonals intersect at $90^\circ$, the net electric field is the vector sum of perpendicular components:</p>
+        <div class="formula-box">
+            $$E_{\text{net}} = \sqrt{E_{AC}^2 + E_{BD}^2} = \sqrt{(9 \times 10^3)^2 + (9 \times 10^3)^2}$$
+            $$E_{\text{net}} = 9 \times 10^3 \sqrt{2}\text{ N/C} \approx 1.27 \times 10^4\text{ N/C}$$
+        </div>
+    </div>
+
+<h4>Problem 2:</h4>
+    <p>Two point charges $2\ \mu\text{C}$ each are placed $20\text{ cm}$ apart. What is the electric field at the midpoint on the line connecting them?</p>
+
+    <img src="Screenshot_20262116-214911.png" alt="Problem statement for two point charges separated by a distance" class="note-image">
+
+    <div class="example-box">
+        <h4>Solution:</h4>
+
+        <p><strong>1. Given Data:</strong></p>
+        <ul>
+            <li>Magnitude of charges, $q_1 = q_2 = 2\ \mu\text{C} = 2 \times 10^{-6}\text{ C}$</li>
+            <li>Total distance, $d = 20\text{ cm} = 0.2\text{ m}$</li>
+            <li>Coulomb's constant, $k = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$</li>
+        </ul>
+
+        <p><strong>2. Distance to the Midpoint:</strong></p>
+        <div class="formula-box">
+            $$r = \frac{d}{2} = \frac{0.2\text{ m}}{2} = 0.1\text{ m} = 10^{-1}\text{ m}$$
+            $$r^2 = 0.01\text{ m}^2$$
+        </div>
+
+        <p><strong>3. Electric Field Magnitude from Each Charge:</strong></p>
+        <div class="formula-box">
+            $$E_1 = E_2 = \frac{k q}{r^2} = \frac{(9 \times 10^9) \times (2 \times 10^{-6})}{0.01} = 1.8 \times 10^6\text{ N/C}$$
+        </div>
+
+        <p><strong>4. Net Electric Field at Midpoint:</strong></p>
+        <p>Since both charges are positive, the electric fields produced at the midpoint act in opposite directions along the line joining them:</p>
+        <div class="formula-box">
+            $$E_{\text{net}} = E_1 - E_2 = 1.8 \times 10^6\text{ N/C} - 1.8 \times 10^6\text{ N/C} = 0\text{ N/C}$$
+        </div>
+    </div>
+<h4>Problem 3:</h4>
+    <p>Two point charges, $q_A = +3\ \mu\text{C}$ and $q_B = -3\ \mu\text{C}$, are located $0.2\text{ m}$ apart in vacuum. Calculate the magnitude of the electric field at the midpoint on the line joining the two charges.</p>
+
+    <div class="example-box">
+        <h4>Solution:</h4>
+        
+        <p><strong>1. Given Data:</strong></p>
+        <ul>
+            <li>Charge $q_A = +3\ \mu\text{C} = 3 \times 10^{-6}\text{ C}$</li>
+            <li>Charge $q_B = -3\ \mu\text{C} = -3 \times 10^{-6}\text{ C}$</li>
+            <li>Total distance $d = 0.2\text{ m}$</li>
+            <li>Coulomb's constant $k = 9 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$</li>
+        </ul>
+
+        <p><strong>2. Distance from Each Charge to the Midpoint ($r$):</strong></p>
+        <div class="formula-box">
+            $$r = \frac{0.2\text{ m}}{2} = 0.1\text{ m} = 10^{-1}\text{ m}$$
+            $$r^2 = 0.01\text{ m}^2$$
+        </div>
+
+        <p><strong>3. Magnitude of Electric Fields:</strong></p>
+        <ul>
+            <li>Field due to $q_A$:
+                <div class="formula-box">
+                    $$E_A = \frac{k|q_A|}{r^2} = \frac{(9 \times 10^9) \times (3 \times 10^{-6})}{0.01} = 2.7 \times 10^6\text{ N/C}$$
+                </div>
+                (directed away from $A$)
+            </li>
+            <li>Field due to $q_B$:
+                <div class="formula-box">
+                    $$E_B = \frac{k|q_B|}{r^2} = \frac{(9 \times 10^9) \times (3 \times 10^{-6})}{0.01} = 2.7 \times 10^6\text{ N/C}$$
+                </div>
+                (directed towards $B$)
+            </li>
+        </ul>
+
+        <p><strong>4. Net Electric Field ($E_{\text{net}}$):</strong></p>
+        <p>Since $q_A$ is positive and $q_B$ is negative, both electric field vectors at the midpoint point in the <strong>same direction</strong> (from $A$ towards $B$).</p>
+        <div class="formula-box">
+            $$E_{\text{net}} = E_A + E_B = 2.7 \times 10^6 + 2.7 \times 10^6 = 5.4 \times 10^6\text{ N/C}$$
+        </div>
+
+        <p><strong>Answer:</strong> The electric field at the midpoint is <strong>$5.4 \times 10^6\text{ N/C}$</strong> directed towards the negative charge $B$.</p>
+    </div>
+
+<h4>Problem 4:</h4>
+
+    <p>Two point charges $+1.5\ \mu\text{C}$ and $+6.0\ \mu\text{C}$ are placed $0.6\text{ m}$ apart along a straight line. Determine the point on the line joining them where the net electric field is zero.</p>
+
+    <div class="example-box">
+        <h4>Solution:</h4>
+
+        <p><strong>1. Given Data:</strong></p>
+        <ul>
+            <li>$q_1 = +1.5\ \mu\text{C} = 1.5 \times 10^{-6}\text{ C}$</li>
+            <li>$q_2 = +6.0\ \mu\text{C} = 6.0 \times 10^{-6}\text{ C}$</li>
+            <li>Total separation $d = 0.6\text{ m}$</li>
+        </ul>
+
+        <p><strong>2. Setup:</strong></p>
+        <p>Let a point $P$ where the electric field is zero lie at a distance $x$ from $q_1$. Consequently, its distance from $q_2$ is $(0.6 - x)$. For the net electric field to be zero, the opposing field vectors from both positive charges must balance each other out:</p>
+        <div class="formula-box">
+            $$E_1 = E_2 \implies \frac{k q_1}{x^2} = \frac{k q_2}{(0.6 - x)^2}$$
+        </div>
+
+        <p><strong>3. Calculation:</strong></p>
+        <p>Cancel $k$ and substitute the charge values:</p>
+        <div class="formula-box">
+            $$\frac{1.5 \times 10^{-6}}{x^2} = \frac{6.0 \times 10^{-6}}{(0.6 - x)^2}$$
+            $$\frac{(0.6 - x)^2}{x^2} = \frac{6.0}{1.5} = 4$$
+        </div>
+        <p>Taking the square root on both sides:</p>
+        <div class="formula-box">
+            $$\frac{0.6 - x}{x} = 2 \implies 0.6 - x = 2x$$
+            $$3x = 0.6 \implies x = 0.2\text{ m}$$
+        </div>
+
+        <p><strong>Answer:</strong> The electric field is zero at a point <strong>$0.2\text{ m}$</strong> from the $+1.5\ \mu\text{C}$ charge (and $0.4\text{ m}$ from the $+6.0\ \mu\text{C}$ charge).</p>
+    </div>
+    <div class="topic-header">
+        <h3>8.2 Electric Potential</h3>
+    </div>
+
+    <p>Just like a mass has potential energy in the gravitational field, electric charge has electrostatic potential energy in the electrostatic field. That is, there is electric potential energy associated with interacting charges. Electric potential is a scalar quantity. This scalar nature of an electric potential provides useful alternative approaches of calculating and analysing phenomena compared to electric field in electrostatic problems.</p>
+    
+    <p>When a positive test charge $Q$ is moved in an electric field against such field, work has to be done to overcome the electrostatic repulsion. The work done to move a unit positive test charge from infinity to a specific point in space is called the electric potential. Therefore, an electric potential characterises the energy associated with the charged particles at a particular point in space.</p>
+        <h4>8.2.1 Electric potential due to a point charge</h4>
+    <p>Consider a point charge $+Q$ such as a proton placed at point $O$ as shown in Figure 8.15. This charge sets up an electrostatic field which extends up to infinity. Suppose a unit positive test charge $q$ is at a point $P$ a distance $r$ from $O$. If $q$ is moved from? pp lol point $B$ to point $A$, work has to be done.</p>
+
+    <img src="electric potential.png" alt="Figure 8.15: Electric potential due to a point charge" class="note-image">
+
+    <p>The work done by an external agent on moving charge $q$ a small distance $dr$ from $B$ towards $A$ is equal to the work done by electrostatic force $F$ on moving a charge from $A$ to $B$ if charge $Q$ does not accelerate.</p>
+    
+    <div class="formula-box">
+        $$W_{BA} = -\int_{r_B}^{r_A} F \, dr, \quad \text{where } F = \frac{kQq}{r^2}$$
+    </div>
+
+    <p>Thus, $W_{BA} = -kQq \int_{r_B}^{r_A} r^{-2} \, dr$.</p>
+    
+    <p>The negative sign is important because it implies that the test particle loses potential energy when moving to $r = 0$. From the definition of electric potential:</p>
+
+    <div class="formula-box">
+        $$V_{BA} = \frac{W_{BA}}{q} = -kQ \int_{r_B}^{r_A} r^{-2} \, dr$$
+    </div>
+
+    <p>Therefore:</p>
+    <div class="formula-box">
+        $$V_{BA} = kQ \left[\frac{1}{r_A} - \frac{1}{r_B}\right] \quad (8.14)$$
+    </div>
+
+    <p>Equation (8.14) gives the electrostatic potential difference between points $A$ and $B$. It is the work an external agent has to do to carry a unit positive test charge from $B$ to $A$.</p>
+
+    <p>When calculating electrostatic potential, a reference point is always chosen at infinity where the electric potential is zero. Therefore, if point $B$ is at infinity, equation (8.14) changes to:</p>
+
+    <div class="formula-box">
+        $$V_A = \frac{kQ}{r_A} \quad (8.15)$$
+    </div>
+
+    <p>The unit of potential and potential difference is volt ($\text{V}$) or $\text{JC}^{-1}$. It should also be noted that electrostatic potential is a scalar quantity and therefore, the potential of a point due to a group of point charges is the algebraic sum of the (separate) potentials due to each charge. Remember that, potential due to a positive charge is positive and that due to a negative charge is negative.</p>
+
+    <p>Electrostatic potential energy ($U$) of a point in the electrostatic field is numerically equal to the work done in bringing a positive charge from infinity to that point. That is:</p>
+    <div class="formula-box">
+        $$U_{A_\infty} = W_{A_\infty} \quad (8.16)$$
+    </div>
+
+    <p>However, electric potential is potential energy per unit charge. Thus:</p>
+    <div class="formula-box">
+        $$U_{A_\infty} = W_{A_\infty} = qV_A \?rightarrow U_{A_\infty} = qV_A$$
+        $$\therefore U = q\Delta V \quad (8.17)$$
+    </div>
+
+    <!-- Worked Example 8.9 -->
+    <div class="example-box">
+        <h4>Example 8.9</h4>
+        <p>Two point charges $+20\mu\text{C}$ and $-20\mu\text{C}$ are placed $20\text{ cm}$ apart. Calculate the electrostatic potential at a point midway on the line connecting the two charges.</p>
+        <p><strong>Solution:</strong><br>Consider Figure 8.16.</p>
+        <img src="Screenshot_20261117-202139.png" alt="Figure 8.16: Point charges" class="note-image">
+        <p>Using the principle of superposition of electric potentials:</p>
+        <div class="formula-box">
+            $$V_p = V_{Q_1} + V_{Q_2}, \quad V_p = \frac{kQ_1}{\frac{r}{2}} + \frac{kQ_2}{\frac{r}{2}}$$
+            $$\text{hence } V_p = \frac{2k}{r}(Q_1 + Q_2)$$
+            $$= \frac{2 \times 9 \times 10^9 \, \text{Nm}^2\text{C}^{-2}}{20 \times 10^{-2} \, \text{m}} \times (20 \times 10^{-6} \, \text{C} + (-20 \times 10^{-6} \, \text{C})) = 0 \, \text{V}$$
+        </div>
+        <p>Electrostatic potential at a point midway is $0 \, \text{V}$.</p>
+    </div>
+
+    <!-- Relationship section -->
+    <h4>Relationship between electric field and electric potential difference</h4>
+    <p>When electric field at a point is produced by a charge distribution, the electric potential at the point in that field can easily be calculated using the expression of $E$ at that point. Suppose a test charge, $q_0$ in a uniform electric field, $E$ is moving from point $a$ to $b$ (with constant speed) distance $dr$ apart. The work done on $q_0$ along displacement $ab$ by electric force is given by:</p>
+
+    <div class="formula-box">
+        $$W_{ab} = -\int_a^b \vec{F} \cdot d\vec{r} = -\int_a^b q_0 \vec{E} \cdot d\vec{r}$$
+    </div>
+
+    <p>Thus, the potential difference $\frac{W_{ab}}{q_0} = -\int_a^b \vec{E} \cdot d\vec{r}$. The work done per unit charge is given as:</p>
+    
+    <div class="formula-box">
+        $$\frac{W_{ab}}{q_0} = V_a - V_b$$
+        $$V_a - V_b = -\int_a^b \vec{E} \cdot d\vec{r} \quad (8.18)$$
+    </div>
+
+    <p>Therefore, the general relationship between electric potential and electric field intensity is:</p>
+    <div class="formula-box">
+        $$V_a - V_b = -\int \vec{E} \, d\vec{r} \quad \text{or} \quad dV = -E \, dr$$
+        $$\text{so that } E = -\frac{dV}{dr}$$
+    </div>
+
+    <p>If the electric field is in the same direction as $d\vec{r}$, equation (8.18) will be positive. Consequently, the angle between force on charge and the displacement of charge is $180^\circ$. The angle between the two vectors is $180^\circ$, thus, $-\vec{E} \cdot d\vec{r} = -Edr \cos 180^\circ = +Edr$. Setting the potential at $b$ to be zero ($b$ at infinity) the potential at a point is given by:</p>
+    <div class="formula-box">
+        $$V_a = -\int_a^\infty \vec{E} \cdot d\vec{r}$$
+    </div>
+        <h4>8.2.2 Electric potential due to charge distribution</h4>
+    <p>Electric potential at a point due to continuous charge distribution depends on the geometry of distribution. The electric potential due to uniform distributed charge can be obtained by using the relation $V_a - V_b = -\int \vec{E} \, d\vec{r}$. In practice, there exists a variety of distribution geometries, for example along a line and over a surface or volume.</p>
+
+    <h4>(a) Electric potential due to infinite line of charge</h4>
+    <p>The electrostatic potential due to an infinite line of charge is calculated using the relation $V_a - V_b = -\int \vec{E} \, d\vec{r}$. But the electric field due to a line charge distribution is given by $E = \frac{\lambda}{2\pi\varepsilon_0 r}$. The electric potential is then:</p>
+    
+    <div class="formula-box">
+        $$V_a - V_b = -\int_{r_a}^{r_b} \frac{\lambda}{2\pi\varepsilon_0 r} \, dr$$
+        $$V_a - V_b = -\frac{\lambda}{2\pi\varepsilon_0} \ln\left(\frac{r_b}{r_a}\right) \quad (8.19)$$
+    </div>
+
+    <p>The expression of equation (8.19) can be used for a conducting cylinder of charge. Suppose $R$ is the radius of such a cylinder, then, the potential at a point $A$, distance $r$ from the axis of a cylinder for which $r > R$ is:</p>
+    
+    <div class="formula-box">
+        $$V = V(r) - V(R) \quad \text{but} \quad V(R) = 0$$
+        $$V = -\int_R^r E \, dr = -\int_R^r \frac{\lambda}{2\pi\varepsilon_0 r} \, dr$$
+        $$V = -\frac{\lambda}{2\pi\varepsilon_0} [\ln(r)]_R^r = \frac{\lambda}{2\pi\varepsilon_0} \ln\left(\frac{R}{r}\right) \quad (8.20)$$
+    </div>
+
+    <p>Therefore, inside the conducting cylinder, $E = 0$, and $V = 0$ as on the cylinder's surface.</p>
+
+    <h4>(b) Electric potential due to finite line of charge</h4>
+    <p>Consider electrostatic potential due to a finite line of charge. Suppose a positive electric charge $Q$ is distributed uniformly along a line of length $2a$ as shown in Figure 8.19.</p>
+    
+    <img src="Screenshot_20261117-202230.png" alt="Figure 8.19: Electric potential due to finite line of charge" class="note-image">
+
+    <p>The electric potential at point $P$ is:</p>
+    <div class="formula-box">
+        $$V_p = \int_{-a}^{a} k \frac{dQ}{r}, \quad \text{where } r = (y^2 + x^2)^{\frac{1}{2}}$$
+        $$V_p = \int_{-a}^{a} k \frac{\lambda \, dy}{(y^2 + x^2)^{\frac{1}{2}}}$$
+    </div>
+
+    <p>Using integration techniques, then:</p>
+    <div class="formula-box">
+        $$V_p = \frac{\lambda}{2\pi\varepsilon_0} \ln\left(\frac{\sqrt{a^2 + x^2} + a}{\sqrt{a^2 + x^2} - a}\right) \quad (8.21)$$
+    </div>
+
+    <h4>(c) Electric potential due to charged conducting sphere</h4>
+    <p>Suppose a total charge $Q$ is placed on the solid sphere of radius $R$ (Figure 8.20(a)). The electrostatic potential at a point distance $r$, such that $r > R$ is given by:</p>
+    
+    <div class="formula-box">
+        $$V = \frac{kQ}{r} \quad (8.22)$$
+    </div>
+
+    <p>This is because for a sphere of charge, an electric field at a point outside such a sphere resembles that of a point charge.</p>
+    
+    <p>Inside a conducting sphere, $V_a = V_b$. That is the electric potential inside is the same everywhere and is equal to its value on the surface which is $V = \frac{kQ}{R}$.</p>
+
+    <img src="Screenshot_20261117-202246.png" alt="Figure 8.20: Variation of electric potential with distance inside and outside a charged sphere" class="note-image">
+        <h4>Equipotential Surfaces and Lines</h4>
+    <p>An equipotential is a three dimensional region in space where every point in it is at the same electric potential. In practice there are equipotential surfaces and equipotential volumes. A line that traces all points on an equipotential is called an equipotential line.</p>
+    
+    <ul>
+        <li>It is important to note that equipotential lines are always perpendicular to electric field lines. No work is required to move a charge along an equipotential since $\Delta V = 0$.</li>
+        <li>Equipotential lines never intersect or touch each other. That means that at a particular region the electric potential ($V$) is constant which creates an equipotential surface.</li>
+    </ul>
+
+    <p>The quantity $\frac{dV}{dr}$ shows how the potential changes with distance, and is called the potential gradient. The diagram in Figure 8.21 shows equipotential and electric lines of force for point charges (dashed lines are equipotential lines while solid lines are electric field lines).</p>
+
+    <img src="Screenshot_2026117-202246.png" alt="Figure 8.21: Equipotential and electric field lines of capacitor, point charge, and dipole" class="note-image">
+
+        <h4>8.2.3 Motion of a charged particle in a uniform electric field</h4>
+    <p>When a particle of mass $m$ and charge $Q$ is placed in a uniform electric field of strength $E$, the field will exert force $QE$ on the charge. If it is the only force on the particle, the particle will accelerate uniformly. Note that, if the particle is negatively charged, it will accelerate in the direction opposite to that of the electric field. If the particle has a positive charge, its acceleration will be in the direction of the electric field (Figure 8.22).</p>
+
+    <img src="Screenshot_20261117-202309.png" alt="Figure 8.22: An electron projected horizontally in a uniform electric field" class="note-image">
+
+    <p>Suppose that an electron of charge $-e$ is projected horizontally into a uniform electric field (Figure 8.22) with an initial velocity $u$. Then, using kinematics equation in two dimensions:</p>
+
+    <h4>Case 1: Vertical motion</h4>
+    <p>The electron experiences electrostatic force in the vertical direction:</p>
+    <div class="formula-box">
+        $$F_y = eE = ma_y$$
+        $$a_y = \frac{eE}{m} \quad (8.23)$$
+    </div>
+
+    <p>From first equation of linear motion: $v_y = u_y + a_y t$. Since the electron is horizontally projected, $u_y = 0$. Therefore, $v_y = a_y t$. Substituting $v_y$ in equation (8.23), gives:</p>
+    <div class="formula-box">
+        $$v_y = \left(\frac{eE}{m}\right)t$$
+    </div>
+
+    <p>From second equation of motion:</p>
+    <div class="formula-box">
+        $$y = \frac{1}{2}\frac{eE}{m}t^2 \quad (8.24)$$
+    </div>
+
+    <h4>Case 2: Horizontal motion</h4>
+    <p>From first equation of motion $v_x = u_x + a_x t$, where $u_x = u, \, a_x = 0$. Hence, $v_x = u$ implying constant velocity. From second equation of motion, $s_x = x = u_x t + \frac{1}{2}a_x t^2$ but $u_x = u, \, a_x = 0$, then:</p>
+    <div class="formula-box">
+        $$x = ut \quad (8.25)$$
+    </div>
+
+    <p>Combining equations (8.24) and equation (8.25) gives:</p>
+    <div class="formula-box">
+        $$y = \frac{1}{2} \frac{eE}{mu^2} x^2$$
+    </div>
+
+    <p>Since $e, E, m,$ and $u$ are constants, then:</p>
+    <div class="formula-box">
+        $$y = kx^2 \quad (8.26)$$
+    </div>
+    <p>Hence, the trajectory of the charged particle in the electric field is a parabola. Note that, for a charged body to move undeflected in electric field $mg = EQ$.</p>
+
+    <!-- Worked Example 8.13 -->
+    <div class="example-box">
+        <h4>Example 8.13</h4>
+        <p>An electron enters horizontally in the region of a uniform vertically downward electric field with a velocity of $3.0 \times 10^6 \, \text{ms}^{-1}$. The electric field strength $E$ is $200 \, \text{NC}^{-1}$ and the horizontal width of the field is $0.1 \, \text{m}$.</p>
+        <p>(a) Find the acceleration of the electron while it is in the field.<br>
+           (b) Find the time it takes the electron to travel through the field.</p>
+        <p><strong>Solution:</strong></p>
+        <p>(a) Using equation (8.23):</p>
+        <div class="formula-box">
+            $$a_y = \frac{1.6 \times 10^{-19} \, \text{C} \times 200 \, \text{NC}^{-1}}{9.11 \times 10^{-31} \, \text{kg}} = 3.51 \times 10^{13} \, \text{ms}^{-2}$$
+        </div>
+        <p>Therefore, acceleration of the electron while in the field is $3.51 \times 10^{13} \, \text{ms}^{-2}$.</p>
+        <p>(b) Using equation (8.25):</p>
+        <div class="formula-box">
+            $$t = \frac{x}{u} = \frac{0.1 \, \text{m}}{3.0 \times 10^6 \, \text{ms}^{-1}} = 3.33 \times 10^{-8} \, \text{s}$$
+        </div>
+        <p>Hence, the time taken by the electron through the field is $3.33 \times 10^{-8} \, \text{s}$.</p>
+    </div>
+        <h4>Solved problems</h4>
+    <!-- Question 1 -->
+    <div class="example-box">
+        <h4>1. Explain why there is a need of studying electric potential.</h4>
+        <p><strong>Solution:</strong> Electric potential is a scalar quantity, which makes it significantly easier to calculate and analyze electrostatic systems using simple algebraic sums compared to vector quantities like electric field intensity ($\vec{E}$). It provides alternative, highly efficient approaches for solving complex charge distributions and determining electrostatic potential energy.</p>
+    </div>
+
+    <!-- Question 2 -->
+    <div class="example-box">
+        <h4>2. Briefly explain why electric-field lines must be perpendicular to equipotential surfaces.</h4>
+        <p><strong>Solution:</strong> By definition, no work is done when moving a test charge along an equipotential surface ($\Delta V = 0$). Since work is given by $W = Fd \cos\theta = qE\Delta r \cos\theta$, and $W = 0$, it implies that $\cos\theta = 0$, meaning $\theta = 90^\circ$. Therefore, electric field lines must always be perpendicular to equipotential surfaces.</p>
+    </div>
+
+    <!-- Question 3 -->
+    <div class="example-box">
+        <h4>3. Form five Physics students are having a debate; group A argues that electric field lines point from high to low potential while group B argues otherwise. As an expert in electrostatics, conclude the debate by giving out your reasoning.</h4>
+        <p><strong>Solution:</strong> <strong>Group A is correct.</strong> Electric field lines point from regions of high potential to regions of low potential because the relationship between electric field and potential is given by $E = -\frac{dV}{dr}$ (or $\Delta V = -E \cdot \Delta r$). The electric field vector points in the direction of decreasing potential, and a positive test charge naturally moves in the direction of the electric field, going from high to low potential.</p>
+    </div>
+
+    <!-- Question 4 -->
+    <div class="example-box">
+        <h4>4. A conducting sphere is to be charged by bringing in positive charge a little at a time until the total charge is $Q$. The work required for this process is assumed to be proportional to $Q^2$. Is this correct? Explain.</h4>
+        <p><strong>Solution:</strong> <strong>Yes, this is correct.</strong> As charge $Q'$ is accumulated on the sphere of radius $R$, the surface potential is $V = \frac{kQ'}{R}$. The work required to bring an additional small charge $dQ'$ is $dW = V \, dQ' = \frac{kQ'}{R} dQ'$. Integrating this from $0$ to $Q$ yields:</p>
+        <div class="formula-box">
+            $$W = \int_0^Q \frac{kQ'}{R} dQ' = \frac{kQ^2}{2R}$$
+        </div>
+        <p>Thus, the work done is directly proportional to $Q^2$ ($W \propto Q^2$).</p>
+    </div>
+
+    <!-- Question 5 -->
+    <div class="example-box">
+        <h4>5. A high voltage d.c power line falls on a car. So, the entire metal body of the car is at a potential of $10.0\text{ V}$ with respect to the ground. Explain what happens to the passengers: (a) When they are sitting in the car; and (b) When they step out of the car.</h4>
+        <p><strong>Solution:</strong><br>
+        (a) <strong>When sitting in the car:</strong> They are safe because the car acts as a Faraday cage. The electric potential inside the metal body is constant and uniform, meaning there is no potential difference across their bodies, and no electric current flows through them.<br>
+        (b) <strong>When they step out of the car:</strong> When stepping out, one foot touches the ground ($0\text{ V}$) while the car body is at $10.0\text{ V}$. This creates a large potential difference across their body, causing a dangerous electric current to flow through them to the ground.</p>
+    </div>
+
+    <!-- Question 6 -->
+    <div class="example-box">
+        <h4>6. If the electric field is zero throughout a certain region of space, is the potential necessarily zero in that region? If not, what can be said about the potential?</h4>
+        <p><strong>Solution:</strong> <strong>No</strong>, the potential is not necessarily zero. Since $E = -\frac{dV}{dr}$, if $E = 0$, then $\frac{dV}{dr} = 0$, which means the electric potential $V$ is <strong>constant</strong> throughout that region (it can maintain any constant value, whether zero or non-zero).</p>
+    </div>
+
+    <!-- Question 7 -->
+    <div class="example-box">
+        <h4>7. Two concentric spheres of radii $R$ and $r$ had similar charges with equal surface charge densities. Determine the electric potential at their common centre.</h4>
+        <p><strong>Solution:</strong><br>
+        Let the surface charge density be $\sigma$.<br>
+        * Charge on outer sphere (radius $R$): $Q_1 = 4\pi R^2 \sigma$<br>
+        * Charge on inner sphere (radius $r$): $Q_2 = 4\pi r^2 \sigma$<br>
+        Potential at the common centre:</p>
+        <div class="formula-box">
+            $$V = \frac{k Q_1}{R} + \frac{k Q_2}{r} = \frac{k (4\pi R^2 \sigma)}{R} + \frac{k (4\pi r^2 \sigma)}{r} = 4\pi k \sigma (R + r) = \frac{\sigma}{\varepsilon_0}(R + r)$$
+        </div>
+    </div>
+
+    <!-- Question 8 -->
+    <div class="example-box">
+        <h4>8. An electron is accelerated through a potential difference of $100\text{ V}$. Calculate its speed.</h4>
+        <p><strong>Solution:</strong><br>Using conservation of energy ($qV = \frac{1}{2}mv^2$):</p>
+        <div class="formula-box">
+            $$v = \sqrt{\frac{2qV}{m}} = \sqrt{\frac{2 \times 1.6 \times 10^{-19}\text{ C} \times 100\text{ V}}{9.11 \times 10^{-31}\text{ kg}}} \approx 5.93 \times 10^6\text{ m/s}$$
+        </div>
+    </div>
+
+    <!-- Question 9 -->
+    <div class="example-box">
+        <h4>9. An infinite plane sheet of charge density $10^{-8}\text{ Cm}^{-2}$ is held in air. In this situation, how far apart are two equipotential surface whose potential difference is $5\text{ V}$?</h4>
+        <p><strong>Solution:</strong><br>Electric field of an infinite plane sheet: $E = \frac{\sigma}{2\varepsilon_0}$.<br>Distance between equipotential surfaces:</p>
+        <div class="formula-box">
+            $$d = \frac{\Delta V}{E} = \frac{2\varepsilon_0 \Delta V}{\sigma} = \frac{2 \times (8.85 \times 10^{-12}\text{ F/m}) \times 5\text{ V}}{10^{-8}\text{ Cm}^{-2}} = 8.85 \times 10^{-3}\text{ m} = 8.85\text{ mm}$$
+        </div>
+    </div>
+
+    <!-- Question 10 -->
+    <div class="example-box">
+        <h4>10. Three charges $Q, +q,$ and $+q$ are placed to the vertices of an equilateral triangle of length $L$. If the actual electrostatic energy of the system is zero, find the value of $Q$.</h4>
+        <p><strong>Solution:</strong><br>Total electrostatic potential energy $U = k \left( \frac{Qq}{L} + \frac{Qq}{L} + \frac{q^2}{L} \right) = 0$</p>
+        <div class="formula-box">
+            $$\frac{k}{L} (2Qq + q^2) = 0 \implies 2Qq + q^2 = 0 \implies Q = -\frac{q}{2}$$
+        </div>
+    </div>
+
+    <!-- Question 11 -->
+    <div class="example-box">
+        <h4>11. Electric field strength at a point due to a point charge is $70\text{ NC}^{-1}$ and electric potential at that point is $10\text{ JC}^{-1}$. Calculate the magnitude of the point charge.</h4>
+        <p><strong>Solution:</strong><br>$E = \frac{kQ}{r^2} = 70$ and $V = \frac{kQ}{r} = 10 \implies r = \frac{V}{E} = \frac{10}{70} = \frac{1}{7}\text{ m}$.<br>Using $V = \frac{kQ}{r}$:</p>
+        <div class="formula-box">
+            $$10 = \frac{9 \times 10^9 \cdot Q}{1/7} \implies Q \approx 1.59 \times 10^{-10}\text{ C} \; (0.159\text{ nC})$$
+        </div>
+    </div>
+
+    <!-- Question 12 -->
+    <div class="example-box">
+        <h4>12. A point charge $Q_1 = 240\,\mu\text{C}$ is held stationary at the origin. If a second point charge $Q_2 = -4.34\text{ C}$ moves from the point $(x,y) = (0.15\text{ m}, 0\text{ m})$ to the point $(x,y) = (0.25\text{ m}, 0.25\text{ m})$, how much work is done by the electric force on $Q_2$?</h4>
+        <p><strong>Solution:</strong><br>Initial distance $r_1 = 0.15\text{ m}$, Final distance $r_2 = \sqrt{0.25^2 + 0.25^2} \approx 0.3536\text{ m}$.<br>Work done by electric force:</p>
+        <div class="formula-box">
+            $$W = k Q_1 Q_2 \left(\frac{1}{r_1} - \frac{1}{r_2}\right) = (9 \times 10^9)(240 \times 10^{-6})(-4.34)\left(\frac{1}{0.15} - \frac{1}{0.3536}\right) \approx -3.6 \times 10^7\text{ J}$$
+        </div>
+    </div>
+
+    <!-- Question 13 -->
+    <div class="example-box">
+        <h4>13. An electric dipole of charges $+2.0\text{ nC}$ and $-2.0\text{ nC}$ separated by a distance of $0.1\text{ mm}$ is placed in vacuum. Calculate the electric field strength and electric potential at point $P$ on the perpendicular bisector of the dipole such that $P$ is $10\text{ cm}$ from the centre of the dipole. Calculate the work done on placing a charge of $+2\text{ nC}$ at point $P$.</h4>
+        <p><strong>Solution:</strong><br>
+        * Electric potential $V = 0\text{ V}$ on the perpendicular bisector of an electric dipole.<br>
+        * Electric field strength $E = \frac{kp}{r^3} = \frac{(9 \times 10^9) \times (2.0 \times 10^{-9} \times 0.1 \times 10^{-3})}{(0.1)^3} = 1.8\text{ NC}^{-1}$.<br>
+        * Work done on placing $+2\text{ nC}$ at $P$: $W = q' V = (2.0\text{ nC}) \times 0 = 0\text{ J}$.</p>
+    </div>
+
+    <!-- Question 14 -->
+    <div class="example-box">
+        <h4>14. Two point charges $Q_1 = 2.4\,\mu\text{C}$ and $Q_2 = -6.5\,\mu\text{C}$ are $+0.10\text{ m}$ apart. Point A is midway between them; point B is $0.08\text{ m}$ from $Q_1$ and $0.02\text{ m}$ from $Q_2$. Calculate the work done by the electric field on charge $Q_1 = 2.4\,\mu\text{C}$ that travels from point B to point A.</h4>
+        <p><strong>Solution:</strong><br>
+        Potential at $A$ due to $Q_2$: $V_A = \frac{k Q_2}{0.05} = -1.17 \times 10^6\text{ V}$.<br>
+        Potential at $B$ due to $Q_2$: $V_B = \frac{k Q_2}{0.02} = -2.925 \times 10^6\text{ V}$.<br>
+        Work done by electric field:</p>
+        <div class="formula-box">
+            $$W = Q_1 (V_B - V_A) = (2.4 \times 10^{-6})(-2.925 \times 10^6 - (-1.17 \times 10^6)) = -4.212\text{ J}$$
+        </div>
+    </div>
+
+    <!-- Question 15 -->
+    <div class="example-box">
+        <h4>15. A small sphere with a mass of $1.50\text{ g}$ hangs by a thread between two parallel vertical plates $5.00\text{ cm}$ apart. The plates are insulated and have uniform surface charge densities $+\sigma$ and $-\sigma$. The charge on the sphere is $Q = 8.9\,\mu\text{C}$. Calculate the potential difference between the plates that will cause the thread to assume an angle of $30^\circ$ with the vertical.</h4>
+        <p><strong>Solution:</strong><br>Using equilibrium conditions ($\tan 30^\circ = \frac{F_e}{mg} = \frac{QV}{mg d}$):</p>
+        <div class="formula-box">
+            $$V = \frac{mg d \tan 30^\circ}{Q} = \frac{(1.50 \times 10^{-3}\text{ kg}) \times 9.8\text{ m/s}^2 \times 0.05\text{ m} \times \tan 30^\circ}{8.9 \times 10^{-6}\text{ C}} \approx 47.68\text{ V}$$
+        </div>
+    </div>
+
+    <!-- Question 16 -->
+    <div class="example-box">
+        <h4>16. A point charge $Q$ is located at the centre of a thin ring of radius $R$ with uniformly distributed charge $-Q$. Find the magnitude of the electric field strength $E$ at a point lying on the axis of the ring at a distance $x$ from its centre, if $x \gg R$.</h4>
+        <p><strong>Solution:</strong><br>
+        * Electric field due to the point charge at centre: $E_{\text{point}} = \frac{kQ}{x^2}$<br>
+        * Electric field due to the ring of charge $-Q$ at distance $x$: $E_{\text{ring}} \approx -\frac{kQ}{x^2}$<br>
+        Total electric field $E = E_{\text{point}} + E_{\text{ring}} = \frac{kQ}{x^2} - \frac{kQ}{x^2} = 0$.</p>
+    </div>
+    <div class="topic-header">
+        <h3>8.3 Capacitors</h3>
+    </div>
+    <p>Capacitors are electric circuit components used for storing charges or energy. To store energy in a capacitor, electrons (charges) are transferred from one conductive plate to the other so that one plate has a net negative charge and the other has an equal amount of positive charge. This process is called <strong>charging of a capacitor</strong>.</p>
+    
+    <p>It requires energy to do the work of moving these charges through the resulting potential difference. <strong>The work done is stored as electric potential energy in the capacitor.</strong></p>
+
+    <div class="law-quote">
+        Note that, at each instant of time, the net charge of a capacitor is ideally zero.
+    </div>
+        <h4>Types of Capacitor</h4>
+    <p>A capacitor is a device consisting of two or more parallel conductive (metal) plates not connected or touching each other, but are electrically separated either by air or by some form of a good insulating material such as waxed paper, mica, ceramic, plastic, or some form of a liquid gel. The insulating layer between the plates is commonly called a <strong>dielectric</strong>.</p>
+
+    <p>Capacitors range from those with very small size in storage capacity like those used in oscillators or radio circuits, up to large capacity types, used in high voltage power correction and smoothing circuits. The comparisons between different types of capacitors are generally made with regards to the dielectric material used between the plates.</p>
+
+    <p>Types of capacitors include air capacitor, paper capacitor, electrolyte capacitor, and mica capacitor. For example, a paper capacitor uses paper dielectric, while an air capacitor uses air as dielectric material. Capacitors can have fixed or variable capacitance value. Variable capacitors are used in tuned circuits such as in AM radios.</p>
+
+    <img src="fig8_23.png" alt="Figure 8.23: Types of capacitor" class="note-image">
+        <h4>Capacitance of Capacitors</h4>
+    <p>The amount of charge a capacitor can store depends on the value of capacitance of the capacitor. The capacitance \(C\) of a capacitor is defined as the ratio of the magnitude of the charge on either plate to the magnitude of the potential difference between the plates. It is the amount of charge required to raise a unit potential difference between its plates. Capacitance \(C\) is measured in Farad (F).</p>
+
+    <div class="formula-box">
+        \[
+1 \text{ Farad} = 1 \text{ coulomb/volt}
+\]
+    </div>
+
+    <p>Other units of capacitance are just multiples of the farad. For example, microfarad (\(1\ \mu F = 10^{-6}\ F\)) and picofarad (\(1\ pF = 10^{-12}\ F\)). Some capacitors are designed to store significantly higher energy (large number of charges) ranging from few farads to even thousands of farads. These capacitors are termed as supercapacitors, ultracapacitors, or double layer capacitors.</p>
+
+    <p>A capacitor can be neutral, charging, or discharging. Suppose a capacitor with plates \(M\) and \(N\) is connected to a battery of e.m.f, \(V\). When the switch \(S\) is open, the capacitor plates are neutral. When the switch is closed, the electrons from plate \(M\) will be driven by the battery and start accumulating on plate \(N\). This movement of electrons creates potential difference between plates \(M\) and \(N\). The motion will stop only when the voltage across capacitor \(C\) (\(V_c\)) becomes equal to \(V\), less the potential difference across \(R\).</p>
+
+    <img src="fig8_25.png" alt="Figure 8.25: Capacitor charging circuit" class="note-image">
+
+    <p>It should be noted that the energy required to transfer electrons from one plate to the other is provided by the battery. It is this energy which the capacitor stores between its plates. The electrons do not cross the gap between plates due to the presence of dielectric material between the plates.</p>
+
+    <p>Experiments show that the quantity of charge \(Q\) on a capacitor \(C\) is linearly proportional to the potential difference between the conductors; that is, \(Q \propto V\). Therefore, \(Q = kV\) where \(k\) is a constant of proportionality called capacitance; denoted by \(C\).</p>
+
+    <div class="formula-box">
+        \[
+C = \frac{Q}{V} \quad (8.27)
+\]
+    </div>
+        <h4>Capacitance of a Parallel Plate Capacitor</h4>
+    <p>Consider a capacitor consisting of two parallel conducting plates, each of area \(A\) separated by a distance \(d\) that is small compared to the dimensions of plates. When the plates are charged, the electric field between the plates is uniform. Each plate is connected to one terminal of a battery, which acts as a source of potential difference. Let us assume the plate acquires charge \(Q\).</p>
+
+    <img src="fig8_26.png" alt="Figure 8.26: Charged plates of a parallel plate capacitor" class="note-image">
+
+    <p>The magnitude of the uniform electric field due to charge \(Q\) on the plate with surface area \(A\) is given by:</p>
+    
+    <div class="formula-box">
+        \[
+E = \frac{\sigma}{\varepsilon_o} = \frac{Q}{A\varepsilon_o}
+\]
+    </div>
+
+    <p>Since the field is uniform, the potential difference between the plates is \(V = Ed\). It then follows that:</p>
+
+    <div class="formula-box">
+        \[
+V = \frac{Qd}{A\varepsilon_o}
+\]
+    </div>
+
+    <p>Then,</p>
+
+    <div class="formula-box">
+        \[
+\frac{Q}{V} = \frac{A\varepsilon_o}{d} \quad (8.28)
+\]
+    </div>
+"
+    <p>Comparing equations (8.27) and (8.28), you will get:</p>
+
+    <div class="formula-box">
+        \[
+C = \frac{A\varepsilon_o}{d} \quad (8.29)
+\]
+    </div>
+
+    <p>If the capacitor is made of any \(N\) parallel plates, then,</p>
+
+    <div class="formula-box">
+        \[
+C = \frac{(N-1)A\varepsilon_o}{d}
+\]
+    </div>
+
+    <p>Thus, the capacitance of a parallel-plate capacitor is directly proportional to the area of its plates and inversely proportional to the plate separation.</p>
+        <h4>Factors Affecting Capacitance of a Capacitor</h4>
+    <p>From equation (8.29), the capacitance of the capacitor depends on the surface area of the plate, distance between the plates, and dielectric material used.</p>
+
+    <h4>(a) Surface area</h4>
+    <p>The capacitance of a capacitor increases as surface area increases. That is, capacitance is proportional to the surface area of the plate. The larger the surface area, the larger the charge accumulated. Therefore, the construction of capacitors is such that, the area of the parallel plates are large enough.</p>
+
+    <h4>(b) Distance between the plates</h4>
+    <p>Capacitance of a capacitor is inversely proportional to the distance between the plates. That is, the larger the distance between the plates, the smaller the capacitance of the capacitor and vice versa.</p>
+
+    <h4>(c) Dielectric material</h4>
+    <p>Capacitance of a capacitor depends on the dielectric constant of the material used between the plates. Dielectric constant of the material is the ratio of capacitance of a capacitor with dielectric material to capacitance without dielectric material (with air or vacuum).</p>
+
+    <p>Without dielectric material, \(C_o = \frac{A\varepsilon_o}{d}\) and with dielectric material, \(C = \frac{A\varepsilon}{d}\). Therefore,</p>
+
+    <div class="formula-box">
+        \[
+\text{dielectric constant}, \varepsilon_r = \frac{C}{C_o}, \quad \varepsilon_r = \frac{\varepsilon}{\varepsilon_o}
+\]
+    </div>
+
+    <p>Also, \(\varepsilon_r\) is called the relative permittivity of the dielectric material. Some materials offer less opposition to field flux for a given amount of electric field force. Materials with a greater permittivity allow for more field flux (offer less opposition), and thus a greater collected charge for any given amount of field force (applied voltage).</p>
+
+    <img src="fig8_27.png" alt="Figure 8.27: Effect of a dielectric on capacitance of a capacitor" class="note-image">
+
+    <h4>Action of dielectric material</h4>
+    <p>If a dielectric material contains polar molecules, they will generally be in random orientation when no electric field is applied. Application of electric field polarizes the material by orienting the dipole moments of the polar molecule. The dipoles are aligned in the direction of the field, and the electrons in the opposite direction.</p>
+
+    <p>Thus, each polarized molecule has an excess of positive charge on one end, and an excess of negative charge on the other end. These charges are of opposite signs to the charges on the plates, and so reduce the potential difference between the plates.</p>
+
+    <img src="fig8_28.png" alt="Figure 8.28: Capacitor with partially filled dielectric" class="note-image">
+
+    <p>Consider the dielectric material of permittivity \(\varepsilon\) partially filling between the parallel plate capacitor. The voltage across the plates is \(V = Ed\). Hence, \(V = V_{air} + V_{dielectric}\),</p>
+
+    <div class="formula-box">
+        \[
+V = E(d-t) + E_i t
+\]
+    </div>
+    
+    <p>Therefore,</p>
+
+    <div class="formula-box">
+        \[
+V = E(d-t) + \frac{E}{\varepsilon_r}t \quad (8.30)
+\]
+    </div>
+
+    <p>where \(E_i = \frac{E}{\varepsilon_r}\) and \(t\) is the thickness of the dielectric material.</p>
+
+    <p>Using the relationship of \(E\) and \(Q\) and simplifying the equation (8.30);</p>
+
+    <div class="formula-box">
+        \[
+\frac{Q}{V} = \frac{A\varepsilon_o}{(d-t) + \frac{t}{\varepsilon}}
+\]
+    </div>
+
+    <p>Since \(\frac{Q}{V}\) is the capacitance of a capacitor, then,</p>
+
+    <div class="formula-box">
+        \[
+C = \frac{A\varepsilon_o}{(d-t) + \frac{t}{\varepsilon_r}}
+\]
+    </div>
+
+    <p>If there is no dielectric material between the plates (plates in vacuum) \(t=0\), then, \(C_o = \frac{A\varepsilon_o}{d}\).</p>
+
+    <p>If the dielectric slab fills completely the space between the plates that is, \(d=t\), then, \(C = \frac{A\varepsilon_o\varepsilon_r}{d}\) hence, \(C = C_o\varepsilon_r\).</p>
+
+    <div class="example-box">
+        <h4>Example 8.14</h4>
+        <p>A parallel plate capacitor having plate area \(100\text{ cm}^2\) and separation \(1.0\text{ mm}\) holds a charge of \(0.12\ \mu C\) when connected to a \(120\text{ V}\) battery. Find the dielectric constant of the material filling the gap.</p>
+        
+        <p><strong>Solution</strong></p>
+        <p>From equation (8.29), \(C_o = \frac{A\varepsilon_o}{d}\), then capacitance with no dielectric material is,</p>
+        <div class="formula-box">
+            \[
+C_o = \frac{8.854 \times 10^{-12} \text{ C}^2\text{N}^{-1}\text{m}^{-2} \times 100 \times 10^{-4} \text{ m}^2}{1.0 \times 10^{-3} \text{ m}}
+\]
+        </div>
+        <div class="formula-box">
+            \[
+C_o = 8.854 \times 10^{-11} \text{ F}
+\]
+        </div>
+        
+        <p>The capacitance with dielectric material,</p>
+        <div class="formula-box">
+            \[
+C = \frac{Q}{V} = \frac{0.12 \times 10^{-6} \text{ C}}{120 \text{ V}} = 1 \times 10^{-9} \text{ F}
+\]
+        </div>
+        
+        <p>The dielectric constant is;</p>
+        <div class="formula-box">
+            \[
+\varepsilon_r = \frac{C}{C_o} = \frac{1 \times 10^{-9} \text{ F}}{8.854 \times 10^{-11} \text{ F}} = 11.3
+\]
+        </div>
+        <p>Therefore, the dielectric constant of the material is 11.3.</p>
+    </div>
+
+        <h4>Combinations of Capacitors</h4>
+    <p>A capacitor with certain capacitance may be required in practice although they may not be commercially available. The required specification can be obtained by combining capacitors. Many combinations are possible, but the simplest combinations are a series connection or a parallel connection. In these combinations two or more capacitors are often involved.</p>
+
+    <h4>Capacitors in series</h4>
+    <p>A schematic diagram of a series connection is shown in Figure 8.29. Three uncharged capacitors of capacitances \(C_1, C_2\), and \(C_3\) are connected across a battery of constant potential \(V\). Let the charge \(Q\) be placed on the plates of each capacitor.</p>
+
+    <img src="fig8_29.png" alt="Figure 8.29: Capacitors in series" class="note-image">
+
+    <p>It follows that, \(V = V_1 + V_2 + V_3\). From equation (8.27), it can be shown that;</p>
+
+    <div class="formula-box">
+        \[
+V = \frac{Q}{C_1} + \frac{Q}{C_2} + \frac{Q}{C_3}, \quad V = Q\left(\frac{1}{C_1} + \frac{1}{C_2} + \frac{1}{C_3}\right)
+\]
+    </div>
+
+    <div class="formula-box">
+        \[
+\frac{V}{Q} = \left(\frac{1}{C_1} + \frac{1}{C_2} + \frac{1}{C_3}\right)
+\]
+    </div>
+
+    <p>The quantity, \(\frac{Q}{V}\) is the equivalent capacitance \(C_{eq}\) of a single capacitor of which charge \(Q\) and the potential difference \(V\) is the same as for the combination. Therefore, the combination of capacitors can be replaced by an equivalent capacitor of capacitance \(C_{eq}\) obtained by,</p>
+
+    <div class="formula-box">
+        \[
+\frac{1}{C_{eq}} = \left(\frac{1}{C_1} + \frac{1}{C_2} + \frac{1}{C_3}\right)
+\]
+    </div>
+
+    <p>Generally, for \(n\) number of capacitors connected in series, its effective (equivalent) capacitance is given by,</p>
+
+    <div class="formula-box">
+        \[
+\frac{1}{C_{eq}} = \frac{1}{C_1} + \frac{1}{C_2} + \frac{1}{C_3} + \dots + \frac{1}{C_n} \quad \text{or} \quad \sum_{i=1}^{n} \frac{1}{C_i}
+\]
+    </div>
+
+    <p>For two capacitors in series, the effective capacitance is,</p>
+
+    <div class="formula-box">
+        \[
+C_{eq} = \frac{C_1C_2}{C_1 + C_2}
+\]
+    </div>
+    
+    <p>For three capacitors in series,</p>
+
+    <div class="formula-box">
+        \[
+C_{eq} = \frac{C_1C_2C_3}{C_1C_2 + C_2C_3 + C_1C_3}
+\]
+    </div>
+
+    <h4>Capacitors in parallel</h4>
+    <p>Capacitors are said to be connected in parallel when their positive terminals are connected together and their negative terminals are connected together. In this configuration, the potential difference for all individual capacitors is the same. Figure 8.30 shows the capacitances \(C_1, C_2\), and \(C_3\) connected in parallel across a battery of constant potential \(V\).</p>
+
+    <img src="fig8_30.png" alt="Figure 8.30: Capacitors in parallel" class="note-image">
+
+    <p>Let charge on capacitors \(C_1, C_2\), and \(C_3\) be \(Q_1, Q_2\) and \(Q_3\), respectively. The total charge \(Q\) of the combination, and thus the total charge on the equivalent capacitor is</p>
+
+    <div class="formula-box">
+        \[
+Q = Q_1 + Q_2 + Q_3
+\]
+    </div>
+    
+    <div class="formula-box">
+        \[
+Q = C_1V + C_2V + C_3V
+\]
+    </div>
+    
+    <div class="formula-box">
+        \[
+\frac{Q}{V} = C_1 + C_2 + C_3
+\]
+    </div>
+
+    <p>The quantity \(\frac{Q}{V}\) is the equivalent capacitance \(C_{eq}\) of the capacitors. Thus,</p>
+
+    <div class="formula-box">
+        \[
+C_{eq} = C_1 + C_2 + C_3
+\]
+    </div>
+
+    <p>Generally, for \(n\) capacitors connected in parallel, its effective (equivalent) capacitance is given by,</p>
+
+    <div class="formula-box">
+        \[
+C_{eq} = C_1 + C_2 + C_3 + \dots + C_n \quad \text{or} \quad \sum_{i=1}^{n} C_i
+\]
+    </div>
+        <h4>Energy Stored in a Capacitor</h4>
+
+    <p>Once the charging of a capacitor has begun, the addition of electrons to the negative plate involves doing work against the repulsive forces of electrons which are already there. Equally, the removal of electrons from the positive plate requires work to be done against the attractive forces on the positive charges on that plate. The work which is done is stored in the form of electrical potential energy.</p>
+
+    <p>To find the energy stored, suppose that a capacitor of capacitance \(C\) is already charged to a potential difference \(V\) and that the charge on its plate is \(Q\). If a small charge \(dQ\) is to be increased on the capacitor plates, the work \(dW\) is needed to do the transfer. Hence,</p>
+
+    <div class="formula-box">
+        \[
+dW = VdQ
+\]
+    </div>
+
+    <p>The total work \(W\) needed to increase the capacitor charge \(dQ\) from zero to \(Q\) is such that;</p>
+
+    <div class="formula-box">
+        \[
+W = \int_{0}^{W} dW = \int_{0}^{Q} VdQ
+\]
+    </div>
+
+    <div class="formula-box">
+        \[
+W = \int_{0}^{Q} \frac{Q}{C} dQ = \frac{Q^2}{2C} \quad (8.31)
+\]
+    </div>
+
+    <p>The other expressions for energy stored in the capacitor are;</p>
+
+    <div class="formula-box">
+        \[
+W = \frac{CV^2}{2} \quad \text{or} \quad W = \frac{QV}{2}
+\]
+    </div>
+
+    <p>This work done is stored as electric potential energy between the plates of the capacitor.</p>
+
+    <p>Therefore, equations for energy stored in the capacitor is \(\frac{CV^2}{2} = \frac{1}{2}QV = \frac{Q^2}{2C}\).</p>
+
+    <h4>Energy density of electric field</h4>
+    <p>The energy density denoted by \(\eta\) is defined as the electric potential energy stored per unit volume of the electric field (volume between the plates).</p>
+
+    <div class="formula-box">
+        \[
+\text{Energy density}, \eta = \frac{\text{total energy stored}}{\text{volume of electric field}}
+\]
+    </div>
+
+    <p>If the plate area is \(A\) and the separation is \(d\), the energy density of a parallel plate capacitor is</p>
+
+    <div class="formula-box">
+        \[
+\eta = \frac{\frac{1}{2}CV^2}{Ad} = \frac{1}{2} \frac{\left(\frac{\varepsilon_o A}{d}\right)(Ed)^2}{Ad}
+\]
+    </div>
+
+    <div class="formula-box">
+        \[
+\therefore \eta = \frac{1}{2}\varepsilon_o E^2 \quad (8.32)
+\]
+    </div>
+        <h4>Charging and Discharging a Capacitor</h4>
+
+    <p>When a voltage is applied across the terminals of a capacitor, the potential cannot rise to its final value instantaneously. As the charge builds up, it tends to repel addition of further charge. The rate at which a capacitor can be charged or discharged depends on its capacitance and the resistance of the circuit through which it is being charged or discharged. This fact makes a capacitor to be a very useful component in timing circuits needed in variety of circuits ranging from clocks to computers.</p>
+
+    <h4>Charging a capacitor</h4>
+    <p>Suppose the capacitor in Figure 8.32 was initially uncharged; then, potential difference \(V_c\) across it is zero at \(t=0\). The switch, \(S\) is closed and the capacitor starts charging and the voltage \(V_c\) increases and the potential difference across the resistor \(R\), \(V_R\) decreases.</p>
+
+    <img src="fig8_32.png" alt="Figure 8.32: Charging of a capacitor" class="note-image">
+
+    <p>At an instant of time \(t\), \(V = V_R + V_c\), then,</p>
+
+    <div class="formula-box">
+        \[
+V = IR + \frac{Q}{C} \quad \text{and} \quad I = \frac{V}{R} - \frac{Q}{RC} = \frac{VC - Q}{RC}
+\]
+    </div>
+
+    <div class="law-quote">
+        Note that, current \(I\) (\(dQ/dt\)) is the rate at which positive charge arrives at the top (positive) plate of the capacitor.
+    </div>
+
+    <div class="formula-box">
+        \[
+I = \frac{dQ}{dt} = \frac{VC-Q}{RC}; \quad \frac{dQ}{VC-Q} = \frac{dt}{RC}
+\]
+    </div>
+
+    <p>Integrating both sides;</p>
+
+    <div class="formula-box">
+        \[
+\int_{0}^{Q} \frac{dQ}{Q-VC} = -\frac{1}{RC} \int_{0}^{t} dt
+\]
+    </div>
+
+    <div class="formula-box">
+        \[
+\ln\left(\frac{Q-VC}{-CV}\right) = -\frac{t}{RC}, \text{ which gives}
+\]
+    </div>
+
+    <div class="formula-box">
+        \[
+\frac{VC-Q}{CV} = e^{-\frac{t}{RC}}. \text{ Therefore,}
+\]
+    </div>
+
+    <div class="formula-box">
+        \[
+Q = VC\left(1 - e^{-\frac{t}{RC}}\right) \quad (8.33)
+\]
+    </div>
+
+    <p>Initially, at \(t=0\), \(Q = VC(1-e^0) = 0\).</p>
+
+    <p>At an infinity time of charging \(Q = VC\) which is the final maximum charge on plates of the capacitor when fully charged. The quantity \(RC\) in equation (8.33) is called the <strong>time constant</strong>, denoted by \(\tau\). It is a measure of how quickly the capacitor charges. When \(\tau\) is small, the capacitor charges quickly, when \(\tau\) is large, the charging takes more time.</p>
+
+    <p>An alternative to equation (8.33) is that of instantaneous current \(I\) instead of charge \(Q\). Taking time derivative of \(Q\) in equation (8.33),</p>
+
+    <div class="formula-box">
+        \[
+I = \frac{dQ}{dt} = \frac{V}{R} e^{-\frac{t}{RC}} \quad \text{where} \quad \frac{V}{R} = I_o \text{ (this is maximum possible current)}
+\]
+    </div>
+
+    <div class="formula-box">
+        \[
+I = I_o e^{-\frac{t}{RC}} \quad (8.34)
+\]
+    </div>
+
+    <p>Equations (8.33) and (8.34) can be represented graphically as shown in Figure 8.33.</p>
+
+    <img src="fig8_33.png" alt="Figure 8.33: Variation of (a) charge versus time and (b) current versus of charging capacitor" class="note-image">
+
+    <h4>Discharging a capacitor</h4>
+    <p>Suppose a fully charged capacitor is connected to a resistor with an open switch (Figure 8.34). The switch is closed at \(t=0\), at this time the charge on the plates of a capacitor is \(Q_o\). The capacitor then discharges through the resistor, and eventually decreases to zero.</p>
+
+    <img src="fig8_34.png" alt="Figure 8.34: Discharging a capacitor" class="note-image">
+
+    <p>At an instant of time \(t\), \(V_R + V_c = 0\),</p>
+
+    <div class="formula-box">
+        \[
+V_R = -V_c \text{ hence, } IR = -\frac{Q}{C}. \text{ But current is the rate of change of flowing charge, hence,}
+\]
+    </div>
+
+    <div class="formula-box">
+        \[
+\frac{dQ}{dt} = -\frac{Q}{RC}. \text{ It follows that,}
+\]
+    </div>
+
+    <div class="formula-box">
+        \[
+\int_{Q_o}^{Q} \frac{dQ}{Q} = -\int_{0}^{t} \frac{dt}{RC}; \text{ integrating and rearranging you get;}
+\]
+    </div>
+
+    <div class="formula-box">
+        \[
+\ln\left(\frac{Q}{Q_o}\right) = -\frac{t}{RC}. \text{ Applying the exponent to both sides;}
+\]
+    </div>
+
+    <div class="formula-box">
+        \[
+Q = Q_o e^{-\frac{t}{RC}} \quad (8.35)
+\]
+    </div>
+
+    <p>The instantaneous currents \(I\), is the time derivative of \(Q\) in equation (8.35),</p>
+
+    <div class="formula-box">
+        \[
+I = \frac{dQ}{dt} = -\frac{Q_o}{RC} e^{-\frac{t}{RC}}
+\]
+    </div>
+
+    <div class="formula-box">
+        \[
+I = -I_o e^{-\frac{t}{RC}} \quad (8.36)
+\]
+    </div>
+
+    <p>Graphically, equations (8.35) and (8.36) are as shown in Figure 8.35.</p>
+
+    <img src="fig8_35.png" alt="Figure 8.35: Variation of (a) charge versus time and (b) current versus time of a discharging capacitor" class="note-image">
+            <h4>Exercise 8.3 -Solved problems</h4>
+           <div class="example-box">
+            <h4>Question 1</h4>
+        <p><strong>Problem:</strong> A $500\ \mu\text{F}$ capacitor with a charge of $300\ \mu\text{C}$ is discharged through a resistor. (a) What is the initial discharge current? (b) What is the current after $20\ \text{s}$?</p>
+     
+            <p><strong>Note on Missing Resistance ($R$):</strong> Standard exponential capacitor discharge requires the circuit resistance $R$ (or time constant $\tau = RC$) to calculate numerical values for initial current $I_0 = \frac{V_0}{R} = \frac{Q_0}{RC}$ and current at time $t$, $I(t) = I_0 e^{-t/(RC)}$.</p>
+            <p><strong>Given Data:</strong></p>
+            <ul>
+                <li>Capacitance, $C = 500\ \mu\text{F} = 5.0 \times 10^{-4}\ \text{F}$</li>
+                <li>Initial charge, $Q_0 = 300\ \mu\text{C} = 3.0 \times 10^{-4}\ \text{C}$</li>
+                <li>Initial potential difference, $V_0 = \frac{Q_0}{C} = \frac{300\ \mu\text{C}}{500\ \mu\text{F}} = 0.60\ \text{V}$</li>
+            </ul>
+            <p><strong>(a) Initial discharge current ($I_0$):</strong></p>
+            <div class="formula-box">
+                $$I_0 = \frac{V_0}{R} = \frac{Q_0}{RC} = \frac{0.60}{R}\ \text{A} = \frac{6.0 \times 10^{-4}}{R}\ \text{A}$$
+            </div>
+            <p><strong>(b) Current after $t = 20\ \text{s}$:</strong></p>
+            <div class="formula-box">
+                $$I(20) = I_0 e^{-20/(RC)} = \frac{0.60}{R} e^{-40000/R}\ \text{A}$$
+            </div>
+            <p>Once the resistance $R$ (in $\Omega$) is provided, substitute $R$ directly into the expressions above to obtain exact numerical values.</p>
+            </div>
+           <div class="example-box">
+            <h4>Question 2</h4>
+        <p><strong>Problem:</strong> Describe the charging and discharging of a capacitor through a resistor.</p>
+            <h4>1. Charging Through a Resistor</h4>
+            <ul>
+                <li>When a capacitor of capacitance $C$ is connected across a DC source of EMF $V_0$ in series with a resistor $R$, charge flows onto the capacitor plates and current flows through the circuit.</li>
+                <li>At $t = 0$, the capacitor is uncharged ($q = 0$, $V_C = 0$), so the full source voltage appears across the resistor and the charging current reaches its maximum value: $I_0 = \frac{V_0}{R}$.</li>
+                <li>As charge $q(t)$ builds up on the plates, the opposing potential difference across the capacitor ($V_C = \frac{q}{C}$) increases, reducing the potential drop across the resistor ($V_R = V_0 - \frac{q}{C}$). Consequently, the charging current decreases exponentially with time.</li>
+                <li>Charging equations:
+                    $$q(t) = Q_0\left(1 - e^{-t/RC}\right), \qquad I(t) = \frac{V_0}{R}e^{-t/RC}$$
+                    where $Q_0 = CV_0$ is the maximum charge and $\tau = RC$ is the time constant.
+                </li>
+            </ul>
+            <h4>2. Discharging Through a Resistor</h4>
+            <ul>
+                <li>When a charged capacitor (initial charge $Q_0$, initial p.d. $V_0 = \frac{Q_0}{C}$) is disconnected from the charging source and connected across a resistor $R$, stored charge flows back through the resistor until the potential difference across the plates drops to zero.</li>
+                <li>At $t = 0$ (when discharge begins), the initial discharge current is at its maximum magnitude: $I_0 = \frac{V_0}{R} = \frac{Q_0}{RC}$.</li>
+                <li>As charge leaves the plates, the capacitor voltage decreases, causing both the remaining charge and the discharge current to decay exponentially with time.</li>
+                <li>Discharging equations:
+                    $$q(t) = Q_0 e^{-t/RC}, \qquad I(t) = I_0 e^{-t/RC}$$
+                </li>
+            </ul>
+        </div>
+          <div class="example-box">
+            <h4>Question 3</h4>
+        <p><strong>Problem:</strong> Derive an expression for the energy stored in a capacitor of capacitance $C$ having a charge $Q$ on its plates and hence, or otherwise, deduce the energy stored by a parallel plate capacitor per unit volume in terms of the electric field intensity $E$ and the permittivity of free space $\varepsilon_0$.</p>
+   
+            <h4>Part 1: Energy Stored in a Capacitor</h4>
+            <p>Suppose at an intermediate stage of charging, the capacitor has charge $q$ and potential difference $v = \frac{q}{C}$ between its plates. The small work done $dW$ to transfer an infinitesimal charge $dq$ from the negative plate to the positive plate is:</p>
+            <div class="formula-box">
+                $$dW = v\,dq = \frac{q}{C}\,dq$$
+            </div>
+            <p>Integrating from $q = 0$ to $q = Q$ gives the total work done (equal to the electrostatic potential energy $U$ stored):</p>
+            <div class="formula-box">
+                $$U = \int_0^Q \frac{q}{C}\,dq = \frac{1}{C}\left[\frac{q^2}{2}\right]_0^Q = \frac{Q^2}{2C} = \frac{1}{2}CV^2 = \frac{1}{2}QV$$
+            </div>
+            <h4>Part 2: Energy Stored per Unit Volume (Energy Density)</h4>
+            <p>For a parallel plate capacitor in vacuum (or air) with plate area $A$ and plate separation $d$:</p>
+            <ul>
+                <li>Capacitance: $C = \frac{\varepsilon_0 A}{d}$</li>
+                <li>Potential difference in terms of uniform electric field $E$: $V = Ed$</li>
+            </ul>
+            <p>Substituting $C$ and $V$ into $U = \frac{1}{2}CV^2$:</p>
+            <div class="formula-box">
+                $$U = \frac{1}{2}\left(\frac{\varepsilon_0 A}{d}\right)(Ed)^2 = \frac{1}{2}\varepsilon_0 E^2 (Ad)$$
+            </div>
+            <p>Since the volume between the plates is $\text{Volume} = Ad$, the energy stored per unit volume (energy density $u$) is:</p>
+            <div class="formula-box">
+                $$u = \frac{U}{Ad} = \frac{1}{2}\varepsilon_0 E^2$$
+            </div>
+        </div>
+        <div class="example-box">
+            <h4>Question 4</h4>
+        <p><strong>Problem:</strong> A charged capacitor of capacitance $4\ \text{F}$ is connected in series with a resistance $R$, micro ammeter, and key. What do you think will happen when the key is closed? If the time taken for the charge to reduce to half its maximum value is found to be $1.3 \times 10^{-3}\ \text{seconds}$, determine; (a) the circuit time constant. (b) the time taken for the charge on the capacitor to reduce to $1.25 \times 10^{-3}\ \text{C}$ from $7.5 \times 10^{-3}\ \text{C}$.</p>
+        
+            <p><strong>When the key is closed:</strong> The charged capacitor begins to discharge through the resistor $R$. The microammeter initially registers a deflection (current) that gradually decays toward zero as the charge on the capacitor decreases exponentially.</p>
+            <p><strong>Given:</strong> $C = 4\ \text{F}$, half-life $t_{1/2} = 1.3 \times 10^{-3}\ \text{s}$.</p>
+            <p><strong>(a) Circuit time constant ($\tau$):</strong></p>
+            <p>Using $q(t) = Q_0 e^{-t/\tau}$ with $q(t_{1/2}) = \frac{1}{2}Q_0$:</p>
+            <div class="formula-box">
+                $$\frac{1}{2} = e^{-t_{1/2}/\tau} \implies \tau = \frac{t_{1/2}}{\ln 2} = \frac{1.3 \times 10^{-3}}{0.693147} \approx 1.88 \times 10^{-3}\ \text{s} \quad (1.875 \times 10^{-3}\ \text{s})$$
+            </div>
+            <p><strong>(b) Time taken for charge to reduce from $Q_1 = 7.5 \times 10^{-3}\ \text{C}$ to $Q_2 = 1.25 \times 10^{-3}\ \text{C}$:</strong></p>
+            <p>Notice the ratio of charges:</p>
+            <div class="formula-box">
+                $$\frac{Q_2}{Q_1} = \frac{1.25 \times 10^{-3}}{7.5 \times 10^{-3}} = \frac{1}{6}$$
+            </div>
+            <p>Using $Q_2 = Q_1 e^{-\Delta t / \tau}$:</p>
+            <div class="formula-box">
+                $$\Delta t = \tau \ln\left(\frac{Q_1}{Q_2}\right) = (1.87545 \times 10^{-3}\ \text{s}) \times \ln(6) \approx (1.87545 \times 10^{-3})(1.791759) \approx 3.36 \times 10^{-3}\ \text{s}$$
+            </div>
+            </div>
+           <div class="example-box">
+            <h4>Question 5</h4>
+        <p><strong>Problem:</strong> Two identical charged spheres of charge $93\ \mu\text{C}$ are suspended by light inelastic strings of equal length of $29\ \text{cm}$. The strings make an angle of $40^\circ$ with each other. When suspended in a liquid of density $800\ \text{kg m}^{-3}$, the angle remains the same. If the density of the spheres is $2600\ \text{kg m}^{-3}$, determine the relative permittivity of the liquid.</p>
+            <p><strong>Given:</strong></p>
+            <ul>
+                <li>Charge on each sphere, $q = 93\ \mu\text{C} = 9.3 \times 10^{-5}\ \text{C}$</li>
+                <li>String length, $L = 29\ \text{cm} = 0.29\ \text{m}$</li>
+                <li>Angle between strings, $2\theta = 40^\circ \implies \theta = 20^\circ$ (angle of each string with the vertical)</li>
+                <li>Liquid density, $\rho_l = 800\ \text{kg m}^{-3}$</li>
+                <li>Sphere density, $\rho_s = 2600\ \text{kg m}^{-3}$</li>
+            </ul>
+            <p>Since the angle $\theta = 20^\circ$ remains unchanged in the liquid, the separation $r$ between the spheres is unchanged ($r = 2L\sin 20^\circ$). For each sphere in equilibrium:</p>
+            <ul>
+                <li>In air/vacuum: $\tan\theta = \dfrac{F_e}{mg}$</li>
+                <li>In liquid (with buoyant force $F_b = \dfrac{\rho_l}{\rho_s}mg$ and reduced electrostatic force $F_e' = \dfrac{F_e}{\varepsilon_r}$):
+                    $$\tan\theta = \frac{F_e'}{mg - F_b} = \frac{F_e / \varepsilon_r}{mg\left(1 - \frac{\rho_l}{\rho_s}\right)}$$
+                </li>
+            </ul>
+            <p>Equating the two expressions for $\tan\theta$:</p>
+            <div class="formula-box">
+                $$\frac{F_e}{mg} = \frac{F_e}{\varepsilon_r mg\left(1 - \frac{\rho_l}{\rho_s}\right)} \implies \varepsilon_r = \frac{1}{1 - \frac{\rho_l}{\rho_s}} = \frac{\rho_s}{\rho_s - \rho_l}$$
+            </div>
+            <p>Substituting $\rho_s = 2600\ \text{kg m}^{-3}$ and $\rho_l = 800\ \text{kg m}^{-3}$:</p>
+            <div class="formula-box">
+                $$\varepsilon_r = \frac{2600}{2600 - 800} = \frac{2600}{1800} = \frac{13}{9} \approx 1.44$$
+            </div>
+        </div>
+        <div class="example-box">
+            <h4>Question 6</h4>
+        <p><strong>Problem:</strong> Two capacitors of capacitances $2\ \mu\text{F}$ and $3\ \mu\text{F}$ are charged to p.d. of $100\ \text{V}$ and $250\ \text{V}$, respectively. Find: (a) The energy stored in each capacitor. (b) The loss in energy if the capacitors are connected together by wires with plates of similar charges joined. Account for the loss of energy.</p>
+            <p><strong>Given:</strong> $C_1 = 2\ \mu\text{F} = 2 \times 10^{-6}\ \text{F}$, $V_1 = 100\ \text{V}$; and $C_2 = 3\ \mu\text{F} = 3 \times 10^{-6}\ \text{F}$, $V_2 = 250\ \text{V}$.</p>
+            <p><strong>(a) Energy stored in each capacitor ($U = \frac{1}{2}CV^2$):</strong></p>
+            <div class="formula-box">
+                $$U_1 = \frac{1}{2}(2 \times 10^{-6})(100)^2 = 1.0 \times 10^{-2}\ \text{J} = 0.01\ \text{J}$$
+                $$U_2 = \frac{1}{2}(3 \times 10^{-6})(250)^2 = 9.375 \times 10^{-2}\ \text{J} = 0.09375\ \text{J}$$
+            </div>
+            <p>Initial total energy: $U_i = U_1 + U_2 = 0.01 + 0.09375 = 0.10375\ \text{J}$.</p>
+            <p><strong>(b) Energy loss when joined with like plates connected:</strong></p>
+            <p>Initial charges: $Q_1 = C_1 V_1 = 200\ \mu\text{C}$, $Q_2 = C_2 V_2 = 750\ \mu\text{C}$, so total charge $Q_{\text{total}} = 950\ \mu\text{C} = 9.5 \times 10^{-4}\ \text{C}$. Common potential:</p>
+            <div class="formula-box">
+                $$V_c = \frac{Q_1 + Q_2}{C_1 + C_2} = \frac{950\ \mu\text{C}}{5\ \mu\text{F}} = 190\ \text{V}$$
+            </div>
+            <p>Final total energy:</p>
+            <div class="formula-box">
+                $$U_f = \frac{1}{2}(C_1 + C_2)V_c^2 = \frac{1}{2}(5 \times 10^{-6})(190)^2 = 0.09025\ \text{J}$$
+            </div>
+            <p>Energy lost ($\Delta U = U_i - U_f$):</p>
+            <div class="formula-box">
+                $$\Delta U = 0.10375\ \text{J} - 0.09025\ \text{J} = 0.0135\ \text{J} \quad (1.35 \times 10^{-2}\ \text{J})$$
+            </div>
+            <p><strong>Account for the loss of energy:</strong> Charge flows through the connecting wires from the capacitor at higher potential ($250\ \text{V}$) to the one at lower potential ($100\ \text{V}$) until both reach $190\ \text{V}$. This current dissipates energy mainly as <strong>Joule heat</strong> in the resistance of the connecting wires/contacts, along with small amounts radiated as <strong>electromagnetic waves</strong> or sound/sparking if switching is abrupt.</p>
+        </div>
+        <div class="example-box">
+            <h4>Question 7</h4>
+        <p><strong>Problem:</strong> (a) (i) Explain what is meant by dielectric constant? (ii) A sheet of paper $40\ \text{mm}$ wide and $0.015\ \text{mm}$ thick between metal foil of the same width is used to make a $2.0\ \mu\text{F}$ capacitor. If the dielectric constant of the paper is $2.5$, what length of paper is required? (b) Two capacitors of capacitances $3.0\ \mu\text{F}$ and $5.0\ \mu\text{F}$ are connected to form a potential divider with a $5.0\ \mu\text{F}$ capacitor across a $6.0\ \text{V}$ battery. If the input voltage supply is $12.0\ \text{V}$ what are the two possible amounts of energy stored in a $3.0\ \mu\text{F}$ capacitor?</p>
+        
+            <p><strong>(a) (i) Dielectric constant ($\varepsilon_r$):</strong> The ratio of the capacitance of a capacitor with a given dielectric filling the space between its plates to the capacitance of the same capacitor with a vacuum (or air) between its plates; equivalently, the ratio of the permittivity of the dielectric material ($\varepsilon$) to the permittivity of free space ($\varepsilon_0$), $\varepsilon_r = \frac{C}{C_0} = \frac{\varepsilon}{\varepsilon_0}$.</p>
+            <p><strong>(a) (ii) Required length $L$ of paper:</strong></p>
+            <p>Given: $C = 2.0\ \mu\text{F} = 2.0 \times 10^{-6}\ \text{F}$, width $w = 40\ \text{mm} = 0.040\ \text{m}$, thickness $d = 0.015\ \text{mm} = 1.5 \times 10^{-5}\ \text{m}$, $\varepsilon_r = 2.5$, and $\varepsilon_0 \approx 8.854 \times 10^{-12}\ \text{F m}^{-1}$. With plate area $A = wL$:</p>
+            <div class="formula-box">
+                $$C = \frac{\varepsilon_r \varepsilon_0 w L}{d} \implies L = \frac{C d}{\varepsilon_r \varepsilon_0 w}$$
+            </div>
+            <div class="formula-box">
+                $$L = \frac{(2.0 \times 10^{-6})(1.5 \times 10^{-5})}{(2.5)(8.854 \times 10^{-12})(0.040)} = \frac{3.0 \times 10^{-11}}{8.854 \times 10^{-13}} \approx 33.9\ \text{m}$$
+            </div>
+            <p><strong>(b) Two possible energies stored in the $3.0\ \mu\text{F}$ capacitor:</strong></p>
+            <p>In a series potential divider across $V_{\text{total}} = 12.0\ \text{V}$, the voltage across the two capacitors sums to $12.0\ \text{V}$, and one has $6.0\ \text{V}$ across it. There are two cases:</p>
+            <ul>
+                <li><strong>Case 1:</strong> The $5.0\ \mu\text{F}$ capacitor is across $6.0\ \text{V}$, leaving $V_{3\mu\text{F}} = 12.0\ \text{V} - 6.0\ \text{V} = 6.0\ \text{V}$ across the $3.0\ \mu\text{F}$ capacitor:
+                    $$U_A = \frac{1}{2}(3.0 \times 10^{-6}\ \text{F})(6.0\ \text{V})^2 = 5.4 \times 10^{-5}\ \text{J} \quad (54\ \mu\text{J})$$
+                </li>
+                <li><strong>Case 2:</strong> The $3.0\ \mu\text{F}$ capacitor itself is across $6.0\ \text{V}$ (while the $5.0\ \mu\text{F}$ capacitor is across the remaining $6.0\ \text{V}$):
+                    $$U_B = \frac{1}{2}(3.0 \times 10^{-6}\ \text{F})(6.0\ \text{V})^2 = 5.4 \times 10^{-5}\ \text{J} \quad (54\ \mu\text{J})$$
+                </li>
+            </ul>
+            <p><em>Note:</em> Since $12.0\ \text{V} - 6.0\ \text{V} = 6.0\ \text{V}$, both configurations place $6.0\ \text{V}$ across the $3.0\ \mu\text{F}$ capacitor, giving $5.4 \times 10^{-5}\ \text{J}$ ($54\ \mu\text{J}$).</p>
+        </div>
+     <div class="example-box">
+            <h4>Question 8</h4>
+        <p><strong>Problem:</strong> (a) The plates of a parallel plate air capacitor consisting of circular plates each of radius $10\ \text{cm}$, placed $2\ \text{mm}$ apart, are connected to the terminals of an electrostatic voltmeter. The system is charged to give a reading of $100\ \text{V}$ on the voltmeter scale. The space between the plates is then filled with oil of dielectric constant $4.9$ and the voltmeter reading falls to $24\ \text{V}$. Calculate the capacitance of the voltmeter. You may assume that the voltage recorded by the voltmeter is proportional to the scale reading. (b) Two capacitors $C_1$ and $C_2$ are connected in series and then charged with a battery. The battery is disconnected and $C_1$ and $C_2$ still in series, are discharged through an $80\ \text{M}\Omega$ resistor. The time constant for the discharge is found to be $4.8\ \text{seconds}$. Calculate: (i) The capacitance of $C_1$ and $C_2$ in series; and (ii) The capacitance of $C_1$ if $C_2$ has a capacitance of $10\ \mu\text{F}$.</p>
+
+            <p><strong>(a) Capacitance of the voltmeter ($C_v$):</strong></p>
+            <p>Radius $r = 10\ \text{cm} = 0.10\ \text{m}$, plate separation $d = 2\ \text{mm} = 2.0 \times 10^{-3}\ \text{m}$, $\varepsilon_r = 4.9$, $\varepsilon_0 \approx 8.854 \times 10^{-12}\ \text{F m}^{-1}$.</p>
+            <p>Initial air-capacitor capacitance:</p>
+            <div class="formula-box">
+                $$C_0 = \frac{\varepsilon_0 \pi r^2}{d} = \frac{(8.854 \times 10^{-12})\pi(0.10)^2}{2.0 \times 10^{-3}} \approx 1.391 \times 10^{-10}\ \text{F} \quad (139.1\ \text{pF})$$
+            </div>
+            <p>With the capacitor and voltmeter in parallel, initial charge on the combined system ($C_0 + C_v$) at $V_i = 100\ \text{V}$ is $Q = (C_0 + C_v)V_i$. After inserting oil (capacitance becomes $\varepsilon_r C_0$), total charge is conserved and the voltage drops to $V_f = 24\ \text{V}$:</p>
+            <div class="formula-box">
+                $$(C_0 + C_v)(100) = (\varepsilon_r C_0 + C_v)(24)$$
+            </div>
+            <div class="formula-box">
+                $$100 C_0 + 100 C_v = 24\varepsilon_r C_0 + 24 C_v \implies 76 C_v = C_0(24\varepsilon_r - 100)$$
+            </div>
+            <p>Substitute $\varepsilon_r = 4.9$ ($24 \times 4.9 - 100 = 117.6 - 100 = 17.6$) and $C_0 \approx 1.3908 \times 10^{-10}\ \text{F}$:</p>
+            <div class="formula-box">
+                $$C_v = \frac{17.6}{76} C_0 = \frac{4.4}{19}(1.3908 \times 10^{-10}\ \text{F}) \approx 3.22 \times 10^{-11}\ \text{F} \quad (32.2\ \text{pF})$$
+            </div>
+
+            <p><strong>(b) (i) Equivalent series capacitance ($C_s$):</strong></p>
+            <p>Given $R = 80\ \text{M}\Omega = 8.0 \times 10^7\ \Omega$ and time constant $\tau = 4.8\ \text{s}$. Since $\tau = R C_s$:</p>
+            <div class="formula-box">
+                $$C_s = \frac{\tau}{R} = \frac{4.8\ \text{s}}{8.0 \times 10^7\ \Omega} = 6.0 \times 10^{-8}\ \text{F} = 0.060\ \mu\text{F}$$
+            </div>
+
+            <p><strong>(b) (ii) Capacitance of $C_1$ when $C_2 = 10\ \mu\text{F}$:</strong></p>
+            <div class="formula-box">
+                $$\frac{1}{C_s} = \frac{1}{C_1} + \frac{1}{C_2} \implies \frac{1}{C_1} = \frac{1}{0.060\ \mu\text{F}} - \frac{1}{10\ \mu\text{F}} = \frac{50}{3} - 0.1 = \frac{49.7}{3}\ \mu\text{F}^{-1}$$
+            </div>
+            <div class="formula-box">
+                $$C_1 = \frac{3}{49.7}\ \mu\text{F} \approx 0.0604\ \mu\text{F} \quad (6.04 \times 10^{-8}\ \text{F})$$
+            </div>
+            </div>
+     <div class="footer-credit">
+       <span>Author & Designer(IT): W.R.Ngonyani</span>
+       <span>Contact#: 0782469810</span>
+   </div>
+<script src="physics_form2.js"></script>
+</body>
+</html>
+
