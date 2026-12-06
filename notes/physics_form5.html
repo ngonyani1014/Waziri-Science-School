@@ -2606,30 +2606,52 @@
     $$v = \sqrt{\frac{Y}{\rho}}$$
 </div>
         <h4>3. Velocity of Sound in Liquid</h4>
+<p>
+    The velocity of sound in a liquid depends on its bulk modulus ($B$) and equilibrium density ($\rho$).
+    (a) Use dimensional analysis to relate $v$ and $B$.
+    (b) Find the velocity of sound in (i) seawater ($\rho = 1025\text{ kg m}^{-3}$, $B = 2.34 \times 10^{9}\text{ N m}^{-2}$) and (ii) ethanol ($\rho = 789\text{ kg m}^{-3}$, $B = 0.89 \times 10^{9}\text{ N m}^{-2}$).
+</p>
+    <p>
+        <strong>(a)</strong> Let $v = k B^a \rho^b$, where $k$ is a dimensionless constant. Using the dimensions $[v] = \text{LT}^{-1}$, $[B] = \text{ML}^{-1}\text{T}^{-2}$, and $[\rho] = \text{ML}^{-3}$:
+    </p>
+    <div class="formula-box">
+        $$\text{LT}^{-1} = (\text{ML}^{-1}\text{T}^{-2})^a (\text{ML}^{-3})^b = \text{M}^{a+b}\text{L}^{-a-3b}\text{T}^{-2a}$$
+    </div>
+    <p>
+        Equating powers of matching dimensions gives:
+    </p>
+    <ul>
+        <li>For $\text{T}$: $-2a = -1 \implies a = \frac{1}{2}$</li>
+        <li>For $\text{M}$: $a + b = 0 \implies \frac{1}{2} + b = 0 \implies b = -\frac{1}{2}$</li>
+        <li>Check $\text{L}$: $-a - 3b = -\frac{1}{2} - 3\left(-\frac{1}{2}\right) = 1$</li>
+    </ul>
+    <p>
+        With proportionality constant $k = 1$:
+    </p>
+    <div class="formula-box">
+        $$v = \sqrt{\frac{B}{\rho}}$$
+    </div>
 
-    <p>Liquids resist volume compression through their bulk modulus ($B$), making sound travel slower than in most solids but faster than in gases.</p>
-    <h4>Step-by-Step Derivation</h4>
-    <ol>
-        <li>Bulk modulus $B$ is the ratio of pressure change ($\Delta P$) to fractional volume decrease ($-\frac{\Delta V}{V}$):
-            <div class="formula-box">
-                $$B = -\frac{\Delta P}{\Delta V / V} \implies |\Delta P| = B\frac{|\Delta V|}{V}$$
-            </div>
-        </li>
-        <li>In a longitudinal wave of wavelength $\lambda$, a layer of thickness $\Delta x$ undergoes compression/expansion with fractional volume change of order $\frac{\Delta \xi}{\lambda}$ and restoring force $F = |\Delta P|A$.</li>
-        <li>Using Newton's second law ($F = ma$) over a wave cycle where acceleration scales as $\omega^2 \xi$ and mass is $\rho A \Delta x$, wave speed satisfies $v^2 = \frac{B}{\rho}$:
-            <div class="formula-box">
-                $$v_{\text{liquid}} = \sqrt{\frac{B}{\rho}}$$
-            </div">"
-        </li>
-    </ol>
+    <p>
+        <strong>(b) (i) Velocity of sound in seawater:</strong> Using $v = \sqrt{\dfrac{B}{\rho}}$ with $B = 2.34 \times 10^{9}\text{ N m}^{-2}$ and $\rho = 1025\text{ kg m}^{-3}$:
+    </p>
+    <div class="formula-box">
+        $$v_{\text{seawater}} = \sqrt{\frac{2.34 \times 10^{9}}{1025}} = \sqrt{2.283 \times 10^{6}} \approx 1511\text{ m s}^{-1}$$
+    </div>
+
+    <p>
+        <strong>(b) (ii) Velocity of sound in ethanol:</strong> Using $v = \sqrt{\dfrac{B}{\rho}}$ with $B = 0.89 \times 10^{9}\text{ N m}^{-2}$ and $\rho = 789\text{ kg m}^{-3}$:
+    </p>
+    <div class="formula-box">
+        $$v_{\text{ethanol}} = \sqrt{\frac{0.89 \times 10^{9}}{789}} = \sqrt{1.128 \times 10^{6}} \approx 1062\text{ m s}^{-1}$$
+    </div>
+</div>
         <h4>4. Velocity of Sound in Gas</h4>
     <p>Gases are highly compressible with low density, giving the lowest speed of sound. Because sound compressions and rarefactions occur rapidly without significant heat exchange, they follow an adiabatic process.</p>
     <h4>Step-by-Step Derivation</h4>
     <ol>
         <li>Starting from the fluid wave speed relation:
-            <div class="formula-box">
-                $$v = \sqrt{\frac{B}{\rho}}$$
-            </div>
+            <div cla
         </li>
         <li>For an adiabatic process with adiabatic index $\gamma = \frac{C_p}{C_v}$, $PV^\gamma = \text{constant}$. Taking small changes gives $\Delta P \cdot V^\gamma + \gamma P V^{\gamma - 1}\Delta V = 0$.</li>
         <li>Divide by $V^\gamma$ to find the adiabatic bulk modulus ($B_{\text{ad}} = -\frac{\Delta P}{\Delta V/V}$):
