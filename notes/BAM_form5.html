@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Applied Mathematics Form 5 Notes</title>
+    <link rel="stylesheet" href="physics_form2.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="notes-container">
+    
+    <div class="topic-header">
+        <h2>TOPIC-03: TRIGONOMETRY</h2>
+        <h3>3.1:Trigonometric Ratios</h3>
+    </div>
+    <p>The trigonometric ratios originate from the right-angled triangle. The study of the ratios of sides with respect to the angles of a right-angled triangle brought about these ratios. Trigonometric ratios are also known as trigonometric functions. The three fundamental ratios are <strong>sine</strong>, <strong>cosine</strong>, and <strong>tangent</strong>, abbreviated as \(\sin\), \(\cos\), and \(\tan\), respectively.</p>
+
+    <p>Consider a right-angled triangle ORS in Figure 3.1 below:</p>
+    <img src="fig3_1.png" alt="Figure 3.1: Right-angled triangle" class="note-image">
+
+    <p>From Figure 3.1:</p>
+    <ul>
+        <li>\(\overline{SR}\): The opposite side to angle \(\theta\), whose length is denoted by \(y\).</li>
+        <li>\(\overline{OS}\): The adjacent side to angle \(\theta\), whose length is denoted by \(x\).</li>
+        <li>\(\overline{OR}\): The hypotenuse whose length is denoted by \(r\).</li>
+    </ul>
+
+    <p>From these sides of the right-angled triangle and the angles, the basic trigonometric ratios are defined as follows:</p>
+
+    <div class="formula-box">
+        \[
+\sin\theta = \frac{\text{Length of opposite}}{\text{Length of hypotenuse}} = \frac{y}{r}
+\]
+        \[
+\cos\theta = \frac{\text{Length of adjacent side}}{\text{Length of hypotenuse}} = \frac{x}{r}
+\]
+        \[
+\tan\theta = \frac{\text{Length of opposite side}}{\text{Length of adjacent side}} = \frac{y}{x}
+\]
+    </div>
+
+    <div class="law-quote">
+        Note that: \(\frac{\sin\theta}{\cos\theta} = \frac{y/r}{x/r} = \frac{y}{x} = \tan\theta\)<br>
+        Therefore, \(\tan\theta = \frac{\sin\theta}{\cos\theta}\)
+    </div>
+        <h4>Reciprocals of Sine, Cosine and Tangent</h4>
+    <p>The reciprocals of the basic trigonometrical ratios introduce other types of trigonometrical ratios and identities. Each basic trigonometrical ratio is associated with a corresponding reciprocal ratio:</p>
+    <div class="formula-box">
+        (a) \(\frac{1}{\sin\theta} = \text{cosecant } \theta = \csc\theta\) <br><br>
+        (b) \(\frac{1}{\cos\theta} = \text{secant } \theta = \sec\theta\) <br><br>
+        (c) \(\frac{1}{\tan\theta} = \text{cotangent } \theta = \cot\theta\)
+    </div>
+            <h4>Worked examples</h4>
+         <div class="example-box">
+            <h4>Question 1</h4>
+        <p>Use the given right-angled triangle $ABC$ (right-angled at $B$, with $BC = 4\text{ cm}$ and $AB = 3\text{ cm}$) to evaluate:</p>
+        <img src="Screenshot_20261121-081830.png" alt="Right-angled triangle ABC with BC = 4 cm and AB = 3 cm" class="note-image">
+            <p><strong>Step 1: Find the hypotenuse $AC$ using Pythagoras' theorem</strong></p>
+            <div class="formula-box">
+                $$AC = \sqrt{AB^2 + BC^2} = \sqrt{3^2 + 4^2} = \sqrt{9 + 16} = \sqrt{25} = 5\text{ cm}$$
+            </div>
+            <p><strong>(a) Evaluate $\tan A - \csc C$</strong></p>
+            <ul>
+                <li>For angle $A$: opposite side $= BC = 4\text{ cm}$, adjacent side $= AB = 3\text{ cm}$, so $\tan A = \frac{4}{3}$.</li>
+                <li>For angle $C$: opposite side $= AB = 3\text{ cm}$, hypotenuse $= AC = 5\text{ cm}$, so $\sin C = \frac{3}{5}$ and $\csc C = \frac{1}{\sin C} = \frac{5}{3}$.</li>
+            </ul>
+            <div class="formula-box">
+                $$\tan A - \csc C = \frac{4}{3} - \frac{5}{3} = -\frac{1}{3}$$
+            </div>
+            <p><strong>(b) Evaluate $\cot A + \csc C$</strong></p>
+            <ul>
+                <li>$\cot A = \frac{1}{\tan A} = \frac{3}{4}$.</li>
+                <li>$\csc C = \frac{5}{3}$.</li>
+            </ul>
+            <div class="formula-box">
+                $$\cot A + \csc C = \frac{3}{4} + \frac{5}{3} = \frac{9 + 20}{12} = \frac{29}{12}$$
+            </div>
+        </div>
+            <div class="example-box">
+            <h4>Question 2</h4>
+        <p>Use the given right-angled triangle $ABC$ (right-angled at $B$, with $AB = 5\text{ cm}$, $AC = 13\text{ cm}$, and $\angle ACB = \theta$) to find the values of the trigonometric ratios.</p>
+        <img src="Screenshot_6121-081830.png" alt="Right-angled triangle ABC with AB = 5 cm, AC = 13 cm, and angle theta at C" class="note-image">
+            <p><strong>Step 1: Find the adjacent side $BC$</strong></p>
+            <div class="formula-box">
+                $$BC = \sqrt{AC^2 - AB^2} = \sqrt{13^2 - 5^2} = \sqrt{169 - 25} = \sqrt{144} = 12\text{ cm}$$
+            </div>
+            <p>With respect to $\theta$ at vertex $C$: opposite $= AB = 5\text{ cm}$, adjacent $= BC = 12\text{ cm}$, and hypotenuse $= AC = 13\text{ cm}$.</p>
+            <p><strong>(a) $\sin\theta$</strong></p>
+            <div class="formula-box">
+                $$\sin\theta = \frac{\text{Opposite}}{\text{Hypotenuse}} = \frac{5}{13}$$
+            </div>
+            <p><strong>(b) $\cos\theta$</strong></p>
+            <div class="formula-box">
+                $$\cos\theta = \frac{\text{Adjacent}}{\text{Hypotenuse}} = \frac{12}{13}$$
+            </div>
+            <p><strong>(c) $\tan\theta$</strong></p>
+            <div class="formula-box">
+                $$\tan\theta = \frac{\text{Opposite}}{\text{Adjacent}} = \frac{5}{12}$$
+            </div>
+        </div>
+   <div class="example-box">
+            <h4>Question 3</h4>
+        <p>Use the given right-angled triangle $ABC$ (right-angled at $B$, with $AB = 1\text{ cm}$, $AC = \sqrt{3}\text{ cm}$, and $\angle ACB = \theta$) to find the trigonometric ratios.</p>
+          <img src="Screenshot_22621-08830.png" alt="Right-angled triangle ABC with AB = 5 cm, AC = 13 cm, and angle theta at C" class="note-image">
+            <p><strong>Step 1: Find the adjacent side $BC$</strong></p>
+            <div class="formula-box">
+                $$BC = \sqrt{AC^2 - AB^2} = \sqrt{(\sqrt{3})^2 - 1^2} = \sqrt{3 - 1} = \sqrt{2}\text{ cm}$$
+            </div>
+            <p>With respect to $\theta$ at vertex $C$: opposite $= AB = 1\text{ cm}$, adjacent $= BC = \sqrt{2}\text{ cm}$, and hypotenuse $= AC = \sqrt{3}\text{ cm}$.</p>
+            <p><strong>(a) $\sec\theta$</strong></p>
+            <div class="formula-box">
+                $$\sec\theta = \frac{\text{Hypotenuse}}{\text{Adjacent}} = \frac{\sqrt{3}}{\sqrt{2}} = \frac{\sqrt{6}}{2}$$
+            </div>
+            <p><strong>(b) $\csc\theta$</strong></p>
+            <div class="formula-box">
+                $$\csc\theta = \frac{\text{Hypotenuse}}{\text{Opposite}} = \frac{\sqrt{3}}{1} = \sqrt{3}$$
+            </div>
+            <p><strong>(c) $\cot\theta$</strong></p>
+            <div class="formula-box">
+                $$\cot\theta = \frac{\text{Adjacent}}{\text{Opposite}} = \frac{\sqrt{2}}{1} = \sqrt{2}$$
+            </div>
+        </div>
+   <div class="example-box">
+            <h4>Question 4</h4>
+        <p>Express each of the following in terms of trigonometric ratios of acute angles:</p>
+            <p><strong>(a) $\csc 215^\circ$</strong></p>
+            <p>$215^\circ$ lies in Quadrant III ($180^\circ + 35^\circ$), where cosecant is negative:</p>
+            <div class="formula-box">
+                $$\csc 215^\circ = \csc(180^\circ + 35^\circ) = -\csc 35^\circ$$
+            </div>
+            <p><strong>(b) $\cot 130^\circ$</strong></p>
+            <p>$130^\circ$ lies in Quadrant II ($180^\circ - 50^\circ$), where cotangent is negative:</p>
+            <div class="formula-box">
+                $$\cot 130^\circ = \cot(180^\circ - 50^\circ) = -\cot 50^\circ$$
+            </div>
+            <p><strong>(c) $\sec 335^\circ$</strong></p>
+            <p>$335^\circ$ lies in Quadrant IV ($360^\circ - 25^\circ$), where secant is positive:</p>
+            <div class="formula-box">
+                $$\sec 335^\circ = \sec(360^\circ - 25^\circ) = \sec 25^\circ$$
+            </div>
+        </div>
+   <div class="example-box">
+            <h4>Question 5</h4>
+        <p>Find the exact value of each of the following:</p>
+            <p><strong>(a) $\sec\left(\frac{\pi}{4}\right)$</strong></p>
+            <div class="formula-box">
+                $$\sec\left(\frac{\pi}{4}\right) = \frac{1}{\cos\left(\frac{\pi}{4}\right)} = \frac{1}{\frac{\sqrt{2}}{2}} = \sqrt{2}$$
+            </div>
+            <p><strong>(b) $\cot 240^\circ$</strong></p>
+            <p>$240^\circ = 180^\circ + 60^\circ$ (Quadrant III, where cotangent is positive):</p>
+            <div class="formula-box">
+                $$\cot 240^\circ = \cot(180^\circ + 60^\circ) = \cot 60^\circ = \frac{1}{\tan 60^\circ} = \frac{1}{\sqrt{3}} = \frac{\sqrt{3}}{3}$$
+            </div>
+        </div>
+   <div class="example-box">
+            <h4>Question 6</h4>
+        <p>Using sine, cosine, and tangent ratios, calculate the unknown length $x$:</p>
+        <img src="Screenshot_2611-082007.png" alt="Triangles for Question 6(a), 6(b), and Question 7" class="note-image">
+            <p><strong>(a) Triangle with $\angle A = 20^\circ$, opposite side $BC = x\text{ cm}$, and hypotenuse $AC = 5\text{ cm}$</strong></p>
+            <div class="formula-box">
+                $$\sin 20^\circ = \frac{x}{5} \implies x = 5\sin 20^\circ \approx 5 \times 0.34202 = 1.71\text{ cm}$$
+            </div>
+            <p><strong>(b) Triangle with $\angle A = 52^\circ$, opposite side $BC = 16\text{ cm}$, adjacent side $AB = x\text{ cm}$, and hypotenuse labeled $5\text{ cm}$</strong></p>
+            <p>Using $\tan 52^\circ = \frac{\text{Opposite}}{\text{Adjacent}}$ with the given legs ($16\text{ cm}$ and $x\text{ cm}$):</p>
+            <div class="formula-box">
+                $$\tan 52^\circ = \frac{16}{x} \implies x = \frac{16}{\tan 52^\circ} \approx \frac{16}{1.27994} \approx 12.50\text{ cm}$$
+            </div>
+            <blockquote>Note: In the figure, the hypotenuse $AC$ is labeled $5\text{ cm}$, which is shorter than the opposite side $BC = 16\text{ cm}$; in a valid right triangle, the hypotenuse must exceed both legs.</blockquote>
+        </div>
+   <div class="example-box">
+            <h4>Question 7</h4>
+        <p>Find the value of $\theta$ in the right-angled triangle $ABC$ (right-angled at $B$, with adjacent side $BC = 1\text{ cm}$ and hypotenuse $AC = 2\text{ cm}$):</p>
+        <img src="Screenshot_20611-082053.png" alt="Questions 8, 9, and 10" class="note-image">
+        
+            <div class="formula-box">
+                $$\cos\theta = \frac{\text{Adjacent}}{\text{Hypotenuse}} = \frac{1}{2}$$
+            </div>
+            <div class="formula-box">
+                $$\theta = \arccos\left(\frac{1}{2}\right) = 60^\circ \quad \left(\text{or } \frac{\pi}{3}\text{ rad}\right)$$
+            </div>
+        </div>
+
+   <div class="example-box">
+            <h4>Question 9</h4>
+        <p>The height of a projectile is modelled by $H = \frac{u^2}{2g\sec^2\theta}$. Given $u = 16\text{ m/s}$, $\theta = 56^\circ$, and $g = 10\text{ m/s}^2$, find $H$:</p>
+            <ul>
+                <li>Since $\frac{1}{\sec^2\theta} = \cos^2\theta$, the formula is equivalent to $H = \frac{u^2\cos^2\theta}{2g}$.</li>
+                <li>Substitute the given values: $u^2 = 16^2 = 256$, $2g = 2(10) = 20$, and $\cos 56^\circ \approx 0.55919$, so $\cos^2 56^\circ \approx 0.31270$.</li>
+            </ul>
+            <div class="formula-box">
+                $$H = \frac{16^2}{2(10)\sec^2 56^\circ} = \frac{256\cos^2 56^\circ}{20} \approx \frac{256 \times 0.31270}{20} \approx 4.00\text{ m}$$
+            </div>
+        </div>
+   <div class="example-box">
+            <h4>Question 10</h4>
+        <p>The tensional force is modelled by $T = W\csc\theta$. Given $W = 100{,}000\text{ N}$ and $\theta = 30^\circ$, calculate $T$:</p>
+            <ul>
+                <li>Since $\sin 30^\circ = \frac{1}{2}$, we have $\csc 30^\circ = \frac{1}{\sin 30^\circ} = 2$.</li>
+            </ul>
+            <div class="formula-box">
+                $$T = 100{,}000 \times \csc 30^\circ = 100{,}000 \times 2 = 200{,}000\text{ N}$$
+            </div>
+        </div>
+    <div class="section-header">
+    <h3>3.2:Trigonometric Identities</h3>
+    </div>
+    <p>From the fundamental identity \(\sin^2\theta + \cos^2\theta = 1\), we can deduce more trigonometric identities.</p>
+    
+    <p><strong>1. Dividing by \(\sin^2\theta\):</strong></p>
+    <div class="formula-box">
+        \[
+\frac{\sin^2\theta}{\sin^2\theta} + \frac{\cos^2\theta}{\sin^2\theta} = \frac{1}{\sin^2\theta}
+\]
+        \[
+1 + \cot^2\theta = \csc^2\theta
+\]
+    </div>
+
+    <p><strong>2. Dividing by \(\cos^2\theta\):</strong></p>
+    <div class="formula-box">
+        \[
+\frac{\sin^2\theta}{\cos^2\theta} + \frac{\cos^2\theta}{\cos^2\theta} = \frac{1}{\cos^2\theta}
+\]
+        \[
+\tan^2\theta + 1 = \sec^2\theta
+\]
+    </div>
+        <h4>Summary of Trigonometric Identities</h4>
+
+    <p>Trigonometric identities can be categorized into quotient, Pythagorean, reciprocal, and negative angle identities as follows:</p>
+
+    <h4>1. Quotient Identities</h4>
+    <div class="formula-box">
+        \[
+\tan\theta = \frac{\sin\theta}{\cos\theta}
+\]
+    </div>
+
+   <h4>2. Pythagorean Identities</h4>
+    <div class="formula-box">
+        (a) \(\sin^2\theta + \cos^2\theta = 1\) <br><br>
+        (b) \(1 + \tan^2\theta = \sec^2\theta\) <br><br>
+        (c) \(1 + \cot^2\theta = \csc^2\theta\)
+    </div>
+
+    <h4>3. Reciprocal Identities</h4>
+    <div class="formula-box">
+        (a) \(\csc\theta = \frac{1}{\sin\theta}\) <br><br>
+        (b) \(\sec\theta = \frac{1}{\cos\theta}\) <br><br>
+        (c) \(\cot\theta = \frac{1}{\tan\theta}\)
+    </div>
+
+    <h4>4. Negative Angle Identities</h4>
+    <p>These show whether a function is odd (changes sign) or even (remains the same) when the angle is negative.</p>
+    <div class="formula-box">
+        (a) \(\sin(-\theta) = -\sin\theta\) <br><br>
+        (b) \(\cos(-\theta) = \cos\theta\) <br><br>
+        (c) \(\tan(-\theta) = -\tan\theta\) <br><br>
+        (d) \(\csc(-\theta) = -\csc\theta\) <br><br>
+        (e) \(\sec(-\theta) = \sec\theta\) <br><br>
+        (f) \(\cot(-\theta) = -\cot\theta\)
+    </div>
+        <h4>Exercise 1</h4>
+        <div class="example-box">
+            <h4>Question 1</h4>
+        <p>Simplify each of the following trigonometric expressions:</p>
+            <p><strong>(a) $\tan x + \frac{\cos x}{1 + \sin x}$</strong></p>
+            <div class="formula-box">
+                $$\frac{\sin x}{\cos x} + \frac{\cos x}{1 + \sin x} = \frac{\sin x(1 + \sin x) + \cos^2 x}{\cos x(1 + \sin x)} = \frac{\sin x + \sin^2 x + \cos^2 x}{\cos x(1 + \sin x)}$$
+            </div>
+            <div class="formula-box">
+                $$= \frac{\sin x + 1}{\cos x(1 + \sin x)} = \frac{1}{\cos x} = \sec x$$
+                </div>
+            <p><strong>(b) $\tan^2 A\cos^2 A + \cot^2 A\sin^2 A$</strong></p>
+            <div class="formula-box">
+                $$\left(\frac{\sin^2 A}{\cos^2 A}\right)\cos^2 A + \left(\frac{\cos^2 A}{\sin^2 A}\right)\sin^2 A = \sin^2 A + \cos^2 A = 1$$
+            </div>
+            <p><strong>(c) $\cot x\sqrt{1 - \cos^2 x}$</strong></p>
+            <div class="formula-box">
+                $$\cot x\sqrt{\sin^2 x} = \frac{\cos x}{\sin x}\cdot |\sin x| = \cos x \quad (\text{for } \sin x &gt; 0)$$
+                </div>
+            <p><strong>(d) $\frac{\sec\theta + \csc\theta}{\tan\theta + \cot\theta}$</strong></p>
+            <div class="formula-box">
+                $$\text{Numerator: } \frac{1}{\cos\theta} + \frac{1}{\sin\theta} = \frac{\sin\theta + \cos\theta}{\sin\theta\cos\theta}$$
+            </div>
+            <div class="formula-box">
+                $$\text{Denominator: } \frac{\sin\theta}{\cos\theta} + \frac{\cos\theta}{\sin\theta} = \frac{\sin^2\theta + \cos^2\theta}{\sin\theta\cos\theta} = \frac{1}{\sin\theta\cos\theta}$$
+            </div>
+            <div class="formula-box">
+                $$\frac{\sec\theta + \csc\theta}{\tan\theta + \cot\theta} = \frac{\sin\theta + \cos\theta}{\sin\theta\cos\theta} \div \frac{1}{\sin\theta\cos\theta} = \sin\theta + \cos\theta$$
+            </div>
+            <p><strong>(e) $\csc^2\theta - \cot^2\theta$</strong></p>
+            <div class="formula-box">
+                $$\csc^2\theta - \cot^2\theta = 1$$
+            </div>
+        </div>
+   <div class="example-box">
+            <h4>Question 2</h4>
+        <p>Prove or examine each of the following trigonometric identities:</p>
+            <p><strong>(a) $\frac{1}{1 - \sin\theta} + \frac{1}{1 + \sin\theta} = 2\sec^2\theta$</strong></p>
+            <div class="formula-box">
+                $$\text{LHS} = \frac{(1 + \sin\theta) + (1 - \sin\theta)}{(1 - \sin\theta)(1 + \sin\theta)} = \frac{2}{1 - \sin^2\theta} = \frac{2}{\cos^2\theta} = 2\sec^2\theta = \text{RHS}$$
+            </div>
+
+            <p><strong>(b) $(\sin x + \cos x)^2 + (\sin x - \cos x)^2 = 2$</strong></p>
+            <div class="formula-box">
+                $$\text{LHS} = (\sin^2 x + 2\sin x\cos x + \cos^2 x) + (\sin^2 x - 2\sin x\cos x + \cos^2 x) = 2(\sin^2 x + \cos^2 x) = 2(1) = 2 = \text{RHS}$$
+            </div>
+
+            <p><strong>(c) $(\sin x + \csc x)^2 = 3 + \sin^2 x + \cot^2 x$</strong></p>
+            <div class="formula-box">
+                $$\text{LHS} = \sin^2 x + 2\sin x\csc x + \csc^2 x = \sin^2 x + 2(1) + (1 + \cot^2 x) = 3 + \sin^2 x + \cot^2 x = \text{RHS}$$
+            </div>
+
+            <p><strong>(d) $\frac{1 + 2\cos\theta\sin\theta}{\cos\theta\sin\theta + \cos^2\theta} = 1 + \tan\theta$</strong></p>
+            <div class="formula-box">
+                $$\text{LHS} = \frac{(\sin^2\theta + \cos^2\theta) + 2\sin\theta\cos\theta}{\cos\theta(\sin\theta + \cos\theta)} = \frac{(\sin\theta + \cos\theta)^2}{\cos\theta(\sin\theta + \cos\theta)} = \frac{\sin\theta + \cos\theta}{\cos\theta} = 1 + \tan\theta = \text{RHS}$$
+            </div>
+
+            <p><strong>(e) $\frac{\sin^2\theta - 1}{\tan\theta\sin\theta - \tan\theta} = \cos\theta + \cot\theta$</strong></p>
+            <div class="formula-box">
+                $$\text{LHS} = \frac{-\cos^2\theta}{\tan\theta(\sin\theta - 1)} = \frac{-\cos^3\theta}{\sin\theta(\sin\theta - 1)} = \frac{\cos^3\theta}{\sin\theta(1 - \sin\theta)}$$
+            </div>
+            <blockquote>Note: As printed in the screenshot, the LHS simplifies to $\frac{\cos^3\theta}{\sin\theta(1 - \sin\theta)}$, which is not identically equal to $\cos\theta + \cot\theta$ (likely a typographical error in the textbook question).</blockquote>
+        </div>
+        <div class="example-box">
+            <h4>Question 3</h4>
+        <p>If $5x = \sin A$ and $y = 2\cos A$, show that $100x^2 + y^2 = 4$:</p>
+            <div class="formula-box">
+                $$100x^2 + y^2 = (10x)^2 + y^2 = (2\sin A)^2 + (2\cos A)^2 = 4\sin^2 A + 4\cos^2 A = 4(\sin^2 A + \cos^2 A) = 4$$
+            </div>
+            <h4>Question 4</h4>
+        <p>Verify that $\tan A + \cot A = \sec A\csc A$:</p>
+            <div class="formula-box">
+                $$\text{LHS} = \frac{\sin A}{\cos A} + \frac{\cos A}{\sin A} = \frac{\sin^2 A + \cos^2 A}{\sin A\cos A} = \frac{1}{\sin A\cos A} = \sec A\csc A = \text{RHS}$$
+            </div>
+        </div>
+
+        <div class="example-box">
+            <h4>Question 5</h4>
+        <p>If $x = 3\sin^2\theta$ and $y = 1 + 3\cos^2\theta$, find the value of $x + y$:</p>
+            <div class="formula-box">
+                $$x + y = 3\sin^2\theta + 1 + 3\cos^2\theta = 1 + 3(\sin^2\theta + \cos^2\theta) = 1 + 3(1) = 4$$
+            </div>
+        </div>
+   <div class="example-box">
+            <h4>Question 6</h4>
+        <p>If $\sin\theta + \cos\theta = 2$, find the value of $2\sin\theta\cos\theta$:</p>
+            <p>Squaring both sides algebraically:</p>
+            <div class="formula-box">
+                $$(\sin\theta + \cos\theta)^2 = 2^2 \implies \sin^2\theta + 2\sin\theta\cos\theta + \cos^2\theta = 4 \implies 1 + 2\sin\theta\cos\theta = 4 \implies 2\sin\theta\cos\theta = 3$$
+            </div>
+            <blockquote>Note: For real angles $\theta$, $\sin\theta + \cos\theta \le \sqrt{2} \approx 1.414$, so $\sin\theta + \cos\theta = 2$ has no real solution; $3$ is the algebraic value from squaring.</blockquote>
+        </div>
+        <div class="example-box">
+            <h4>Question 7</h4>
+        <p>If $4\tan\theta = 3$, find the value of $\frac{5\sin\theta - 2\cos\theta}{5\sin\theta + 2\cos\theta}$:</p>
+            <p>Given $\tan\theta = \frac{3}{4}$. Divide numerator and denominator by $\cos\theta$ ($\cos\theta \ne 0$):</p>
+            <div class="formula-box">
+                $$\frac{5\sin\theta - 2\cos\theta}{5\sin\theta + 2\cos\theta} = \frac{5\tan\theta - 2}{5\tan\theta + 2} = \frac{5\left(\frac{3}{4}\right) - 2}{5\left(\frac{3}{4}\right) + 2} = \frac{\frac{15}{4} - \frac{8}{4}}{\frac{15}{4} + \frac{8}{4}} = \frac{7}{23}$$
+            </div>
+        </div>
+
+    <div class="example-box">
+            <h4>Question 8</h4>
+        <p>Prove that $\sqrt{\frac{1 - \sin\theta}{1 + \sin\theta}} = \sec\theta - \tan\theta$:</p>
+            <div class="formula-box">
+                $$\text{LHS} = \sqrt{\frac{(1 - \sin\theta)^2}{(1 + \sin\theta)(1 - \sin\theta)}} = \sqrt{\frac{(1 - \sin\theta)^2}{1 - \sin^2\theta}} = \sqrt{\frac{(1 - \sin\theta)^2}{\cos^2\theta}} = \frac{1 - \sin\theta}{\cos\theta} \quad (\text{for } \cos\theta &gt; 0)$$
+            </div>
+            <div class="formula-box">
+                $$\frac{1 - \sin\theta}{\cos\theta} = \frac{1}{\cos\theta} - \frac{\sin\theta}{\cos\theta} = \sec\theta - \tan\theta = \text{RHS}$$
+            </div>
+        </div>
+        <div class="example-box">
+            <h4>Question 9</h4>
+        <p>Eliminate $\theta$ from the system $x = 4\cos\theta$ and $2y = 3\sin\theta$:</p>
+            <div class="formula-box">
+                $$\cos\theta = \frac{x}{4}, \qquad \sin\theta = \frac{2y}{3}$$
+            </div>
+            <p>Using $\cos^2\theta + \sin^2\theta = 1$:</p>
+            <div class="formula-box">
+                $$\left(\frac{x}{4}\right)^2 + \left(\frac{2y}{3}\right)^2 = 1 \implies \frac{x^2}{16} + \frac{4y^2}{9} = 1$$
+            </div>
+        </div>
+   <div class="example-box">
+            <h4>Question 10</h4>
+        <p>Verify that $\frac{\sin^2\theta(\sec\theta + \csc\theta)}{\cos\theta\tan\theta} = 1 + \tan\theta$:</p>
+            <div class="formula-box">
+                $$\text{Numerator: } \sin^2\theta\left(\frac{1}{\cos\theta} + \frac{1}{\sin\theta}\right) = \frac{\sin^2\theta}{\cos\theta} + \sin\theta$$
+            </div>
+            <div class="formula-box">
+                $$\text{Denominator: } \cos\theta\cdot\frac{\sin\theta}{\cos\theta} = \sin\theta$$
+            </div>
+            <div class="formula-box">
+                $$\text{LHS} = \frac{\frac{\sin^2\theta}{\cos\theta} + \sin\theta}{\sin\theta} = \frac{\sin\theta}{\cos\theta} + 1 = 1 + \tan\theta = \text{RHS}$$
+            </div>
+        </div>
+        <div class="example-box">
+            <h4>Question 11</h4>
+        <p>Prove that $\frac{\tan x + \sec x - 1}{\tan x - \sec x + 1} = \frac{1 + \sin x}{\cos x}$:</p>
+            <p>Replace $1$ in the numerator with $\sec^2 x - \tan^2 x = (\sec x + \tan x)(\sec x - \tan x)$:</p>
+            <div class="formula-box">
+                $$\text{Numerator} = (\tan x + \sec x) - (\sec x + \tan x)(\sec x - \tan x) = (\tan x + \sec x)\big[1 - (\sec x - \tan x)\big]$$
+            </div>
+            <div class="formula-box">
+                $$= (\tan x + \sec x)(1 - \sec x + \tan x) = (\tan x + \sec x)(\tan x - \sec x + 1)$$
+            </div>
+            <p>Canceling $(\tan x - \sec x + 1)$:</p>
+            <div class="formula-box">
+                $$\text{LHS} = \tan x + \sec x = \frac{\sin x}{\cos x} + \frac{1}{\cos x} = \frac{1 + \sin x}{\cos x} = \text{RHS}$$
+            </div>
+        </div>
+
+       <div class="example-box">
+            <h4>Question 12</h4>
+        <p>If $\sec x + \tan x = P$, find $\sec x$, $\cot x$, and $\csc x$ in terms of $P$:</p>
+            <ul>
+                <li>Since $\sec^2 x - \tan^2 x = 1$, we have $(\sec x - \tan x)(\sec x + \tan x) = 1$, so $\sec x - \tan x = \frac{1}{P}$.</li>
+                <li>Adding $\sec x + \tan x = P$ and $\sec x - \tan x = \frac{1}{P}$: $2\sec x = P + \frac{1}{P} = \frac{P^2 + 1}{P} \implies \sec x = \frac{P^2 + 1}{2P}$.</li>
+                <li>Subtracting gives $2\tan x = P - \frac{1}{P} = \frac{P^2 - 1}{P} \implies \tan x = \frac{P^2 - 1}{2P}$, so $\cot x = \frac{2P}{P^2 - 1}$.</li>
+                <li>From $\cos x = \frac{1}{\sec x} = \frac{2P}{P^2 + 1}$ and $\sin x = \tan x\cos x = \frac{P^2 - 1}{P^2 + 1}$, we get $\csc x = \frac{1}{\sin x} = \frac{P^2 + 1}{P^2 - 1}$.</li>
+            </ul>
+            <div class="formula-box">
+                $$\sec x = \frac{P^2 + 1}{2P}, \qquad \cot x = \frac{2P}{P^2 - 1}, \qquad \csc x = \frac{P^2 + 1}{P^2 - 1}$$
+            </div>
+        </div>
+
+      <div class="example-box">
+            <h4>Question 13</h4>
+        <p>If $p\sec x + q\tan x = m$ and $p\tan x + q\sec x = n$, show that $p^2 - q^2 = m^2 - n^2$:</p>
+                $$m^2 - n^2 = (p\sec x + q\tan x)^2 - (p\tan x + q\sec x)^2$$
+            <div class="formula-box">
+                $$= (p^2\sec^2 x + 2pq\sec x\tan x + q^2\tan^2 x) - (p^2\tan^2 x + 2pq\sec x\tan x + q^2\sec^2 x)$$
+                </div>
+            <div class="formula-box">
+                $$= p^2(\sec^2 x - \tan^2 x) - q^2(\sec^2 x - \tan^2 x) = (p^2 - q^2)(1) = p^2 - q^2$$
+            </div>
+        </div>
+        <div class="example-box">
+            <h4>Question 14</h4>
+        <p>Solve for $\theta$ in each of the following equations:</p>
+            <p><strong>(a) $\sin^2\theta + 5\cos^2\theta = 3$, for $0^\circ \le \theta \le 360^\circ$</strong></p>
+            <div class="formula-box">
+                $$(1 - \cos^2\theta) + 5\cos^2\theta = 3 \implies 4\cos^2\theta = 2 \implies \cos^2\theta = \frac{1}{2} \implies \cos\theta = \pm\frac{1}{\sqrt{2}}$$
+            </div>
+            <div class="formula-box">
+                $$\theta = 45^\circ,\; 135^\circ,\; 225^\circ,\; 315^\circ$$
+            </div>
+
+            <p><strong>(b) $\tan\theta = 6\cos\theta$, for $0^\circ \le \theta \le 180^\circ$</strong></p>
+            <div class="formula-box">
+                $$\frac{\sin\theta}{\cos\theta} = 6\cos\theta \implies \sin\theta = 6\cos^2\theta = 6(1 - \sin^2\theta) \implies 6\sin^2\theta + \sin\theta - 6 = 0$$
+            </div>
+            <p>Factoring $(2\sin\theta + 3)(3\sin\theta - 2) = 0$: since $\sin\theta \ge -1$, $\sin\theta = \frac{2}{3}$.</p>
+            <div class="formula-box">
+                $$\theta = \arcsin\left(\frac{2}{3}\right) \approx 41.81^\circ \quad \text{and} \quad \theta = 180^\circ - 41.81^\circ \approx 138.19^\circ$$
+            </div>
+
+            <p><strong>(c) $4\cos\theta - 3\sec\theta = 2\tan\theta$, for $-180^\circ \le \theta \le 0^\circ$</strong></p>
+            <div class="formula-box">
+                $$4\cos\theta - \frac{3}{\cos\theta} = \frac{2\sin\theta}{\cos\theta} \implies 4\cos^2\theta - 3 = 2\sin\theta \implies 4(1 - \sin^2\theta) - 3 = 2\sin\theta$$
+            </div>
+            <div class="formula-box">
+                $$4\sin^2\theta + 2\sin\theta - 1 = 0 \implies \sin\theta = \frac{-2 \pm \sqrt{4 + 16}}{8} = \frac{-1 \pm \sqrt{5}}{4}$$
+            </div>
+            
+            <p>In $[-180^\circ, 0^\circ]$, $\sin\theta \le 0$ and $\cos\theta \ne 0$: for $\sin\theta = \frac{-1 - \sqrt{5}}{4} \approx -0.8090$, $\theta \approx -54.00^\circ$ or $-126.00^\circ$; for $\sin\theta = \frac{-1 + \sqrt{5}}{4} \approx +0.3090$, $\theta \approx -18.00^\circ$ or $-162.00^\circ$ (checking $4\cos\theta - 3\sec\theta = 2\tan\theta$: $\theta \approx -18.00^\circ$ and $\theta \approx -126.00^\circ$ satisfy the equation).</p>
+
+            <p><strong>(d) $2\tan\theta - \cot\theta = 5\csc\theta$, for $-360^\circ \le \theta \le 360^\circ$</strong></p>
+            <p>Rewriting in terms of $\sin\theta$ and $\cos\theta$ ($\sin\theta \ne 0, \cos\theta \ne 0$): $\frac{2\sin\theta}{\cos\theta} - \frac{\cos\theta}{\sin\theta} = \frac{5}{\sin\theta}$, which yields $2\sin^3\theta - 5\sin^2\theta - \sin\theta + 1 = 0$ (no simple rational roots; solve numerically or graphically for the roots in $[-360^\circ, 360^\circ]$).</p>
+
+            <p><strong>(e) $2\sec^2\theta + \tan\theta = 3$, for $-180^\circ \le \theta \le 180^\circ$</strong></p>
+            <div class="formula-box">
+                $$2(1 + \tan^2\theta) + \tan\theta = 3 \implies 2\tan^2\theta + \tan\theta - 1 = 0 \implies (2\tan\theta - 1)(\tan\theta + 1) = 0$$
+            </div>
+            <div class="formula-box">
+                $$\tan\theta = \frac{1}{2} \implies \theta \approx 26.57^\circ,\; -153.43^\circ; \qquad \tan\theta = -1 \implies \theta = -45^\circ,\; 135^\circ$$
+            </div>
+        </div>
+     <div class="example-box">
+            <h4>Question 15</h4>
+        <p>Show that for all valid $x$, $\frac{\cot^2 x}{1 + \cot^2 x} = \cos^2 x$. Then solve $\frac{\cot^2 x}{1 + \cot^2 x} = 2\cos^2 x - 2\sin^2 x$ (as written in the problem).</p>
+            <p><strong>Part 1: Identity</strong></p>
+            <div class="formula-box">
+                $$\frac{\cot^2 x}{1 + \cot^2 x} = \frac{\cot^2 x}{\csc^2 x} = \frac{\cos^2 x}{\sin^2 x} \div \frac{1}{\sin^2 x} = \cos^2 x$$
+            </div>
+            <p><strong>Part 2: Solving the equation</strong></p>
+            <div class="formula-box">
+                $$\cos^2 x = 2\cos^2 x - 2\sin^2 x \implies 2\sin^2 x = \cos^2 x \implies 2\sin^2 x = 1 - \sin^2 x \implies \sin^2 x = \frac{1}{3}$$
+            </div>
+            <div class="formula-box">
+                $$\sin x = \pm\frac{1}{\sqrt{3}} \implies \sin^{-1}\left(\frac{1}{\sqrt{3}}\right) \approx 35.26^\circ$$
+            </div>
+            <p>For $-180^\circ \le x \le 360^\circ$ (noting the textbook writes $x$ in the equation and $\theta$ in the final range line):</p>
+            <div class="formula-box">
+                $$x \approx -144.74^\circ,\; -35.26^\circ,\; 35.26^\circ,\; 144.74^\circ,\; 215.26^\circ,\; 324.74^\circ$$
+            </div>
+        </div>
+    <div class="section-header">
+        <h3>3.3:Compound Angle Formulae</h3>
+    </div>
+    <p>Compound angle formulae are trigonometric identities that express the sum or difference of two angles. The formulae for the sines and cosines of the sum and difference of two angles \(A\) and \(B\) are true for all values of \(A\) and \(B\). These can be derived geometrically using Figure 3.2.</p>
+
+    <img src="fig3_2.png" alt="Figure 3.2: Representation of angles A, B and A+B" class="note-image">
+
+    <p>From Figure 3.2, we can establish relationships between the various right-angled triangles. Using these geometric relationships, the fundamental compound angle formulae are derived:</p>
+
+    <div class="formula-box">
+        <strong>Sine of Sum and Difference:</strong><br><br>
+        \[
+\sin(A + B) = \sin A \cos B + \cos A \sin B \quad (3.1)
+\]
+        \[
+\sin(A - B) = \sin A \cos B - \cos A \sin B \quad (3.3)
+\]
+    </div>
+
+    <div class="formula-box">
+        <strong>Cosine of Sum and Difference:</strong><br><br>
+        \[
+\cos(A + B) = \cos A \cos B - \sin A \sin B \quad (3.2)
+\]
+        \[
+\cos(A - B) = \cos A \cos B + \sin A \sin B \quad (3.4)
+\]
+    </div>
+
+    <div class="law-quote">
+        Note: The sine of a difference formula is easily derived by replacing \(B\) with \(-B\) in the sum formula, recalling that sine is an odd function (\(\sin(-B) = -\sin B\)) and cosine is an even function (\(\cos(-B) = \cos B\)).
+    </div>
+
+    <h4>Tangent Formulae</h4>
+    <p>Using the quotient identity \(\tan\theta = \frac{\sin\theta}{\cos\theta}\), we can derive the tangent compound angle formulae by dividing the sine expansion by the cosine expansion:</p>
+
+    <div class="formula-box">
+        \[
+\tan(A + B) = \frac{\tan A + \tan B}{1 - \tan A \tan B} \quad (3.5)
+\]
+        \[
+\tan(A - B) = \frac{\tan A - \tan B}{1 + \tan A \tan B} \quad (3.6)
+\]
+    </div>
+        <h4>Summary of Compound Angle Formulae</h4>
+    <div class="formula-box">
+        1. \(\sin(A + B) = \sin A \cos B + \cos A \sin B\)<br><br>
+        2. \(\sin(A - B) = \sin A \cos B - \cos A \sin B\)<br><br>
+        3. \(\cos(A + B) = \cos A \cos B - \sin A \sin B\)<br><br>
+        4. \(\cos(A - B) = \cos A \cos B + \sin A \sin B\)<br><br>
+        5. \(\tan(A + B) = \frac{\tan A + \tan B}{1 - \tan A \tan B}\)<br><br>
+        6. \(\tan(A - B) = \frac{\tan A - \tan B}{1 + \tan A \tan B}\)
+    </div>
+
+        <h4>Cofunction Identities</h4>
+
+    <p>Identities that give the relationship between trigonometric functions of complementary angles (angles that add up to \(90^\circ\)) are called cofunctions. They adhere to a pairing arrangement of sine/cosine, tangent/cotangent, and secant/cosecant.</p>
+
+    <div class="formula-box">
+        (i) \(\cos(90^\circ - \theta) = \sin\theta\) <br>
+        (ii) \(\sin(90^\circ - \theta) = \cos\theta\) <br>
+        (iii) \(\tan(90^\circ - \theta) = \cot\theta\) <br>
+        (iv) \(\cot(90^\circ - \theta) = \tan\theta\) <br>
+        (v) \(\sec(90^\circ - \theta) = \csc\theta\) <br>
+        (vi) \(\csc(90^\circ - \theta) = \sec\theta\)
+    </div>
+
+    <p>Compound angle formulae can be used to evaluate angles without the use of trigonometric tables by expressing the given angle as the sum or difference of well-known special angles (e.g., \(30^\circ, 45^\circ, 60^\circ\)).</p>
+        <h4>Exercise 3.2: Worked Solutions</h4>
+    <!-- QUESTION 1 -->
+        <h4>Question 1: Simplify each of the following expressions</h4>
+
+    <div class="example-box">
+        <h4>(a) $\tan x + \frac{\cos x}{1 + \sin x}$</h4>
+        <p>Rewrite $\tan x$ in terms of $\sin x$ and $\cos x$:</p>
+        <div class="formula-box">
+            $$\frac{\sin x}{\cos x} + \frac{\cos x}{1 + \sin x}$$
+        </div>
+        <p>Find a common denominator, $\cos x(1 + \sin x)$:</p>
+        <div class="formula-box">
+            $$= \frac{\sin x(1 + \sin x) + \cos^2 x}{\cos x(1 + \sin x)}$$
+            $$= \frac{\sin x + \sin^2 x + \cos^2 x}{\cos x(1 + \sin x)}$$
+        </div>
+        <p>Using the Pythagorean identity $\sin^2 x + \cos^2 x = 1$:</p>
+        <div class="formula-box">
+            $$= \frac{\sin x + 1}{\cos x(1 + \sin x)} = \frac{1}{\cos x} = \mathbf{\sec x}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>(b) $\tan^2 A \cos^2 A + \cot^2 A \sin^2 A$</h4>
+        <p>Express $\tan^2 A$ and $\cot^2 A$ in terms of $\sin A$ and $\cos A$:</p>
+        <div class="formula-box">
+            $$= \left(\frac{\sin^2 A}{\cos^2 A}\right)\cos^2 A + \left(\frac{\cos^2 A}{\sin^2 A}\right)\sin^2 A$$
+            $$= \sin^2 A + \cos^2 A = \mathbf{1}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>(c) $\cot x \sqrt{1 - \cos^2 x}$</h4>
+        <p>Using $1 - \cos^2 x = \sin^2 x$ (assuming $\sin x \ge 0$):</p>
+        <div class="formula-box">
+            $$= \frac{\cos x}{\sin x} \cdot \sqrt{\sin^2 x}$$
+            $$= \frac{\cos x}{\sin x} \cdot \sin x = \mathbf{\cos x}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>(d) $\frac{\sec \theta + \operatorname{cosec} \theta}{\tan \theta + \cot \theta}$</h4>
+        <p>Rewrite all terms using $\sin \theta$ and $\cos \theta$:</p>
+        <div class="formula-box">
+            $$= \frac{\frac{1}{\cos \theta} + \frac{1}{\sin \theta}}{\frac{\sin \theta}{\cos \theta} + \frac{\cos \theta}{\sin \theta}}$$
+            $$= \frac{\frac{\sin \theta + \cos \theta}{\sin \theta \cos \theta}}{\frac{\sin^2 \theta + \cos^2 \theta}{\sin \theta \cos \theta}}$$
+        </div>
+        <p>Cancel $\sin \theta \cos \theta$ and apply $\sin^2 \theta + \cos^2 \theta = 1$:</p>
+        <div class="formula-box">
+            $$= \frac{\sin \theta + \cos \theta}{1} = \mathbf{\sin \theta + \cos \theta}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>(e) $\operatorname{cosec}^2 \theta - \cot^2 \theta$</h4>
+        <p>From the standard Pythagorean identity $1 + \cot^2 \theta = \operatorname{cosec}^2 \theta$:</p>
+        <div class="formula-box">
+            $$\operatorname{cosec}^2 \theta - \cot^2 \theta = \mathbf{1}$$
+        </div>
+    </div>
+    <!-- QUESTION 2 -->
+        <h4>Question 2</h4>
+    <div class="example-box">
+        <h4>(a) $\frac{1}{1 - \sin \theta} + \frac{1}{1 + \sin \theta} = 2\sec^2 \theta$</h4>
+        <div class="formula-box">
+            $$\text{LHS} = \frac{(1 + \sin \theta) + (1 - \sin \theta)}{(1 - \sin \theta)(1 + \sin \theta)}$$
+            $$= \frac{2}{1 - \sin^2 \theta} = \frac{2}{\cos^2 \theta} = 2\sec^2 \theta = \text{RHS}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>(b) $(\sin x + \cos x)^2 + (\sin x - \cos x)^2 = 2$</h4>
+        <div class="formula-box">
+            $$\text{LHS} = (\sin^2 x + 2\sin x \cos x + \cos^2 x) + (\sin^2 x - 2\sin x \cos x + \cos^2 x)$$
+            $$= 2(\sin^2 x + \cos^2 x) = 2(1) = 2 = \text{RHS}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>(c) $(\sin x + \operatorname{cosec} x)^2 = 3 + \sin^2 x + \cot^2 x$</h4>
+        <div class="formula-box">
+            $$\text{LHS} = \sin^2 x + 2\sin x \operatorname{cosec} x + \operatorname{cosec}^2 x$$
+        </div>
+        <p>Since $\sin x \operatorname{cosec} x = 1$ and $\operatorname{cosec}^2 x = 1 + \cot^2 x$:</p>
+        <div class="formula-box">
+            $$= \sin^2 x + 2(1) + (1 + \cot^2 x)$$
+            $$= 3 + \sin^2 x + \cot^2 x = \text{RHS}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>(d) $\frac{1 + 2\cos \theta \sin \theta}{\cos \theta \sin \theta + \cos^2 \theta} = 1 + \tan \theta$</h4>
+        <p>Replace $1$ in the numerator with $\sin^2 \theta + \cos^2 \theta$:</p>
+        <div class="formula-box">
+            $$\text{LHS} = \frac{\sin^2 \theta + 2\sin \theta \cos \theta + \cos^2 \theta}{\cos \theta(\sin \theta + \cos \theta)}$$
+            $$= \frac{(\sin \theta + \cos \theta)^2}{\cos \theta(\sin \theta + \cos \theta)}$$
+            $$= \frac{\sin \theta + \cos \theta}{\cos \theta} = \frac{\sin \theta}{\cos \theta} + \frac{\cos \theta}{\cos \theta} = \tan \theta + 1 = \text{RHS}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>(e) $\frac{\sin^2 \theta - 1}{\tan \theta \sin \theta - \tan \theta} = \cos \theta + \cot \theta$</h4>
+        <p>Factor both the numerator (difference of squares) and denominator:</p>
+        <div class="formula-box">
+            $$\text{LHS} = \frac{(\sin \theta - 1)(\sin \theta + 1)}{\tan \theta(\sin \theta - 1)}$$
+            $$= \frac{\sin \theta + 1}{\tan \theta} = \frac{\sin \theta + 1}{\frac{\sin \theta}{\cos \theta}}$$
+            $$= \frac{\cos \theta(\sin \theta + 1)}{\sin \theta} = \cos \theta + \frac{\cos \theta}{\sin \theta} = \cos \theta + \cot \theta = \text{RHS}$$
+        </div>
+    </div>
+
+    <!-- QUESTIONS 3 TO 13 -->
+        <h4>Questions 3</h4>
+    <div class="example-box">
+        <h4>3. If $5x = \sin A$ and $y = 2\cos A$, show that $100x^2 + y^2 = 4$.</h4>
+        <p>Square both equations:</p>
+        <div class="formula-box">
+            $$(5x)^2 = \sin^2 A \implies 25x^2 = \sin^2 A$$
+            $$y^2 = 4\cos^2 A \implies \frac{y^2}{4} = \cos^2 A$$
+        </div>
+        <p>Add the two results using $\sin^2 A + \cos^2 A = 1$:</p>
+        <div class="formula-box">
+            $$25x^2 + \frac{y^2}{4} = 1$$
+        </div>
+        <p>Multiply through by $4$:</p>
+        <div class="formula-box">
+            $$\mathbf{100x^2 + y^2 = 4}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>4. Verify that $\tan A + \cot A = \sec A \operatorname{cosec} A$.</h4>
+        <div class="formula-box">
+            $$\text{LHS} = \frac{\sin A}{\cos A} + \frac{\cos A}{\sin A} = \frac{\sin^2 A + \cos^2 A}{\cos A \sin A} = \frac{1}{\cos A \sin A} = \sec A \operatorname{cosec} A = \text{RHS}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>5. If $x = 3\sin^2 \theta$ and $y = 1 + 3\cos^2 \theta$, find the value of $x + y$.</h4>
+        <div class="formula-box">
+            $$x + y = 3\sin^2 \theta + 1 + 3\cos^2 \theta$$
+            $$= 1 + 3(\sin^2 \theta + \cos^2 \theta) = 1 + 3(1) = \mathbf{4}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>6. If $\sin \theta + \cos \theta = 2$, find the value of $2\sin \theta \cos \theta$.</h4>
+        <p>Square both sides of the given equation:</p>
+        <div class="formula-box">
+            $$(\sin \theta + \cos \theta)^2 = 2^2$$
+            $$\sin^2 \theta + 2\sin \theta \cos \theta + \cos^2 \theta = 4$$
+            $$1 + 2\sin \theta \cos \theta = 4 \implies 2\sin \theta \cos \theta = \mathbf{3}$$
+        </div>
+        <p><em>(Note: Algebraically this yields $3$, though for real angles $\theta$, $\sin\theta + \cos\theta \le \sqrt{2}$.)</em></p>
+    </div>
+
+    <div class="example-box">
+        <h4>7. If $4\tan \theta = 3$, find the value of $\frac{5\sin \theta - 2\cos \theta}{5\sin \theta + 2\cos \theta}$.</h4>
+        <p>Divide both the numerator and denominator by $\cos \theta$:</p>
+        <div class="formula-box">
+            $$= \frac{5\tan \theta - 2}{5\tan \theta + 2}$$
+        </div>
+        <p>Substitute $\tan \theta = \frac{3}{4}$:</p>
+        <div class="formula-box">
+            $$= \frac{5\left(\frac{3}{4}\right) - 2}{5\left(\frac{3}{4}\right) + 2} = \frac{\frac{15 - 8}{4}}{\frac{15 + 8}{4}} = \mathbf{\frac{7}{23}}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>8. Prove that $\sqrt{\frac{1 - \sin \theta}{1 + \sin \theta}} = \sec \theta - \tan \theta$.</h4>
+        <p>Multiply numerator and denominator inside the radical by $(1 - \sin \theta)$:</p>
+        <div class="formula-box">
+            $$\text{LHS} = \sqrt{\frac{(1 - \sin \theta)^2}{1 - \sin^2 \theta}} = \sqrt{\frac{(1 - \sin \theta)^2}{\cos^2 \theta}}$$
+            $$= \frac{1 - \sin \theta}{\cos \theta} = \frac{1}{\cos \theta} - \frac{\sin \theta}{\cos \theta} = \sec \theta - \tan \theta = \text{RHS}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>9. Eliminate $\theta$ from the equations $x = 4\cos \theta$ and $2y = 3\sin \theta$.</h4>
+        <p>Isolate $\cos \theta$ and $\sin \theta$:</p>
+        <div class="formula-box">
+            $$\cos \theta = \frac{x}{4}, \quad \sin \theta = \frac{2y}{3}$$
+        </div>
+        <p>Substitute into $\cos^2 \theta + \sin^2 \theta = 1$:</p>
+        <div class="formula-box">
+            $$\left(\frac{x}{4}\right)^2 + \left(\frac{2y}{3}\right)^2 = 1 \implies \mathbf{\frac{x^2}{16} + \frac{4y^2}{9} = 1}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>10. Verify that $\frac{\sin^2 \theta(\sec \theta + \operatorname{cosec} \theta)}{\cos \theta \tan \theta} = 1 + \tan \theta$.</h4>
+        <p>Note that $\cos \theta \tan \theta = \cos \theta \left(\frac{\sin \theta}{\cos \theta}\right) = \sin \theta$:</p>
+        <div class="formula-box">
+            $$\text{LHS} = \frac{\sin^2 \theta \left(\frac{1}{\cos \theta} + \frac{1}{\sin \theta}\right)}{\sin \theta} = \sin \theta \left(\frac{1}{\cos \theta} + \frac{1}{\sin \theta}\right)$$
+            $$= \frac{\sin \theta}{\cos \theta} + \frac{\sin \theta}{\sin \theta} = \tan \theta + 1 = 1 + \tan \theta = \text{RHS}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>11. Prove that $\frac{\tan x + \sec x - 1}{\tan x - \sec x + 1} = \frac{1 + \sin x}{\cos x}$.</h4>
+        <p>Replace $1$ in the numerator with $\sec^2 x - \tan^2 x$:</p>
+        <div class="formula-box">
+            $$\text{LHS} = \frac{(\tan x + \sec x) - (\sec^2 x - \tan^2 x)}{\tan x - \sec x + 1}$$
+            $$= \frac{(\tan x + \sec x) - (\sec x - \tan x)(\sec x + \tan x)}{\tan x - \sec x + 1}$$
+            $$= \frac{(\tan x + \sec x)(1 - \sec x + \tan x)}{\tan x - \sec x + 1}$$
+            $$= \tan x + \sec x = \frac{\sin x}{\cos x} + \frac{1}{\cos x} = \frac{1 + \sin x}{\cos x} = \text{RHS}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>12. If $\sec x + \tan x = P$, find $\sec x$, $\cot x$, and $\operatorname{cosec} x$ in terms of $P$.</h4>
+        <p>Using $\sec^2 x - \tan^2 x = 1 \implies (\sec x + \tan x)(\sec x - \tan x) = 1$, we get:</p>
+        <div class="formula-box">
+            $$\sec x + \tan x = P \quad \text{--- (i)}$$
+            $$\sec x - \tan x = \frac{1}{P} \quad \text{--- (ii)}$$
+        </div>
+        <p><strong>1. Finding $\sec x$:</strong> Add (i) and (ii):</p>
+        <div class="formula-box">
+            $$2\sec x = P + \frac{1}{P} = \frac{P^2 + 1}{P} \implies \mathbf{\sec x = \frac{P^2 + 1}{2P}}$$
+        </div>
+        <p><strong>2. Finding $\cot x$:</strong> Subtract (ii) from (i):</p>
+        <div class="formula-box">
+            $$2\tan x = P - \frac{1}{P} = \frac{P^2 - 1}{P} \implies \tan x = \frac{P^2 - 1}{2P}$$
+            $$\mathbf{\cot x = \frac{1}{\tan x} = \frac{2P}{P^2 - 1}}$$
+        </div>
+        <p><strong>3. Finding $\operatorname{cosec} x$:</strong> Use $\operatorname{cosec} x = \sec x \cdot \cot x$:</p>
+        <div class="formula-box">
+            $$\mathbf{\operatorname{cosec} x} = \left(\frac{P^2 + 1}{2P}\right)\left(\frac{2P}{P^2 - 1}\right) = \mathbf{\frac{P^2 + 1}{P^2 - 1}}$$
+        </div>
+    </div>
+    <div class="example-box">
+        <h4>13. If $p\sec x + q\tan x = m$ and $p\tan x + q\sec x = n$, show that $p^2 - q^2 = m^2 - n^2$.</h4>
+        <p>Compute $m^2 - n^2$:</p>
+        <div class="formula-box">
+            $$m^2 - n^2 = (p\sec x + q\tan x)^2 - (p\tan x + q\sec x)^2$$
+            $$= (p^2\sec^2 x + 2pq\sec x \tan x + q^2\tan^2 x) - (p^2\tan^2 x + 2pq\sec x \tan x + q^2\sec^2 x)$$
+            $$= p^2(\sec^2 x - \tan^2 x) - q^2(\sec^2 x - \tan^2 x)$$
+        </div>
+        <p>Since $\sec^2 x - \tan^2 x = 1$:</p>
+        <div class="formula-box">
+            $$m^2 - n^2 = p^2(1) - q^2(1) = \mathbf{p^2 - q^2}$$
+        </div>
+        </div>
+    <!-- QUESTIONS 14 & 15 -->
+    <div class="example-box">
+        <h4>14. Solve for $\theta$ in each of the following:</h4>
+        <p><strong>(a) $\sin^2 \theta + 5\cos^2 \theta = 3; \quad 0^\circ \le \theta \le 360^\circ$</strong></p></div>
+    <div class="section-header">
+        <h3>3.4:Double Angle Formulae</h3>
+    </div>
+    <p>The double angle formulae for sine, cosine, and tangent are derived directly from the compound angle formulae by setting \(A = B\).</p>
+
+    <h4>1. Sine Double Angle</h4>
+    <p>From \(\sin(A + B) = \sin A \cos B + \cos A \sin B\), replacing \(B\) with \(A\) gives:</p>
+    <div class="formula-box">
+        \[
+\sin(2A) = 2\sin A \cos A \quad (3.7)
+\]
+    </div>
+
+    <h4>2. Cosine Double Angle</h4>
+    <p>From \(\cos(A + B) = \cos A \cos B - \sin A \sin B\), replacing \(B\) with \(A\) gives:</p>
+    <div class="formula-box">
+        \[
+\cos(2A) = \cos^2 A - \sin^2 A \quad (3.8)
+\]
+    </div>
+    <p>Using the Pythagorean identity \(\cos^2 A + \sin^2 A = 1\), we can derive two alternative forms for \(\cos(2A)\):</p>
+    <div class="formula-box">
+        Substituting \(\cos^2 A = 1 - \sin^2 A\):<br>
+        \[
+\cos(2A) = 1 - 2\sin^2 A \quad (3.9)
+\]
+        <br>
+        Substituting \(\sin^2 A = 1 - \cos^2 A\):<br>
+        \[
+\cos(2A) = 2\cos^2 A - 1 \quad (3.10)
+\]
+    </div>
+
+    <h4>3. Tangent Double Angle</h4>
+    <p>Recall \(\tan(A + B) = \frac{\tan A + \tan B}{1 - \tan A \tan B}\). Letting \(A = B\):</p>
+    <div class="formula-box">
+        \[
+\tan(2A) = \frac{2\tan A}{1 - \tan^2 A} \quad (3.11)
+\]
+    </div>
+        <h4>Exercise 3</h4>
+    <!-- QUESTION 1 -->
+        <h4>Question 1</h4>
+
+    <div class="example-box">
+        <h4>(a) $\frac{3\sec^2 t - 2}{2\tan^2 t + \sec^2 t}$</h4>
+        <p>Use the identity $\sec^2 t = 1 + \tan^2 t$:</p>
+        <div class="formula-box">
+            $$\text{Numerator} = 3(1 + \tan^2 t) - 2 = 1 + 3\tan^2 t$$
+            $$\text{Denominator} = 2\tan^2 t + (1 + \tan^2 t) = 1 + 3\tan^2 t$$
+        </div>
+        <p>Divide numerator by denominator:</p>
+        <div class="formula-box">
+            $$\frac{1 + 3\tan^2 t}{1 + 3\tan^2 t} = \mathbf{1}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>(b) $\frac{\cos 2\theta + 2\cos \theta - 2\cos^2 \theta + 2}{2\sin \theta \cos \theta + \sin \theta}$</h4>
+        <p>Substitute $\cos 2\theta = 2\cos^2 \theta - 1$ in the numerator and factor $\sin \theta$ in the denominator:</p>
+        <div class="formula-box">
+            $$\text{Numerator} = (2\cos^2 \theta - 1) + 2\cos \theta - 2\cos^2 \theta + 2 = 2\cos \theta + 1$$
+            $$\text{Denominator} = \sin \theta(2\cos \theta + 1)$$
+        </div>
+        <p>Cancel the common factor $(2\cos \theta + 1)$:</p>
+        <div class="formula-box">
+            $$\frac{2\cos \theta + 1}{\sin \theta(2\cos \theta + 1)} = \frac{1}{\sin \theta} = \mathbf{\operatorname{cosec} \theta}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>(c) $2\tan x \cos^2 x$</h4>
+        <p>Rewrite $\tan x = \frac{\sin x}{\cos x}$:</p>
+        <div class="formula-box">
+            $$2\left(\frac{\sin x}{\cos x}\right)\cos^2 x = 2\sin x \cos x = \mathbf{\sin 2x}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>(d) $2\sin^2 \theta + \cos 2\theta$</h4>
+        <p>Substitute $\cos 2\theta = 1 - 2\sin^2 \theta$:</p>
+        <div class="formula-box">
+            $$2\sin^2 \theta + (1 - 2\sin^2 \theta) = \mathbf{1}$$
+        </div>
+    </div>
+
+    <!-- QUESTION 2 -->
+        <h4>Question 2</h4>
+    <div class="example-box">
+        <h4>(a) $y - 3 = \cos \theta$, $x = 2 - \sin \theta$</h4>
+        <div class="formula-box">
+            $$\cos \theta = y - 3, \quad \sin \theta = 2 - x$$
+        </div>
+        <p>Using $\cos^2 \theta + \sin^2 \theta = 1$:</p>
+        <div class="formula-box">
+            $$\mathbf{(y - 3)^2 + (2 - x)^2 = 1}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>(b) $x + 1 = \cos 2\theta$, $y = \sin \theta$</h4>
+        <p>Using $\cos 2\theta = 1 - 2\sin^2 \theta$:</p>
+        <div class="formula-box">
+            $$x + 1 = 1 - 2y^2 \implies \mathbf{x = -2y^2}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>(c) $x = 4\sec \theta$, $y = 1 + \cos 2\theta$</h4>
+        <p>From the first equation, $\sec \theta = \frac{x}{4} \implies \cos \theta = \frac{4}{x}$. From the second equation, using $\cos 2\theta = 2\cos^2 \theta - 1$:</p>
+        <div class="formula-box">
+            $$y = 1 + (2\cos^2 \theta - 1) = 2\cos^2 \theta$$
+            $$y = 2\left(\frac{4}{x}\right)^2 = \frac{32}{x^2} \implies \mathbf{x^2 y = 32}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>(d) $x = -1 + \cos \theta$, $y = 2 + \sin \theta$</h4>
+        <div class="formula-box">
+            $$\cos \theta = x + 1, \quad \sin \theta = y - 2$$
+        </div>
+        <p>Using $\cos^2 \theta + \sin^2 \theta = 1$:</p>
+        <div class="formula-box">
+            $$\mathbf{(x + 1)^2 + (y - 2)^2 = 1}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>(e) $a = \sin \theta - 1$, $b = 1 - \cos 2\theta$</h4>
+        <p>From the first equation, $\sin \theta = a + 1$. From the second equation, using $1 - \cos 2\theta = 2\sin^2 \theta$:</p>
+        <div class="formula-box">
+            $$b = 2\sin^2 \theta \implies \mathbf{b = 2(a + 1)^2}$$
+        </div>
+    </div>
+
+    <!-- QUESTIONS 3 TO 6 -->
+        <h4>Exercise</h4>
+    <div class="example-box">
+        <h4>3. Prove that $\frac{\sec(8x - 1)}{\sec(4x - 1)} = \frac{\tan 8x}{\tan 2x}$</h4>
+        <p><em>(Note: In standard textbook/NECTA notation, $\sec(8x - 1)$ and $\sec(4x - 1)$ are typographical variants for $\sec 8x - 1$ and $\sec 4x - 1$.)</em></p>
+        <div class="formula-box">
+            $$\text{LHS} = \frac{\sec 8x - 1}{\sec 4x - 1} = \frac{\frac{1}{\cos 8x} - 1}{\frac{1}{\cos 4x} - 1} = \frac{(1 - \cos 8x)\cos 4x}{(1 - \cos 4x)\cos 8x}$$
+        </div>
+        <p>Using $1 - \cos 2A = 2\sin^2 A$ and $\cos 8x = 1 - 2\sin^2 4x$:</p>
+        <div class="formula-box">
+            $$= \frac{2\sin^2 4x \cos 4x}{2\sin^2 2x \cos 8x} = \frac{2\sin 4x \cos 4x \cdot \sin 4x}{2\sin^2 2x \cos 8x} = \frac{\sin 8x \cdot 2\sin 2x \cos 2x}{2\sin^2 2x \cos 8x}$$
+            $$= \frac{\sin 8x}{\cos 8x} \cdot \frac{\cos 2x}{\sin 2x} = \tan 8x \cot 2x = \frac{\tan 8x}{\tan 2x} = \text{RHS}$$
+        </div>
+    </div>
+    <div class="example-box">
+        <h4>4. Show that $\tan 3x = \frac{3\tan x - \tan^3 x}{1 - 3\tan^2 x}$</h4>
+        <p>Write $\tan 3x = \tan(2x + x)$ and use the compound and double angle tangent formulas:</p>
+        <div class="formula-box">
+            $$\tan(2x + x) = \frac{\tan 2x + \tan x}{1 - \tan 2x \tan x}$$
+        </div>
+        <p>Substitute $\tan 2x = \frac{2\tan x}{1 - \tan^2 x}$:</p>
+        <div class="formula-box">
+            $$= \frac{\frac{2\tan x}{1 - \tan^2 x} + \tan x}{1 - \left(\frac{2\tan x}{1 - \tan^2 x}\right)\tan x} = \frac{2\tan x + \tan x(1 - \tan^2 x)}{(1 - \tan^2 x) - 2\tan^2 x}$$
+            $$= \frac{3\tan x - \tan^3 x}{1 - 3\tan^2 x} = \text{RHS}$$
+        </div>
+    </div>
+    <div class="example-box">
+        <h4>5. Find the value of $\theta$ such that $\cos 2\theta - \sin \theta = 0$ for $0^\circ \le \theta \le 360^\circ$</h4>
+        <p>Substitute $\cos 2\theta = 1 - 2\sin^2 \theta$:</p>
+        <div class="formula-box">
+            $$(1 - 2\sin^2 \theta) - \sin \theta = 0 \implies 2\sin^2 \theta + \sin \theta - 1 = 0$$
+            $$(2\sin \theta - 1)(\sin \theta + 1) = 0$$
+        </div>
+        <ul>
+            <li>If $\sin \theta = \frac{1}{2}$: $\theta = 30^\circ, 150^\circ$</li>
+            <li>If $\sin \theta = -1$: $\theta = 270^\circ$</li>
+        </ul>
+        <div class="formula-box">
+            $$\mathbf{\theta = 30^\circ, 150^\circ, 270^\circ}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>6. Prove each of the following identities:</h4>
+
+        <p><strong>(a) $\tan x + \cot x = 2\operatorname{cosec} 2x$</strong></p>
+        <div class="formula-box">
+            $$\text{LHS} = \frac{\sin x}{\cos x} + \frac{\cos x}{\sin x} = \frac{\sin^2 x + \cos^2 x}{\sin x \cos x} = \frac{1}{\frac{1}{2}\sin 2x} = \frac{2}{\sin 2x} = 2\operatorname{cosec} 2x = \text{RHS}$$
+        </div>
+
+        <p><strong>(b) $\sin 2x = \frac{2\tan x}{1 + \tan^2 x}$</strong></p>
+        <div class="formula-box">
+            $$\text{RHS} = \frac{2\left(\frac{\sin x}{\cos x}\right)}{1 + \frac{\sin^2 x}{\cos^2 x}} = \frac{\frac{2\sin x}{\cos x}}{\frac{\cos^2 x + \sin^2 x}{\cos^2 x}} = \frac{2\sin x}{\cos x} \cdot \cos^2 x = 2\sin x \cos x = \sin 2x = \text{LHS}$$
+        </div>
+        <p><strong>(c) $\cos 4\theta = 8\cos^4 \theta - 8\cos^2 \theta + 1$</strong></p>
+        <p>Apply $\cos 2\alpha = 2\cos^2 \alpha - 1$ twice:</p>
+        <div class="formula-box">
+            $$\text{LHS} = \cos 2(2\theta) = 2\cos^2 2\theta - 1 = 2(2\cos^2 \theta - 1)^2 - 1$$
+            $$= 2(4\cos^4 \theta - 4\cos^2 \theta + 1) - 1 = 8\cos^4 \theta - 8\cos^2 \theta + 2 - 1 = 8\cos^4 \theta - 8\cos^2 \theta + 1 = \text{RHS}$$
+        </div>
+
+        <p><strong>(d) $\cos 2x = \frac{1 - \tan^2 x}{1 + \tan^2 x}$</strong></p>
+        <div class="formula-box">
+            $$\text{RHS} = \frac{1 - \frac{\sin^2 x}{\cos^2 x}}{1 + \frac{\sin^2 x}{\cos^2 x}} = \frac{\frac{\cos^2 x - \sin^2 x}{\cos^2 x}}{\frac{\cos^2 x + \sin^2 x}{\cos^2 x}} = \cos^2 x - \sin^2 x = \cos 2x = \text{LHS}$$
+        </div>
+    </div>
+
+    <!-- QUESTIONS 7 TO 10 -->
+    <div class="example-box">
+        <h4>7. Find the exact value of $\cos 15^\circ$.</h4>
+        <p>Write $15^\circ = 45^\circ - 30^\circ$ and use $\cos(A - B) = \cos A \cos B + \sin A \sin B$:</p>
+        <div class="formula-box">
+            $$\cos 15^\circ = \cos(45^\circ - 30^\circ) = \cos 45^\circ \cos 30^\circ + \sin 45^\circ \sin 30^\circ$$
+            $$= \left(\frac{\sqrt{2}}{2}\right)\left(\frac{\sqrt{3}}{2}\right) + \left(\frac{\sqrt{2}}{2}\right)\left(\frac{1}{2}\right) = \mathbf{\frac{\sqrt{6} + \sqrt{2}}{4}}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>8. Show that $\cot 75^\circ = 2 - \sqrt{3}$.</h4>
+        <p>Note that $\cot 75^\circ = \tan(90^\circ - 75^\circ) = \tan 15^\circ = \tan(45^\circ - 30^\circ)$:</p>
+        <div class="formula-box">
+            $$\cot 75^\circ = \tan(45^\circ - 30^\circ) = \frac{\tan 45^\circ - \tan 30^\circ}{1 + \tan 45^\circ \tan 30^\circ} = \frac{1 - \frac{1}{\sqrt{3}}}{1 + 1\cdot\frac{1}{\sqrt{3}}} = \frac{\sqrt{3} - 1}{\sqrt{3} + 1}$$
+        </div>
+        <p>Rationalize the denominator by multiplying top and bottom by $(\sqrt{3} - 1)$:</p>
+        <div class="formula-box">
+            $$= \frac{(\sqrt{3} - 1)^2}{3 - 1} = \frac{3 - 2\sqrt{3} + 1}{2} = \frac{4 - 2\sqrt{3}}{2} = \mathbf{2 - \sqrt{3}}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>9. Simplify each of the following expressions:</h4>
+
+        <p><strong>(a) $\cos^2 15^\circ - \sin^2 15^\circ$</strong></p>
+        <p>Using $\cos^2 \theta - \sin^2 \theta = \cos 2\theta$
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="physics_form2.js"></script>
+    </body> 
+    </html>
