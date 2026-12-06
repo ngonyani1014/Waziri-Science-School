@@ -502,33 +502,70 @@
         <h3>3.3:Compound Angle Formulae</h3>
     </div>
     <p>Compound angle formulae are trigonometric identities that express the sum or difference of two angles. The formulae for the sines and cosines of the sum and difference of two angles \(A\) and \(B\) are true for all values of \(A\) and \(B\). These can be derived geometrically using Figure 3.2.</p>
+    <p>Using the right-angled triangles in Figure 3.2 ($\triangle OQR$, $\triangle ORT$, $\triangle OPT$, and $\triangle TSR$) and rectangle $PQRS$, we derive the fundamental compound angle identities for sine and cosine.</p>
 
-    <img src="fig3_2.png" alt="Figure 3.2: Representation of angles A, B and A+B" class="note-image">
+    <img src="compound angle.png" alt="Figure 3.2: Representation of angles A, B and A+B" class="note-image">
 
-    <p>From Figure 3.2, we can establish relationships between the various right-angled triangles. Using these geometric relationships, the fundamental compound angle formulae are derived:</p>
+    <h4>Preliminary Geometric Setup</h4>
+    <ul>
+        <li><strong>Given Angles:</strong> $\angle QOR = A$, $\angle ROT = B$, and $\angle POT = A + B$.</li>
+        <li><strong>Proving $\angle STR = A$:</strong> Since $SR \parallel OQ$, alternate interior angles give $\angle SRO = \angle QOR = A$. In right-angled $\triangle ORT$, $\angle TRS = 90^\circ - A$. In right-angled $\triangle TSR$, $\angle STR = 90^\circ - (90^\circ - A) = A$.</li>
+        <li><strong>Rectangle $PQRS$:</strong> Opposite sides are equal, so $PS = RQ$ and $SR = PQ$.</li>
+    </ul>
+        <h4>1. Proof of $\sin(A + B)$</h4>
+
+    <p>From right-angled $\triangle OPT$, the sine of angle $(A + B)$ is:</p>
+    <div class="formula-box">
+        $$\sin(A + B) = \frac{PT}{OT} = \frac{PS + ST}{OT} = \frac{PS}{OT} + \frac{ST}{OT}$$
+    </div>
+
+    <p>Substitute $PS = RQ$, then introduce $OR$ and $RT$ to link with triangles $\triangle OQR$, $\triangle ORT$, and $\triangle TSR$:</p>
+    <div class="formula-box">
+        $$\sin(A + B) = \left(\frac{RQ}{OR} \cdot \frac{OR}{OT}\right) + \left(\frac{ST}{RT} \cdot \frac{RT}{OT}\right)$$
+    </div>
+
+    <ul>
+        <li>From $\triangle OQR$: $\frac{RQ}{OR} = \sin A$</li>
+        <li>From $\triangle ORT$: $\frac{OR}{OT} = \cos B$ and $\frac{RT}{OT} = \sin B$</li>
+        <li>From $\triangle TSR$: $\frac{ST}{RT} = \cos A$</li>
+    </ul>
 
     <div class="formula-box">
-        <strong>Sine of Sum and Difference:</strong><br><br>
-        \[
-\sin(A + B) = \sin A \cos B + \cos A \sin B \quad (3.1)
-\]
-        \[
-\sin(A - B) = \sin A \cos B - \cos A \sin B \quad (3.3)
-\]
+        $$\sin(A + B) = \sin A \cos B + \cos A \sin B \quad (3.1)$$
+    </div>
+        <h4>2. Proof of $\cos(A + B)$</h4>
+
+    <p>From right-angled $\triangle OPT$, the cosine of angle $(A + B)$ is:</p>
+    <div class="formula-box">
+        $$\cos(A + B) = \frac{OP}{OT} = \frac{OQ - PQ}{OT} = \frac{OQ}{OT} - \frac{PQ}{OT}$$
+    </div>
+
+    <p>Substitute $PQ = SR$, then introduce $OR$ and $RT$:</p>
+    <div class="formula-box">
+        $$\cos(A + B) = \left(\frac{OQ}{OR} \cdot \frac{OR}{OT}\right) - \left(\frac{SR}{RT} \cdot \frac{RT}{OT}\right)$$
+    </div>
+
+    <ul>
+        <li>From $\triangle OQR$: $\frac{OQ}{OR} = \cos A$</li>
+        <li>From $\triangle ORT$: $\frac{OR}{OT} = \cos B$ and $\frac{RT}{OT} = \sin B$</li>
+        <li>From $\triangle TSR$: $\frac{SR}{RT} = \sin A$</li>
+    </ul>
+
+    <div class="formula-box">
+        $$\cos(A + B) = \cos A \cos B - \sin A \sin B \quad (3.2)$$
+    </div>
+        <h4>3. Difference Formulae: $\sin(A - B)$ and $\cos(A - B)$</h4>
+
+    <p>Replace $B$ with $-B$ in identities $(3.1)$ and $(3.2)$, applying the even and odd properties $\cos(-B) = \cos B$ and $\sin(-B) = -\sin B$:</p>
+
+    <div class="formula-box">
+        $$\sin(A - B) = \sin(A + (-B)) = \sin A \cos(-B) + \cos A \sin(-B)$$
+        $$\sin(A - B) = \sin A \cos B - \cos A \sin B \quad (3.3)$$
     </div>
 
     <div class="formula-box">
-        <strong>Cosine of Sum and Difference:</strong><br><br>
-        \[
-\cos(A + B) = \cos A \cos B - \sin A \sin B \quad (3.2)
-\]
-        \[
-\cos(A - B) = \cos A \cos B + \sin A \sin B \quad (3.4)
-\]
-    </div>
-
-    <div class="law-quote">
-        Note: The sine of a difference formula is easily derived by replacing \(B\) with \(-B\) in the sum formula, recalling that sine is an odd function (\(\sin(-B) = -\sin B\)) and cosine is an even function (\(\cos(-B) = \cos B\)).
+        $$\cos(A - B) = \cos(A + (-B)) = \cos A \cos(-B) - \sin A \sin(-B)$$
+        $$\cos(A - B) = \cos A \cos B + \sin A \sin B \quad (3.4)$$
     </div>
 
     <h4>Tangent Formulae</h4>
@@ -1058,5 +1095,5 @@
 
 
 <script src="physics_form2.js"></script>
-    </body> 
+</body>
     </html>
