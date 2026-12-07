@@ -1,1 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Integration Notes</title>
+    <link rel="stylesheet" href="physics_form2.css">
+</head>
+<body>
 
+<div class="notes-container">
+    <div class="topic-header">
+        <h2>TOPIC-9: INTEGRATION</h2>
+        <h3>9.1:Inverse process of differentiation</h3>
+    </div>
+
+    <p>Welcome to the study of integration. This guide covers the fundamental concepts of anti-derivatives, standard integral formulas, and techniques for integrating both simple and complex functions.</p>
+    <p>In physics, engineers use integration to calculate physical properties like work done by a variable force or the center of mass of an irregular object. By summing infinitesimally small segments, it allows precise determination of total values where standard formulas fail. This shows students how abstract accumulation translates directly into measuring real-world forces.
+</p>
+        <h4>1. Inverse Process of Differentiation</h4>
+        <p>Integration reverses differentiation by accumulating rates of change to find total amounts. For example, if you know how fast a car is traveling at any moment, integration lets you calculate the exact distance traveled over a period by summing up all those momentary distances.
+</p>
+    <p>Suppose \(f(x)\) is a known function, then its derivative \(f'(x)\) with respect to \(x\) can be obtained. The inverse process gives the class of all functions with the same derivative as \(f(x)\). This inverse process of differentiation is called <strong>integration</strong>.</p>
+    
+    <p>For instance, the derivative of \(f(x) = x^3\) with respect to \(x\) gives \(f'(x) = 3x^2\). Therefore, the integral of \(3x^2\) is \(x^3 + c\).</p>
+<p>Differentiation eliminates constant values because the rate of change of a constant is zero. Adding the arbitrary constant accounts for these vanished values, recognizing that an entire family of original functions could share the exact same derivative.
+</p>
+    <h4>Anti-derivative and Integral Notation</h4>
+    <p>The opposite of the derivative of a function is called the anti-derivative. The process of finding an anti-derivative of a function is called integration and is denoted by the integral symbol \(\int\).</p>
+    
+    <p>When this symbol includes a function \(f(x)\), it is written as \(\int f(x)dx\) and read, "the integral of \(f(x)\) with respect to the variable \(x\)". In this case, the function \(f(x)\) is called the <strong>integrand</strong>.</p>
+    <div class="law-quote">
+        Note that, the derivative of any constant is zero. This implies that differentiation makes the function lose the constant.
+    </div>
+
+    <p>For instance, the derivatives of \(y = x^3 + 1\) and \(y = x^3 + 2\) are both equal to \(3x^2\). Thus, the integration of \(3x^2\) gives \(x^3 + c\) where \(c\) is an arbitrary constant.</p>
+    
+    <p>This means that integration of \(3x^2\) cannot give back the functions \(y = x^3 + 1\) or \(y = x^3 + 2\). This is because during differentiation the constant becomes \(0\) as it does not change. Therefore, to show the presence of a constant, an arbitrary constant is added after completion of the integration process.</p>
+
+    <div class="formula-box">
+        \(\int 3x^2 dx = x^3 + c\)
+    </div>
+    <p>where \(c\) is an arbitrary constant. Therefore, the function \(x^3 + c\) defines the class of all functions whose derivative is \(3x^2\).</p>
+    <p>It is called arbitrary because it can represent any valid real number, reflecting the infinite family of original curves that share the same rate of change. Since differentiation eliminates any constant, integration requires this variable placeholder to acknowledge that the original function could have started at any vertical position.
+    <p>To find that exact constant, you need an initial condition or boundary value. By plugging in a known point on the curve, such as knowing the function equals five when x is two, you can solve the equation for the constant directly.
+</p>
+</p>
+        <h4>2. Types of Integrals</h4>
+    <p>There are two types of integrals, namely: <strong>indefinite</strong> and <strong>definite</strong> integrals.</p>
+<p>Indefinite integrals represent a general family of functions including an arbitrary constant, whereas definite integrals calculate the exact net accumulation between specific limits, resulting in a single numerical value.
+</p>
+    <h4>Indefinite Integrals</h4>
+    <p>An indefinite integral of a function \(f(x)\) is a differentiable function \(F(x)\) such that its derivative is the given function \(f(x)\). An indefinite integral of a function \(f(x)\) is expressed as:</p>
+    <div class="formula-box">
+        \(\int f(x)dx = F(x) + c\)
+    </div>
+    <p>where \(c\) is an arbitrary constant of integration.</p>
+        <h4>3. Standard Integrals</h4>
+    <p>There are several standard integrals that are known from the rules of differentiation. The table below shows some useful standard integrals.</p>
+    <table class="matching-table">
+        <thead>
+            <tr>
+                <th>Function</th>
+                <th>Integral</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>\(\int x^n dx\)</td>
+                <td>\(\frac{x^{n+1}}{n+1} + c\), where \(n \neq -1\)</td>
+            </tr>
+            <tr>
+                <td>\(\int \frac{1}{x} dx\)</td>
+                <td>\(\ln|x| + c\)</td>
+            </tr>
+            <tr>
+                <td>\(\int e^x dx\)</td>
+                <td>\(e^x + c\)</td>
+            </tr>
+            <tr>
+                <td>\(\int \sin x dx\)</td>
+                <td>\(-\cos x + c\)</td>
+            </tr>
+            <tr>
+                <td>\(\int \cos x dx\)</td>
+                <td>\(\sin x + c\)</td>
+            </tr>
+            <tr>
+                <td>\(\int \tan x dx\)</td>
+                <td>\(\ln|\sec x| + c\)</td>
+            </tr>
+            <tr>
+                <td>\(\int \cot x dx\)</td>
+                <td>\(\ln|\sin x| + c\)</td>
+            </tr>
+            <tr>
+                <td>\(\int \sec^2 x dx\)</td>
+                <td>\(\tan x + c\)</td>
+            </tr>
+            <tr>
+                <td>\(\int \csc^2 x dx\)</td>
+                <td>\(-\cot x + c\)</td>
+            </tr>
+            <tr>
+                <td>\(\int \sec x dx\)</td>
+                <td>\(\ln|\sec x + \tan x| + c\)</td>
+            </tr>
+            <tr>
+                <td>\(\int \csc x dx\)</td>
+                <td>\(\ln|\csc x - \cot x| + c\)</td>
+            </tr>
+            <tr>
+                <td>\(\int \frac{dx}{a^2 + x^2}\)</td>
+                <td>\(\frac{1}{a} \tan^{-1}\left(\frac{x}{a}\right) + c\)</td>
+            </tr>
+            <tr>
+                <td>\(\int \frac{dx}{\sqrt{a^2 - x^2}}\)</td>
+                <td>\(\sin^{-1}\left(\frac{x}{a}\right) + c\)</td>
+            </tr>
+            <tr>
+                <td>\(\int \frac{dx}{\sqrt{a^2 - x^2}}\) (variant)</td>
+                <td>\(-\cos^{-1}\left(\frac{x}{a}\right) + c\)</td>
+            </tr>
+        </tbody>
+    </table>
+        <h4>4. Integration of Functions</h4>
+    <p>Functions or expressions can be simple or complex. Thus, integration of functions depends on their nature. Simple expressions can be easily integrated while complex expressions are integrated by applying appropriate techniques.</p>
+    <h4>Integration of Simple Expressions</h4>
+    <p>Expressions which involve mathematical operations on simple polynomials, fractions, and exponential functions are referred to as simple expressions. Simple expressions can be integrated by treating each term separately using some integration rules. The rules governing mathematical operations such as scalar multiplication, addition, and subtraction of integral functions are also used, that is:</p>
+    
+    <div class="formula-box">
+        (i) \(\int a f(x)dx = a \int f(x)dx\)<br><br>
+        (ii) \(\int (a f(x) \pm b g(x))dx = a \int f(x)dx \pm b \int g(x)dx\), where \(a\) and \(b\) are constants.
+    </div>
+
+    <p><strong>Note that:</strong></p>
+    <div class="formula-box">
+        (i) \(\int 0 dx = c\)<br><br>
+        (ii) \(\int a dx = ax + b\), where \(a\) and \(b\) are constants.
+    </div>
+        <h4>5. Techniques of Integration</h4>
+    <p>There are several techniques of integration depending on the given function. The most useful techniques of integration include integration by inspection, by substitution, by parts, and by partial fractions.</p>
+
+    <h4>Integration by Substitution Method</h4>
+    <p>This is a method which is used in reversing the chain rule. It is sometimes called chain rule backwards. The following are steps to be followed when integrating a given function by substitution method:</p>
+    <ul>
+        <li><strong>Step 1:</strong> Choose a new variable for which the given function is to be reduced.</li>
+        <li><strong>Step 2:</strong> Solve for \(dx\) of the given integral, where the function is integrated with respect to \(x\).</li>
+        <li><strong>Step 3:</strong> Rewrite the integral in terms of the new variable.</li>
+        <li><strong>Step 4:</strong> Integrate the resulting function with respect to the new variable.</li>
+        <li><strong>Step 5:</strong> Substitute back the value of the new variable to get the function in terms of \(x\).</li>
+    </ul>
+
+    <p>Consider the following cases where integration by the substitution method is applicable:</p>
+
+    <h4>Case (a): Integrals of the form \(\int (ax \pm b)^n dx\)</h4>
+    <p>Let \(u = ax \pm b\), then \(du = a dx \implies dx = \frac{du}{a}\).</p>
+    <p>Thus, \(\int (ax \pm b)^n dx = \int u^n \times \frac{du}{a} = \frac{1}{a} \int u^n du\)</p>
+    <p>\(= \frac{1}{a} \left( \frac{u^{n+1}}{n+1} \right) + c\)</p>
+    <p>But \(u = ax \pm b\).</p>
+    <p>Therefore,</p>
+    <div class="formula-box">
+        \(\int (ax \pm b)^n dx = \frac{1}{a} \left( \frac{(ax \pm b)^{n+1}}{n+1} \right) + c\)
+    </div>
+
+    <h4>Case (b): Integrals of the form \(\int \sqrt[m]{(ax \pm b)^n} dx\)</h4>
+    <p>Let \(u = ax \pm b\), then \(du = a dx \implies dx = \frac{du}{a}\).</p>
+    <p>Thus, \(\int \sqrt[m]{(ax \pm b)^n} dx = \int (u)^{\frac{n}{m}} \times \frac{du}{a} = \frac{1}{a} \int u^{\frac{n}{m}} du\)</p>
+    <p>\(= \frac{1}{a} \left( \frac{u^{\frac{n}{m} + 1}}{\frac{n}{m} + 1} \right) + c\)</p>
+    <p>But \(u = ax \pm b\).</p>
+    <p>Therefore,</p>
+    <div class="formula-box">
+        \(\int \sqrt[m]{(ax \pm b)^n} dx = \frac{1}{a} \left( \frac{(ax \pm b)^{\frac{n}{m} + 1}}{\frac{n}{m} + 1} \right) + c\)
+    </div>
+
+    <h4>Case (c): Integrals of the form \(\int \frac{dx}{ax \pm b}\)</h4>
+    <p>Let \(u = ax \pm b\), then \(du = a dx \implies dx = \frac{du}{a}\).</p>
+    <p>Thus, \(\int \frac{dx}{ax \pm b} = \int \frac{1}{u} \times \frac{du}{a} = \frac{1}{a} \int \frac{du}{u} = \frac{1}{a} \ln|u| + c\)</p>
+    <p>But \(u = ax \pm b\).</p>
+    <p>Therefore,</p>
+    <div class="formula-box">
+        \(\int \frac{dx}{ax \pm b} = \frac{1}{a} \ln|ax \pm b| + c\)
+    </div>
+
+    <h4>Case (d): Integrals of the form \(\int \sin(ax \pm b) dx\)</h4>
+    <p>Let \(u = ax \pm b\), then \(du = a dx \implies dx = \frac{du}{a}\).</p>
+    <p>Thus, \(\int \sin(ax \pm b) dx = \int \sin u \times \frac{du}{a} = \frac{1}{a} \int \sin u du = -\frac{1}{a} \cos u + c\)</p>
+    <p>But \(u = ax \pm b\).</p>
+    <p>Therefore,</p>
+    <div class="formula-box">
+        \(\int \sin(ax \pm b) dx = -\frac{1}{a} \cos(ax \pm b) + c\)
+    </div>
+
+    <h4>Case (e): Integrals of the form \(\int e^{ax \pm b} dx\)</h4>
+    <p>Let \(u = ax \pm b\), then \(du = a dx \implies dx = \frac{du}{a}\).</p>
+    <p>Thus, \(\int e^{ax \pm b} dx = \int e^u \times \frac{du}{a} = \frac{1}{a} \int e^u du = \frac{1}{a} e^u + c\)</p>
+    <p>But \(u = ax \pm b\).</p>
+    <p>Therefore,</p>
+    <div class="formula-box">
+        \(\int e^{ax \pm b} dx = \frac{1}{a} e^{ax \pm b} + c\)
+    </div>
+        <h4>6. Practice Exercises</h4>
+    <p>Find each of the following:</p>
+    <ol>
+        <li>\(\int (6x - 9)^4 dx\)</li>
+        <li>\(\int (1 - 2x)^{\frac{3}{2}} dx\)</li>
+        <li>\(\int (3t - 1)^{-3} dt\)</li>
+        <li>\(\int 3(1 - x)^{-1} dx\)</li>
+        <li>\(\int 4e^{\frac{x}{3}} dx\)</li>
+        <li>\(\int \frac{1}{4 - 3t} dt\)</li>
+        <li>\(\int 6 \cos(1 - 3x) dx\)</li>
+        <li>\(\int \frac{dx}{5 - 7x}\)</li>
+        <li>\(\int \tan(2\theta + 1) d\theta\)</li>
+        <li>\(\int \frac{dx}{2x - 1}\)</li>
+        <li>\(\int \frac{2}{7} e^{3 - 4x} dx\)</li>
+        <li>\(\int 5 \sin\left(\frac{1}{2}x - 1\right) dx\)</li>
+        <li>\(\int e^{2x + 2} dx\)</li>
+        <li>\(\int \cos(ax \pm b) dx\)</li>
+        <li>\(\int \tan(ax \pm b) dx\)</li>
+    </ol>
+        <h4>Advanced Integration Techniques</h4>
+
+    <p>This guide covers advanced techniques for finding integrals, including the Inspection Method, Integration by Parts (with tabular integration), and Integration using Partial Fractions.</p>
+
+    <!-- Section 1 -->
+        <h4>1. Integration by the Inspection Method</h4>
+    <p>This method is applicable when integrating functions such as polynomials, trigonometric, logarithmic, and exponential functions. Consider the following cases where the integration by inspection method is applicable.</p>
+
+    <h4>Case (a): Integrals of the form \(\int f(x)g(x)dx\)</h4>
+    <p>Let \(u = g(x)\) such that \(\frac{du}{dx} = f(x) \implies du = f(x)dx\).</p>
+    <p>Thus, \(dx = \frac{du}{f(x)}\).</p>
+    <p>\(\int f(x)g(x)dx = \int f(x)u \times \frac{du}{f(x)} = \int u du = \frac{1}{2}u^2 + c\)</p>
+    <p>But \(u = g(x)\).</p>
+    <p>Therefore,</p>
+    <div class="formula-box">
+        \(\int f(x)g(x)dx = \frac{1}{2}[g(x)]^2 + c\)
+    </div>
+
+    <h4>Case (b): Integrals of the form \(\int \frac{f(x)}{g(x)} dx\)</h4>
+    <p>Let \(u = g(x)\) such that \(\frac{du}{dx} = f(x) \implies du = f(x)dx\).</p>
+    <p>Thus, \(dx = \frac{du}{f(x)}\).</p>
+    <p>\(\int \frac{f(x)}{g(x)} dx = \int \frac{f(x)}{u} \times \frac{du}{f(x)} = \int \frac{du}{u} = \ln|u| + c\)</p>
+    <p>But \(u = g(x)\).</p>
+    <p>Therefore,</p>
+    <div class="formula-box">
+        \(\int \frac{f(x)}{g(x)} dx = \ln|g(x)| + c\)
+    </div>
+
+    <div class="example-box">
+        <h4>Worked Examples</h4>
+        <p><strong>Find each of the following:</strong></p>
+        <p>(a) \(\int (2x - 1)(x^2 - x + 1) dx\)</p>
+        <p><strong>Solution:</strong><br>
+        Given \(\int (2x - 1)(x^2 - x + 1) dx\).<br>
+        By inspection, it can be seen that the derivative of \(x^2 - x + 1\) is equal to \(2x - 1\).<br>
+        Now, let \(u = x^2 - x + 1\), then \(\frac{du}{dx} = 2x - 1 \implies du = (2x - 1)dx\).<br>
+        Substitute \(x^2 - x + 1 = u\) and \(dx = \frac{du}{2x - 1}\) into the given integral as follows,</p>
+        <div class="formula-box">
+            \(\int (2x - 1)(x^2 - x + 1) dx = \int (2x - 1)u \times \frac{du}{2x - 1}\)<br><br>
+            \(= \int u du\)<br><br>
+            \(= \frac{u^2}{2} + c\)
+        </div>
+        <p>But \(u = x^2 - x + 1\).</p>
+        <p>Therefore, \(\int (2x - 1)(x^2 - x + 1) dx = \frac{1}{2}(x^2 - x + 1)^2 + c\).</p>
+
+        <hr style="border: 0; border-top: 1px solid #cbd5e0; margin: 15px 0;">
+
+        <p>(b) \(\int \frac{2x}{1 + x^2} dx\)</p>
+        <p><strong>Solution:</strong><br>
+        Given \(\int \frac{2x}{1 + x^2} dx\).<br>
+        Let \(u = 1 + x^2\), then \(\frac{du}{dx} = 2x \implies du = 2xdx\).<br>
+        Substitute \(1 + x^2 = u\) and \(dx = \frac{du}{2x}\) into the given integral as follows,</p>
+        <div class="formula-box">
+            \(\int \frac{2x}{1 + x^2} dx = \int \frac{2x}{u} \times \frac{du}{2x}\)<br><br>
+            \(= \int \frac{du}{u}\)<br><br>
+            \(= \ln|u| + c\)
+        </div>
+        <p>But \(u = 1 + x^2\).</p>
+        <p>Therefore, \(\int \frac{2x}{1 + x^2} dx = \ln|1 + x^2| + c\).</p>
+    </div>
+
+    <!-- Section 2 -->
+        <h4>2. Integration by Parts</h4>
+    
+    <p>If \(u(x)\) and \(v(x)\) are any two differentiable functions, then the derivative of the product of the two functions is given by:</p>
+    <div class="formula-box">
+        \(\frac{d}{dx}[u(x)v(x)] = v(x)\frac{d}{dx}u(x) + u(x)\frac{d}{dx}v(x)\)
+    </div>
+    <p>Introduce the integral sign on both sides to obtain,</p>
+    <div class="formula-box">
+        \(\int \frac{d}{dx}[u(x)v(x)]dx = \int v(x)\frac{d}{dx}u(x)dx + \int u(x)\frac{d}{dx}v(x)dx\)
+    </div>
+    <p>Applying the definition of indefinite integral gives,</p>
+    <div class="formula-box">
+        \(u(x)v(x) = \int v(x)\frac{d}{dx}u(x)dx + \int u(x)\frac{d}{dx}v(x)dx\)
+    </div>
+    <p>Thus,</p>
+    <div class="formula-box">
+        \(\int u(x)\frac{d}{dx}v(x)dx = u(x)v(x) - \int v(x)\frac{d}{dx}u(x)dx\)
+    </div>
+    <p>Since \(du\) and \(dv\) are differentials of a function of one variable, then the formula for the integration by parts is given by,</p>
+    <div class="formula-box">
+        \(\int u \frac{dv}{dx} dx = u(x)v(x) - \int v(x)\frac{du}{dx}dx\)
+    </div>
+    <p>If \(\frac{d}{dx}v(x) = v'(x)\) and \(\frac{d}{dx}u(x) = u'(x)\), then the formula for integration by parts can be written as</p>
+    <div class="formula-box">
+        \(\int u v' dx = uv - \int v u' dx\) or simply \(\int u dv = uv - \int v du\)
+    </div>
+    <p>Generally, if \(u(x)\) and \(v(x)\) are any two differentiable functions of \(x\), then \(\int u dv = uv - \int v du\), which is the formula for integration by parts.</p>
+    <p>In this case, \(dv\) must be a function that can be integrated and \(u\) must be a function that can be differentiated.</p>
+    
+    <div class="law-quote">
+        Note that, the integrand is in the form of a product of two functions, where the left hand part of the integrand is considered as a first function and its right hand part is considered as a second function. The first function is chosen in such a way that its derivative can easily be integrated. Generally, the order of preference can be chosen in such a way that the first function comes first in the word <strong>ILATE</strong>, where <strong>I</strong> stands for inverse trigonometric functions, <strong>L</strong> stands for logarithmic functions, <strong>A</strong> stands for algebraic functions, <strong>T</strong> stands for trigonometric functions, and <strong>E</strong> stands for exponential functions.
+    </div>
+
+    <h4>Cases for Integration by Parts</h4>
+    
+    <p><strong>(a) Integrals of the form \(\int x^n \sin(ax)dx\) or \(\int x^n \cos(ax)dx\), where \(a\) is a constant.</strong><br>
+    In this case, let the polynomial part be the function \(u\) and the trigonometric part be \(dv\).</p>
+
+    <p><strong>(b) Integrals of the form \(\int x^n \ln(ax) dx\), where \(a\) is a constant.</strong><br>
+    In this case, let the logarithmic part be the function \(u\), and differentiate it. The polynomial part in the integral is \(dv\) which will be integrated.</p>
+
+    <p><strong>(c) Integrals of the form \(\int x^n \sin(ax)dx\) or \(\int x^n \cos(ax)dx\) or \(\int x^n e^{ax} dx\), where \(a\) is a constant.</strong><br>
+    A tabular integration can be used to integrate problems involving repeated application of integration by parts. Tabular integration are integrals in which \(u\) can be differentiated repeatedly to become zero and \(dv\) can be integrated repeatedly. However, if many repetitions are required, the calculations can be tedious. In situations like this, organize the calculations using tabular integration as illustrated in the examples below.</p>
+
+    <div class="example-box">
+        <h4>Example 9.18</h4>
+        <p>Find \(\int x^3 \sin(10x - 19) dx\).</p>
+        <p><strong>Solution:</strong><br>
+        Given \(\int x^3 \sin(10x - 19) dx\).</p>
+        <p>Let \(u = x^3\) and \(dv = \sin(10x - 19) dx\).</p>
+        <p>Prepare a table consisting of three columns and six rows as follows.</p>
+        
+        <table class="matching-table">
+            <thead>
+                <tr>
+                    <th>Alternate signs</th>
+                    <th>\(u\) and its derivatives</th>
+                    <th>\(v'\) and its anti-derivatives</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>+</td>
+                    <td>\(x^3\)</td>
+                    <td>\(\sin(10x - 19)\)</td>
+                </tr>
+                <tr>
+                    <td>-</td>
+                    <td>\(3x^2\)</td>
+                    <td>\(-\frac{1}{10}\cos(10x - 19)\)</td>
+                </tr>
+                <tr>
+                    <td>+</td>
+                    <td>\(6x\)</td>
+                    <td>\(-\frac{1}{100}\sin(10x - 19)\)</td>
+                </tr>
+                <tr>
+                    <td>-</td>
+                    <td>\(6\)</td>
+                    <td>\(\frac{1}{1000}\cos(10x - 19)\)</td>
+                </tr>
+                <tr>
+                    <td>+</td>
+                    <td>\(0\)</td>
+                    <td>\(\frac{1}{10000}\sin(10x - 19)\)</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p>Differentiate \(u\) repeatedly until the derivative of the function is zero. The solution is given by adding the signed products of the functions connected by the arrows.</p>
+        <p>That is,</p>
+        <div class="formula-box">
+            \(\int x^3 \sin(10x - 19) dx = -\frac{x^3}{10}\cos(10x - 19) + \frac{3x^2}{100}\sin(10x - 19) +\)<br>
+            \(\frac{6x}{1000}\cos(10x - 19) - \frac{6}{10000}\sin(10x - 19) + c\)
+        </div>
+        <p>Therefore,</p>
+        <div class="formula-box">
+            \(\int x^3 \sin(10x - 19) dx = -\frac{x^3}{10}\cos(10x - 19) + \frac{3x^2}{100}\sin(10x - 19) + \frac{3x}{500}\cos(10x - 19) - \frac{3}{5000}\sin(10x - 19) + c\)
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Example 9.19</h4>
+        <p>Show that \(\int x^4 e^{12x} dx = \frac{e^{12x}}{10368}(864x^4 - 288x^3 + 72x^2 - 12x + 1) + c\), where \(c\) is an arbitrary constant.</p>
+        <p><strong>Solution:</strong><br>
+        Given \(\int x^4 e^{12x} dx\). Let \(u = x^4\) and \(dv = e^{12x} dx\).</p>
+        <p>Prepare a table consisting of three columns and seven rows as follows.</p>
+        
+        <table class="matching-table">
+            <thead>
+                <tr>
+                    <th>Alternate signs</th>
+                    <th>\(u\) and its derivatives</th>
+                    <th>\(v'\) and its anti-derivatives</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>+</td>
+                    <td>\(x^4\)</td>
+                    <td>\(e^{12x}\)</td>
+                </tr>
+                <tr>
+                    <td>-</td>
+                    <td>\(4x^3\)</td>
+                    <td>\(\frac{1}{12}e^{12x}\)</td>
+                </tr>
+                <tr>
+                    <td>+</td>
+                    <td>\(12x^2\)</td>
+                    <td>\(\frac{1}{144}e^{12x}\)</td>
+                </tr>
+                <tr>
+                    <td>-</td>
+                    <td>\(24x\)</td>
+                    <td>\(\frac{1}{1728}e^{12x}\)</td>
+                </tr>
+                <tr>
+                    <td>+</td>
+                    <td>\(24\)</td>
+                    <td>\(\frac{1}{20736}e^{12x}\)</td>
+                </tr>
+                <tr>
+                    <td>-</td>
+                    <td>\(0\)</td>
+                    <td>\(\frac{1}{248832}e^{12x}\)</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p>The solution is given by adding the signed products of the functions connected by the arrows. That is,</p>
+        <div class="formula-box">
+            \(\int x^4 e^{12x} dx = \frac{x^4}{12}e^{12x} - \frac{4x^3}{144}e^{12x} + \frac{12x^2}{1728}e^{12x} - \frac{24x}{20736}e^{12x} + \frac{24}{248832}e^{12x} + c\)<br><br>
+            \(= \frac{x^4}{12}e^{12x} - \frac{x^3}{36}e^{12x} + \frac{x^2}{144}e^{12x} - \frac{x}{864}e^{12x} + \frac{1}{10368}e^{12x} + c\)<br><br>
+            \(= \frac{864x^4 e^{12x} - 288x^3 e^{12x} + 72x^2 e^{12x} - 12x e^{12x} + e^{12x}}{10368} + c\)
+        </div>
+        <p>Therefore, \(\int x^4 e^{12x} dx = \frac{e^{12x}}{10368}(864x^4 - 288x^3 + 72x^2 - 12x + 1) + c\).</p>
+    </div>
+
+    <div class="example-box">
+        <h4>Example 9.20</h4>
+        <p>Verify that \(\int (t + 2)^3 \cos t dt = (t + 2)\sin t[(t + 2)^2 - 6] + 3\cos t[(t + 2)^2 - 2] + c\).</p>
+        <p><strong>Solution:</strong><br>
+        Let \(u = (t + 2)^3\) and \(dv = \cos t dt\).</p>
+        <p>Prepare a table consisting of three columns and six rows as follows.</p>
+        
+        <table class="matching-table">
+            <thead>
+                <tr>
+                    <th>Alternate signs</th>
+                    <th>\(u\) and its derivatives</th>
+                    <th>\(v'\) and its anti-derivatives</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>+</td>
+                    <td>\((t + 2)^3\)</td>
+                    <td>\(\cos t\)</td>
+                </tr>
+                <tr>
+                    <td>-</td>
+                    <td>\(3(t + 2)^2\)</td>
+                    <td>\(\sin t\)</td>
+                </tr>
+                <tr>
+                    <td>+</td>
+                    <td>\(6(t + 2)\)</td>
+                    <td>\(-\cos t\)</td>
+                </tr>
+                <tr>
+                    <td>-</td>
+                    <td>\(6\)</td>
+                    <td>\(-\sin t\)</td>
+                </tr>
+                <tr>
+                    <td>+</td>
+                    <td>\(0\)</td>
+                    <td>\(\cos t\)</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p>The solution is given by adding the signed products of the functions connected by the arrows. That is,</p>
+        <div class="formula-box">
+            \(\int (t + 2)^3 \cos t dt = (t + 2)^3 \sin t + 3(t + 2)^2 \cos t - 6(t + 2)\sin t - 6\cos t + c\)<br><br>
+            \(= (t + 2)\sin t[(t + 2)^2 - 6] + 3\cos t[(t + 2)^2 - 2] + c\)
+        </div>
+        <p>Therefore, \(\int (t + 2)^3 \cos t dt = (t + 2)\sin t[(t + 2)^2 - 6] + 3\cos t[(t + 2)^2 - 2] + c\).</p>
+    </div>
+
+    <p><strong>(d) Integrals of the form \(\int e^{ax}\sin(bx)dx\) or \(\int e^{ax}\cos(bx)dx\), where \(a\) and \(b\) are constants.</strong><br>
+    In this case, each part can be either \(u\) or \(dv\). This is due to the fact that, neither \(e^{ax}\) nor \(\sin bx\) decreases in power during differentiation. Therefore, to get the integral of this type, perform the integration two times and then combine the results.</p>
+
+    <div class="example-box">
+        <h4>Example 9.21</h4>
+        <p>Find \(\int e^x \cos x dx\).</p>
+        <p><strong>Solution:</strong><br>
+        Given \(\int e^x \cos x dx\).</p>
+        <p>In this case, let \(u = e^x\) or \(u = \cos x\); either way will work.</p>
+        <p>Let \(u = e^x\).</p>
+        <p>Thus, \(\frac{du}{dx} = e^x \implies du = e^x dx\).</p>
+        <p>Also, let \(dv = \cos x dx \implies v = \sin x\).</p>
+        <p>Apply the formula \(\int u dv = uv - \int v du\). It follows that</p>
+        <div class="formula-box">
+            \(\int e^x \cos x dx = e^x \sin x - \int e^x \sin x dx\) .................... (i)
+        </div>
+        <p>The \(\int e^x \sin x dx\) requires further integration by parts.</p>
+        <p>Use the same type of substitutions for the next integration by parts.</p>
+        <p>Let \(u = e^x\), then \(\frac{du}{dx} = e^x \implies du = e^x dx\).</p>
+        <p>Also, let \(\frac{dv}{dx} = \sin x \implies v = -\cos x\).</p>
+        <p>Thus,</p>
+        <div class="formula-box">
+            \(\int e^x \sin x dx = -e^x \cos x - \int [-e^x \cos x dx]\)<br><br>
+            \(\int e^x \sin x dx = -e^x \cos x + \int e^x \cos x dx\) .................... (ii)
+        </div>
+        <p>Substitute equation (ii) into equation (i) to obtain,</p>
+        <div class="formula-box">
+            \(\int e^x \cos x dx = e^x \sin x - (-e^x \cos x + \int e^x \cos x dx)\)<br><br>
+            \(\implies \int e^x \cos x dx = e^x \sin x + e^x \cos x - \int e^x \cos x dx\)
+        </div>
+        <p>Collect like terms of the integral to get;</p>
+        <div class="formula-box">
+            \(\int e^x \cos x dx + \int e^x \cos x dx = e^x \sin x + e^x \cos x\)<br><br>
+            \(\implies 2\int e^x \cos x dx = e^x(\sin x + \cos x)\)
+        </div>
+        <p>Therefore, \(\int e^x \cos x dx = \frac{1}{2}e^x(\sin x + \cos x) + c\).</p>
+    </div>
+
+    <div class="law-quote">
+        <strong>Remark:</strong> Integration by parts can be applied to obtain the following integrals:<br><br>
+        1. \(\int e^{ax}\sin(bx)dx = \frac{e^{ax}}{a^2 + b^2}(a\sin(bx) - b\cos(bx)) + c\)<br><br>
+        2. \(\int e^{ax}\cos(bx)dx = \frac{e^{ax}}{a^2 + b^2}(a\cos(bx) + b\sin(bx)) + c\)
+    </div>
+
+    <p><strong>(e) Integrals of the form \(\int x^n \sin^{-1}x dx\), \(\int x^n \cos^{-1}x dx\) or \(\int x^n \tan^{-1}x dx\).</strong><br>
+    In this case, let the inverse trigonometric function be \(u\), then differentiate it. Let the polynomial part of the integral be \(dv\), then integrate it.</p>
+
+    <div class="example-box">
+        <h4>Example 9.22</h4>
+        <p>Find each of the following: (a) \(\int \sin^{-1}x dx\) &nbsp; (b) \(\int \cos^{-1}x dx\)</p>
+        <p><strong>Solution:</strong></p>
+        <p><strong>(a)</strong> Given \(\int \sin^{-1}x dx = \int x^0 \sin^{-1}x dx\).</p>
+        <p>From the formula \(\int u dv = uv - \int v du\).</p>
+        <p>Let \(u = \sin^{-1}x\), then \(du = \frac{1}{\sqrt{1 - x^2}} dx\).</p>
+        <p>Also, let \(dv = 1 dx \implies v = x\).</p>
+        <p>Substituting into the formula gives,</p>
+        <div class="formula-box">
+            \(\int \sin^{-1}x dx = x \sin^{-1}x - \int x \times \frac{1}{\sqrt{1 - x^2}} dx\)<br><br>
+            \(= x \sin^{-1}x - \int \frac{x}{\sqrt{1 - x^2}} dx\)
+        </div>
+        <p>But \(\int \frac{x}{\sqrt{1 - x^2}} dx\) requires further integration.</p>
+        <p>So, let \(t = \sqrt{1 - x^2} \implies t^2 = 1 - x^2\)</p>
+        <p>\(\implies 2t dt = -2x dx \implies t dt = -x dx\)</p>
+        <p>Thus, \(\int \frac{x}{\sqrt{1 - x^2}} dx = -\int \frac{t}{t} dt = -\int dt = -t\)</p>
+        <p>Substituting back \(t = \sqrt{1 - x^2}\) gives, \(\int \frac{x}{\sqrt{1 - x^2}} dx = -\sqrt{1 - x^2} + c\)</p>
+        <p>Therefore, \(\int \sin^{-1}x dx = x \sin^{-1}x + \sqrt{1 - x^2} + c\).</p>
+
+        <hr style="border: 0; border-top: 1px solid #cbd5e0; margin: 15px 0;">
+
+        <p><strong>(b)</strong> Given \(\int \cos^{-1}x dx\).</p>
+        <p>Let \(u = \cos^{-1}x\), then \(\frac{du}{dx} = \frac{-1}{\sqrt{1 - x^2}}\).</p>
+        <p>Also, let \(v' = x^0 \implies dv = x^0 dx\). Integrating both sides gives \(v = x\).</p>
+        <div class="formula-box">
+            \(\int \cos^{-1}x dx = x \cos^{-1}x - \int x \times \frac{-1}{\sqrt{1 - x^2}} dx\)<br><br>
+            \(= x \cos^{-1}x + \int \frac{x}{\sqrt{1 - x^2}} dx\)
+        </div>
+        <p>But \(\int \frac{x}{\sqrt{1 - x^2}} dx = -\sqrt{1 - x^2}\) (from part a).</p>
+        <p>Therefore, \(\int \cos^{-1}x dx = x \cos^{-1}x - \sqrt{1 - x^2} + c\).</p>
+    </div>
+
+    <!-- Section 3 -->
+        <h4>3. Reduction Formula</h4>
+    <p>A reduction formula is an extension of the integration by parts method. It helps to solve complex integration problems by relying on recurrence relations and it is used when an expression cannot be integrated directly. It can also be used for powers of elementary functions, trigonometric functions, logarithmic functions, and exponential functions, as well as products of two or more complex functions. The formula enables one to reduce the degree of the integrand and calculate the integrals in a finite number of steps.</p>
+
+    <p>Consider the problem of finding \(I_n = \int x^n e^{-x} dx\) for \(n \ge 0\). The process of integrating by parts reduces the power of \(x\) by 1, each time. This process will give a formula for \(I_n\). The integral is integrated as follows.</p>
+    <p>Let \(u = x^n\) and \(dv = e^{-x} dx\).</p>
+    <p>\(\implies du = nx^{n-1} dx\) and \(v = \int e^{-x} dx = -e^{-x}\).</p>
+    <p>Applying the integration by parts formula \(\int u dv = uv - \int v du\) gives,</p>
+    <div class="formula-box">
+        \(I_n = -x^n e^{-x} + n \int x^{n-1} e^{-x} dx\)
+    </div>
+    <p>But \(\int x^{n-1} e^{-x} dx = I_{n-1}\).</p>
+    <p>Thus, \(I_n = -x^n e^{-x} + n I_{n-1}\).</p>
+    <p>Therefore, \(I_n = -x^n e^{-x} + n I_{n-1}\) is called a reduction formula for \(I_n = \int x^n e^{-x} dx\) for \(n \ge 1\).</p>
+
+    <div class="example-box">
+        <h4>Example 9.23</h4>
+        <p>Use the reduction formula for \(I_n = \int x^n e^{-x} dx\) to evaluate \(\int x^4 e^{-x} dx\).</p>
+        <p><strong>Solution:</strong><br>
+        Given \(\int x^4 e^{-x} dx\). In this case, the reduction formula for \(I_n = \int x^n e^{-x} dx\) can be used. That is,</p>
+        <div class="formula-box">
+            \(I_n = -x^n e^{-x} + n I_{n-1}\), \(n \ge 1\)
+        </div>
+        <p>Thus, \(I_0 = -x^0 e^{-x} + 0 = -e^{-x}\).</p>
+        <div class="formula-box">
+            \(\implies I_1 = -x^1 e^{-x} + I_0 = -e^{-x}(x + 1)\)<br><br>
+            \(\implies I_2 = -x^2 e^{-x} + 2I_1 = -e^{-x}(x^2 + 2x + 2)\)<br><br>
+            \(\implies I_3 = -x^3 e^{-x} + 3I_2 = -e^{-x}(x^3 + 3x^2 + 6x + 6)\)<br><br>
+            \(\implies I_4 = -x^4 e^{-x} + 4I_3 = -e^{-x}(x^4 + 4x^3 + 12x^2 + 24x + 24) + c\)
+        </div>
+        <p>Therefore, \(\int x^4 e^{-x} dx = -e^{-x}(x^4 + 4x^3 + 12x^2 + 24x + 24) + c\).</p>
+    </div>
+
+    <!-- Section 4 -->
+        <h4>4. Integration using Partial Fractions</h4>
+    <p>When an integrand is a proper rational function, it is resolved into partial fractions before integrating. The partial fractions are integrated separately. When an integrand is an improper rational function, divide the numerator by the denominator and express the fraction as a sum of quotient and proper fraction. The proper fraction is resolved into partial fractions. Finally, the partial fractions with quotient are integrated.</p>
+    
+    <p>Table 9.2 shows some forms of rational functions, their partial fractions, and corresponding integrals.</p>
+
+    <table class="matching-table">
+        <thead>
+            <tr>
+                <th>Rational function</th>
+                <th>Partial fraction</th>
+                <th>Integral</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>\(\frac{px + q}{(x - a)(x - b)}\), where \(a \neq b\)</td>
+                <td>\(\frac{A}{x - a} + \frac{B}{x - b}\)</td>
+                <td>\(\int \left( \frac{A}{x - a} + \frac{B}{x - b} \right) dx\)</td>
+            </tr>
+            <tr>
+                <td>\(\frac{1}{x^2 - a^2}\)</td>
+                <td>\(\frac{A}{x - a} + \frac{B}{x + a}\)</td>
+                <td>\(\int \left( \frac{A}{x - a} + \frac{B}{x + a} \right) dx\)</td>
+            </tr>
+            <tr>
+                <td>\(\frac{px + q}{(x - a)^2}\)</td>
+                <td>\(\frac{A}{x - a} + \frac{B}{(x - a)^2}\)</td>
+                <td>\(\int \left( \frac{A}{x - a} + \frac{B}{(x - a)^2} \right) dx\)</td>
+            </tr>
+            <tr>
+                <td>\(\frac{px^2 + qx + r}{(x - a)(x - b)(x - c)}\)<br>where \(a \neq b \neq c\)</td>
+                <td>\(\frac{A}{x - a} + \frac{B}{x - b} + \frac{C}{x - c}\)</td>
+                <td>\(\int \left( \frac{A}{x - a} + \frac{B}{x - b} + \frac{C}{x - c} \right) dx\)</td>
+            </tr>
+            <tr>
+                <td>\(\frac{px^2 + qx + r}{(x - a)^2(x - c)}\); \(a \neq c\)</td>
+                <td>\(\frac{A}{x - a} + \frac{B}{(x - a)^2} + \frac{C}{x - c}\)</td>
+                <td>\(\int \left( \frac{A}{x - a} + \frac{B}{(x - a)^2} + \frac{C}{x - c} \right) dx\)</td>
+            </tr>
+            <tr>
+                <td>\(\frac{px^2 + qx + r}{(x - a)(x^2 + bx + c)}\)</td>
+                <td>\(\frac{A}{x - a} + \frac{Bx + C}{x^2 + bx + c}\)</td>
+                <td>\(\int \left( \frac{A}{x - a} + \frac{Bx + C}{x^2 + bx + c} \right) dx\)</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="example-box">
+        <h4>Example 9.26</h4>
+        <p>Find \(\int \frac{2x}{x^2 - 4x + 3} dx\).</p>
+        <p><strong>Solution:</strong><br>
+        Given</p>
+        <div class="formula-box">
+            \(\int \frac{2x}{x^2 - 4x + 3} dx = \int \frac{2x}{(x - 1)(x - 3)} dx\)
+        </div>
+        <p>Decompose the integrand into partial fractions as follows:</p>
+        <div class="formula-box">
+            \(\frac{2x}{(x - 1)(x - 3)} = \frac{A}{x - 1} + \frac{B}{x - 3}\)
+        </div>
+        <p>Solving for A and B gives, A = -1 and B = 3.</p>
+        <p>Thus, \(\frac{2x}{(x - 1)(x - 3)} = \frac{-1}{x - 1} + \frac{3}{x - 3}\)</p>
+        <p>Now the integral becomes,</p>
+        <div class="formula-box">
+            \(\int \frac{2x}{x^2 - 4x + 3} dx = \int \left( \frac{-1}{x - 1} + \frac{3}{x - 3} \right) dx\)<br><br>
+            \(= \int \frac{-1}{x - 1} dx + \int \frac{3}{x - 3} dx\)<br><br>
+            \(= -\ln|x - 1| + 3\ln|x - 3| + c\)<br><br>
+            \(= 3\ln|x - 3| - \ln|x - 1| + c\)<br><br>
+            \(= \ln|(x - 3)^3| - \ln|x - 1| + c\)<br><br>
+            \(= \ln\left| \frac{(x - 3)^3}{x - 1} \right| + c\)
+        </div>
+        <p>Therefore,</p>
+        <div class="formula-box">
+            \(\int \frac{2x}{x^2 - 4x + 3} dx = \ln\left| \frac{(x - 3)^3}{x - 1} \right| + c\)
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Example 9.27</h4>
+        <p>Find \(\int \frac{5x - 2}{(x + 3)^2} dx\).</p>
+        <p><strong>Solution:</strong><br>
+        Given \(\int \frac{5x - 2}{(x + 3)^2} dx\).</p>
+        <p>Write the integrand in partial fractions. That is,</p>
+        <div class="formula-box">
+            \(\frac{5x - 2}{(x + 3)^2} = \frac{A}{(x + 3)} + \frac{B}{(x + 3)^2}\)
+        </div>
+        <p>Solving for A and B gives, A = 5 and B = -17.</p>
+        <p>Thus, \(\frac{5x - 2}{(x + 3)^2} = \frac{5}{x + 3} - \frac{17}{(x + 3)^2}\).</p>
+        <p>Now, the integral becomes;</p>
+        <div class="formula-box">
+            \(\int \frac{5x - 2}{(x + 3)^2} dx = \int \left( \frac{5}{x + 3} - \frac{17}{(x + 3)^2} \right) dx\)<br><br>
+            \(= \int \frac{5}{x + 3} dx - \int \frac{17}{(x + 3)^2} dx\)<br><br>
+            \(= 5 \int \frac{1}{x + 3} dx - 17 \int (x + 3)^{-2} dx\)<br><br>
+            \(= 5\ln|x + 3| + \frac{17}{x + 3} + c\)
+        </div>
+        <p>Therefore, \(\int \frac{5x - 2}{(x + 3)^2} dx = 5\ln|x + 3| + \frac{17}{x + 3} + c\).</p>
+    </div>
+    <!-- Section 5 -->
+        <h4>5. Practice Exercises</h4>
+    <p>Determine each of the following:</p>
+    <ol>
+        <li>\(\int \frac{x - 9}{(x + 5)(x - 2)} dx\)</li>
+        <li>\(\int \frac{1}{(x + 5)^2(x - 1)} dx\)</li>
+        <li>\(\int \frac{10}{(x^2 + 9)(x - 1)} dx\)</li>
+        <li>\(\int \frac{1}{s^2(s - 1)^2} ds\)</li>
+        <li>\(\int \frac{x^2 - 5x + 16}{(2x + 1)(x - 2)^2} dx\)</li>
+        <li>\(\int \frac{5x^2 + 3x - 2}{x^3 + 2x^2} dx\)</li>
+        <li>\(\int \frac{t^2 + 2t + 18}{t(t^2 + 3)^2} dt\)</li>
+        <li>\(\int \frac{4y^2 - 7y - 12}{y(y + 2)(y - 3)} dy\)</li>
+        <li>\(\int \frac{x - 1}{x^2 + 3x + 2} dx\)</li>
+        <li>\(\int \frac{x^2 + 2x - 1}{x^3 - x} dx\)</li>
+        <li>\(\int \frac{dt}{(t + 4)(t - 1)}\)</li>
+        <li>\(\int \frac{x + 3}{(x - 1)^3} dx\)</li>
+        <li>\(\int \frac{x - 1}{(x + 3)^6} dx\)</li>
+        <li>\(\int \frac{x^4}{x^4 - 1} dx\)</li>
+        <li>\(\int \frac{5x - 17}{x^2 - 6x + 9} dx\)</li>
+        <li>\(\int \frac{2 - t}{t^2 + 5t} dt\)</li>
+        <li>\(\int \frac{x^2 - 1}{x^2 - 16} dx\)</li>
+        <li>\(\int \frac{x^4 + x^3 + x^2 + 1}{x^2 + x - 2} dx\)</li>
+    </ol>
+
+   
+
+
+
+
+
+
+
+
+
+
+
+<script src="physics_form2.js"></script>
+</body>
+</html>
