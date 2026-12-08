@@ -5,8 +5,806 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Physics Form 5 Notes </title>
     <link rel="stylesheet" href="physics_form2.css">
-</head>
-<body>
+    <body>
+<div class="notes-container">
+    <!-- Topic Header -->
+    <div class="topic-header">
+        <h2>TOPIC-05: FLUID MECHANICS</h2>
+        <h3>5.1:Surface Tension</h3>
+    </div>
+    <p>Fluid mechanics is the branch of physics and engineering that studies how fluids—liquids, gases, and plasmas—behave both at rest and in motion, as well as the forces acting on them or exerted by them. Unlike a solid, a fluid continuously deforms (flows) under even the smallest shear stress.</p>
+    <p><strong>Why It Matters</strong></p>
+<p>Fluid mechanics underpins water supply and irrigation pipes, aircraft and vehicle aerodynamics, weather and ocean currents, blood circulation, and hydraulic machinery.</p>
+    <p><strong>Surface tension</strong> is the property of a liquid at rest by virtue of which its free surface behaves like a stretched elastic membrane under tension and tends to occupy the minimum possible surface area.</p>
+    
+    <div class="law-quote">
+        "Surface tension ($\gamma$ or $T$) is defined as the force acting per unit length perpendicular to an imaginary line drawn on the free surface of a liquid."
+    </div>
+
+    <div class="formula-box">
+        $$\gamma = \frac{F}{L}$$
+    </div>
+
+    <ul>
+        <li><strong>$F$:</strong> Tangential force acting perpendicular to the line of length $L$ (in Newtons, $\text{N}$).</li>
+        <li><strong>$L$:</strong> Length of the imaginary line on the liquid surface (in meters, $\text{m}$).</li>
+        <li><strong>SI Unit:</strong> Newton per meter ($\text{N/m}$ or $\text{N}\cdot\text{m}^{-1}$).</li>
+        <li><strong>Dimensional Formula:</strong> $[M^1 L^0 T^{-2}]$.</li>
+    </ul>
+
+    <!-- Section 2: Surface Tension in Terms of Molecular Theory -->
+        <h4>1. Surface Tension in Terms of Molecular Theory</h4>
+
+    <p>The phenomenon of surface tension is explained by intermolecular <strong>cohesive forces</strong> (forces of attraction between molecules of the same substance) acting within a short distance called the <strong>molecular range</strong> (approximately $10^{-9}\text{ m}$). A sphere drawn around a molecule with a radius equal to the molecular range is called the <strong>sphere of influence</strong>.</p>
+
+    <img src="molecular_forces.png" alt="Figure 5.1: Molecular forces in liquid" class="note-image">
+
+    <p>Consider three molecules <strong>A</strong>, <strong>B</strong>, and <strong>C</strong> inside a liquid as shown in Figure 5.1:</p>
+
+    <ul>
+        <li><strong>Molecule A (Deep inside the liquid):</strong> Its sphere of influence lies completely inside the liquid. It is attracted equally in all directions by neighboring liquid molecules. Hence, the <strong>net resultant cohesive force on molecule A is zero</strong> ($F_{\text{net}} = 0$).</li>
+        <li><strong>Molecules B and C (On the liquid surface):</strong> The upper half of their spheres of influence lies in the air (vapor), which contains very few molecules compared to the dense liquid in the lower half. Consequently, the upward attractive force is negligible compared to the downward attractive force. Both molecules experience a strong <strong>net resultant inward (downward) force $F$</strong> perpendicular to the liquid surface.</li>
+    </ul>
+
+    <h4>How Inward Force Creates Surface Tension</h4>
+    <p>Because all molecules in the surface film experience a net downward pull, they tend to move inward into the bulk of the liquid. This causes the liquid surface to contract until it reaches the <strong>minimum possible surface area</strong> for a given volume (for example, a falling raindrop takes a spherical shape because a sphere has the smallest surface area for a given volume). As a result, the surface layer remains in a state of constant tension.</p>
+
+    <!-- Section 3: Energy of Liquid Surface -->
+        <h4>2. Surface Energy of a Liquid</h4>
+    <p>When a molecule moves from the interior of a liquid to the surface, work must be done against the downward resultant cohesive force ($F$). This work is stored in the surface molecules as potential energy.</p>
+
+    <div class="law-quote">
+        "Surface energy is defined as the additional potential energy possessed by the molecules in the surface film per unit area of the liquid surface."
+    </div>
+
+    <h4>Relation Between Surface Energy and Surface Tension</h4>
+    <p>Consider a rectangular wire frame $ABCD$ with a movable wire slider $PQ$ of length $l$ dipped in a soap solution. A thin liquid film is formed across the area $ABQP$.</p>
+
+    <ul>
+        <li>Since a soap film has <strong>two free surfaces</strong> (front and back), the total inward force exerted by surface tension $\gamma$ on the slider $PQ$ is:
+            $$F = 2 \gamma l$$
+        </li>
+        <li>Suppose the slider $PQ$ is pulled outward slowly by a small distance $\Delta x$ to a new position $P'Q'$ against this inward force. The external work done ($\Delta W$) is:
+            $$\Delta W = F \cdot \Delta x = (2 \gamma l) \cdot \Delta x$$
+        </li>
+        <li>The total increase in the surface area ($\Delta A$) of the two faces of the film is:
+            $$\Delta A = 2(l \cdot \Delta x)$$
+        </li>
+        <li>Substituting $\Delta A$ into the work equation gives:
+            $$\Delta W = \gamma \cdot \Delta A$$
+        </li>
+        <li>By definition, surface energy ($E_s$) is the work done per unit increase in surface area:
+            $$E_s = \frac{\Delta W}{\Delta A} = \gamma$$
+        </li>
+    </ul>
+
+    <div class="formula-box">
+        $$\text{Surface Energy } (E_s) = \frac{\text{Work Done } (\Delta W)}{\text{Increase in Surface Area } (\Delta A)} = \gamma$$
+    </div>
+
+    <p><strong>Conclusion from Proof:</strong> Numerically, the <strong>surface energy</strong> of a liquid (in $\text{J/m}^2$) is equal to its <strong>surface tension</strong> (in $\text{N/m}$).</p>
+
+    <div class="example-box">
+        <strong>Worked Example:</strong><br>
+        Calculate the work done in blowing a soap bubble from a radius of $2\text{ cm}$ to $5\text{ cm}$ if the surface tension of the soap solution is $0.03\text{ N/m}$.<br><br>
+        <strong>Solution:</strong><br>
+        Initial radius, $r_1 = 2\text{ cm} = 0.02\text{ m}$<br>
+        Final radius, $r_2 = 5\text{ cm} = 0.05\text{ m}$<br>
+        Since a soap bubble has two free surfaces, the total increase in area is:<br>
+        $$\Delta A = 2 \times 4\pi (r_2^2 - r_1^2) = 8\pi (0.05^2 - 0.02^2)$$
+        $$\Delta A = 8 \times 3.142 \times (0.0025 - 0.0004) = 0.0528\text{ m}^2$$
+        Work done, $W = \gamma \cdot \Delta A = 0.03 \times 0.0528 = 1.58 \times 10^{-3}\text{ J}$
+        
+    </div>
+        <h4>Intermolecular Forces and Potential Energy</h4
+    <p>Molecules attract one another through conservative intermolecular forces when their separation lies within the molecular range. Because this attractive force is conservative, the work done in changing the separation between two molecules is directly related to a change in their potential energy.</p>
+    <img src="molecular_attraction_energy.png" alt="Figure 5.2: Forces of attraction between molecules" class="note-image">
+    <p>Consider two molecules separated by a distance $r$ as illustrated in Figure 5.2, where an attractive force $F$ acts between them:</p>
+
+    <ul>
+        <li>Suppose molecule $A$ moves inward by a small distance $\Delta r$ (decreasing separation from $r$ to $r - \Delta r$) in the direction of the attractive force $F$.</li>
+        <li>The work done by the attractive intermolecular force during this displacement is:
+            $$\Delta W = F\,\Delta r$$
+        </li>
+        <li>By the work–energy principle for a conservative force, when the system does positive work $\Delta W$, its potential energy $U$ decreases by the same amount ($\Delta U = -\Delta W$):
+            $$\Delta U = -F\,\Delta r$$
+        </li>
+        <li>Dividing both sides by $\Delta r$ and taking the limit as $\Delta r \to 0$ gives the differential relation:
+            $$F = -\frac{dU}{dr}$$
+        </li>
+    </ul>
+
+    <div class="formula-box">
+        $$F = -\frac{dU}{dr}$$
+    </div>
+
+    <h4>Physical Meaning of the Relation</h4>
+    <ul>
+        <li><strong>Negative Sign:</strong> Indicates that the force acts in the direction of <em>decreasing</em> potential energy. For an attractive force, bringing molecules closer together lowers potential energy ($dU < 0$ for $dr < 0$), so $F$ is directed inward toward equilibrium.</li>
+        <li><strong>Magnitude ($|F| = \left|\frac{dU}{dr}\right|$):</strong> Equal to the slope (steepness) of the potential energy versus separation ($U\text{–}r$) curve at any separation $r$.</li>
+        <li><strong>Equilibrium Separation ($r_0$):</strong> At the minimum of the potential energy curve, $\frac{dU}{dr} = 0$, so the net intermolecular force is zero ($F = 0$).</li>
+    </ul>
+
+    <div class="example-box">
+        <strong>Worked Example:</strong><br>
+        Over a small intermolecular separation change of $\Delta r = 0.02\text{ nm}$ ($2.0 \times 10^{-11}\text{ m}$), the potential energy of two interacting molecules decreases by $\Delta U = -1.6 \times 10^{-21}\text{ J}$. Estimate the magnitude of the average attractive force between them.<br><br>
+        <strong>Solution:</strong><br>
+        Change in potential energy, $\Delta U = -1.6 \times 10^{-21}\text{ J}$<br>
+        Change in separation, $\Delta r = -2.0 \times 10^{-11}\text{ m}$<br>
+        $$F \approx -\frac{\Delta U}{\Delta r} = -\frac{-1.6 \times 10^{-21}}{-2.0 \times 10^{-11}} = -8.0 \times 10^{-11}\text{ N}$$
+        The magnitude of the attractive force is $8.0 \times 10^{-11}\text{ N}$.
+    </div>
+<!-- Section 1: Measurement of Surface Tension -->
+<!-- Topic Header -->
+      <h4>3. Measurement of Surface Tension</h4>
+    <p>In Figure 5.4, a line segment $AB$ of length $l$ is drawn on a liquid surface, and a force vector $F$ acts at a right angle ($90^\circ$) to $AB$ in the plane of the surface. Measuring this perpendicular force $F$ along a known length $l$ gives the surface tension $\gamma$ (or $T$) of the liquid.</p>
+    <img src="figure_5_4_surface_tension.png" alt="Figure 5.4: Measurement of the surface tension of the liquid" class="note-image">
+    <ul>
+        <li>By definition, surface tension is the tangential force acting per unit length perpendicular to an imaginary line on a liquid surface.</li>
+        <li>Along line $AB$ of length $l$ on a single liquid surface, the magnitude of the perpendicular force is proportional to the length:
+            $$F = \gamma l$$
+        </li>
+        <li>Solving for surface tension $\gamma$ yields:
+            $$\gamma = \frac{F}{l}$$
+        </li>
+        <li>If the measurement involves a thin liquid film with <strong>two free surfaces</strong> (front and back faces) of length $l$, the total force across both surfaces is $F_{\text{total}} = 2\gamma l$, so:
+            $$\gamma = \frac{F_{\text{total}}}{2l}$$
+        </li>
+    </ul>
+
+    <div class="formula-box">
+        $$\gamma = \frac{F}{l}$$
+    </div>
+
+    <div class="example-box">
+        <strong>Worked Example:</strong><br>
+        A perpendicular surface-tension force of $3.60 \times 10^{-3}\text{ N}$ acts along a line segment $AB$ of length $0.05\text{ m}$ on a single liquid surface. Calculate the surface tension $\gamma$ of the liquid.<br><br>
+        <strong>Solution:</strong><br>
+        Length of line $AB$: $l = 0.05\text{ m}$<br>
+        Perpendicular force: $F = 3.60 \times 10^{-3}\text{ N}$<br>
+        $$\gamma = \frac{F}{l} = \frac{3.60 \times 10^{-3}}{0.05} = 0.072\text{ N/m}$$
+    </div>
+<!-- Section 1: Surface Tension in Terms of Surface Energy -->
+<section>
+    <h4>4. Surface Tension in Terms of Surface Energy</h4>
+
+  <p>
+    When a liquid film is stretched on a rigid frame by moving a smooth wire of length
+    <em>l</em> from position <em>AB</em> to <em>A&prime;B&prime;</em> through a distance
+    <em>x</em>, work is done against the inward surface tension force 2<em>&gamma;l</em>.
+    This work is stored as potential energy (surface energy) in the newly formed surface
+    layer.
+  </p>
+
+  <blockquote class="law-quote">
+    &ldquo;Surface energy (<em>E<sub>s</sub></em>) is the increase in surface potential
+    energy per unit increase in surface area at constant temperature.&rdquo;
+  </blockquote>
+
+  <img
+    src="stretching_liquid_film.png"
+    alt="Figure 5.5: Stretching of liquid film in a horizontal frame"
+    class="note-image"
+  />
+
+  <h4>Relation Between Surface Tension (&gamma;) and Surface Energy (<em>E<sub>s</sub></em>)</h4>
+  <ul>
+    <li>
+      In Figure 5.5, a smooth movable wire of length <em>l</em> sits on a rigid horizontal
+      frame holding a liquid film.
+    </li>
+    <li>
+      Because a liquid film has <strong>two free surfaces</strong> (top and bottom faces),
+      surface tension &gamma; exerts a total inward pulling force of 2<em>&gamma;l</em> on
+      the wire <em>AB</em>.
+    </li>
+    <li>
+      When the wire is pulled smoothly to <em>A&prime;B&prime;</em> through a distance
+      <em>x</em>, the work done against this inward force is:
+      <div class="formula-box">$$W = F \cdot x = (2\gamma l)x$$</div>
+    </li>
+    <li>
+      Since the film has two free surfaces, the total increase in surface area
+      (&Delta;<em>A</em>) on both sides is:
+      <div class="formula-box">$$\Delta A = 2(l \cdot x) = 2lx$$</div>
+    </li>
+    <li>
+      Substituting &Delta;<em>A</em> = 2<em>lx</em> into the work equation gives:
+      <div class="formula-box">$$W = \gamma(2lx) = \gamma\,\Delta A$$</div>
+    </li>
+    <li>
+      At constant temperature (isothermal stretching), this work equals the increase in
+      surface potential energy (&Delta;<em>U<sub>s</sub></em> = <em>W</em>). Therefore, surface energy per
+      unit area is:
+      <div class="formula-box">$$E_s = \frac{\Delta U_s}{\Delta A} = \frac{W}{\Delta A} = \gamma$$</div>
+    </li>
+  </ul>
+
+  <div class="formula-box">
+    $$\gamma = \frac{W}{\Delta A} = E_s$$
+  </div>
+
+  <p>
+    <strong>Key Conclusion:</strong> Numerically, the surface tension of a liquid
+    (in N/m) equals its surface energy per unit area (in J/m<sup>2</sup>).
+  </p>
+
+  <div class="example-box">
+    <strong>Worked Example:</strong><br />
+    A smooth movable wire of length <em>l</em> = 0.10 m on a rigid frame holds a liquid
+    film of surface tension &gamma; = 0.03 N/m. Calculate the work done in pulling the
+    wire through a distance <em>x</em> = 0.02 m.<br /><br />
+
+    <strong>Solution:</strong><br />
+    Length of wire: <em>l</em> = 0.10 m<br />
+    Displacement: <em>x</em> = 0.02 m<br />
+    Surface tension: &gamma; = 0.03 N/m<br />
+    Total increase in area (two surfaces):<br />
+    $$\Delta A = 2lx = 2 \times 0.10 \times 0.02 = 4.0 \times 10^{-3}\text{ m}^2$$
+    $$W = \gamma\,\Delta A = 0.03 \times (4.0 \times 10^{-3}) = 1.2 \times 10^{-4}\text{ J}$$
+  </div>
+</section>
+      <h4>Excess Pressure Inside Bubbles and Curved Liquid Surfaces</h4>
+    <!-- Section 1: Excess Pressure Inside Air Bubble or Curved Liquid Surfaces -->
+      <h4>1. Excess Pressure Inside Air Bubble or Curved Liquid Surfaces</h4>
+    <p>
+      Because a curved liquid surface tends to contract due to surface tension
+      ($\gamma$), the pressure on the <strong>concave side</strong> of a curved surface
+      is always greater than the pressure on the <strong>convex side</strong>. This
+      difference is called <strong>excess pressure</strong>
+      ($\Delta P = P_2 - P_1$).
+    </p>
+
+    <img
+      src="excess_pressure_bubbles.png"
+      alt="Figure 5.6: Excess pressure in a liquid bubble and Figure 5.7: Excess pressure inside a soap bubble"
+      class="note-image"
+    >
+        Consider a spherical air bubble (or liquid drop/bubble) of radius $r$ in a
+        liquid, with outer liquid pressure $P_1$ and inner pressure $P_2$
+        ($P_2 > P_1$), as shown in Figure 5.6.
+      </li>
+      <li>
+        Since it has <strong>one free liquid&ndash;air boundary</strong> of circumference
+        $2\pi r$, the surface tension force pulling across the hemispherical section is:
+        $$F_\gamma = 2\pi r \gamma$$
+      </li>
+      <li>
+        The net outward force due to the excess pressure $(P_2 - P_1)$ acting on the
+        projected circular area $\pi r^2$ of the hemisphere is:
+        $$F_p = (P_2 - P_1)\pi r^2$$
+      </li>
+      <li>
+        At equilibrium, the outward pressure force balances the inward surface tension
+        force:
+        $$(P_2 - P_1)\pi r^2 = 2\pi r \gamma$$
+      </li>
+      <li>
+        Dividing both sides by $\pi r^2$ gives the excess pressure for a single curved
+        surface:
+        $$\Delta P = P_2 - P_1 = \frac{2\gamma}{r}$$
+      </li>
+    </ul>
+
+    <div class="formula-box">
+      $$\Delta P = \frac{2\gamma}{r} \quad \text{(single curved surface / air bubble in liquid)}$$
+    </div>
+
+    <h4>Excess Pressure Inside a Soap Bubble (Two Surfaces &mdash; Figure 5.7)</h4>
+    <ul>
+      <li>
+        Consider a soap bubble of radius $r$ in air, with external pressure $P_1$ and
+        internal pressure $P_2$ ($P_2 > P_1$), as shown in Figure 5.7.
+      </li>
+      <li>
+        A soap bubble has <strong>two free surfaces</strong> (an inner surface and an
+        outer surface), each of circumference $2\pi r$, giving a total surface tension
+        force:
+        $$F_\gamma = 2(2\pi r \gamma) = 4\pi r \gamma$$
+      </li>
+      <li>
+        At equilibrium, this inward force balances the net outward force
+        $(P_2 - P_1)\pi r^2$ across the circular cross-section:
+        $$(P_2 - P_1)\pi r^2 = 4\pi r \gamma$$
+      </li>
+      <li>
+        Dividing both sides by $\pi r^2$ gives the excess pressure inside a soap bubble:
+        $$\Delta P = P_2 - P_1 = \frac{4\gamma}{r}$$
+      </li>
+    </ul>
+
+    <div class="formula-box">
+      $$\Delta P = \frac{4\gamma}{r} \quad \text{(soap bubble with two free surfaces)}$$
+    </div>
+
+    <div class="example-box">
+      <strong>Worked Example:</strong><br>
+      Calculate the excess pressure inside a soap bubble of radius $5.0\text{ mm}$ if the
+      surface tension of the soap solution is $0.025\text{ N/m}$.<br><br>
+
+      <strong>Solution:</strong><br>
+      Radius: $r = 5.0\text{ mm} = 5.0 \times 10^{-3}\text{ m}$<br>
+      Surface tension: $\gamma = 0.025\text{ N/m}$<br>
+      Since a soap bubble has two free surfaces:<br>
+      $$\Delta P = \frac{4\gamma}{r} = \frac{4 \times 0.025}{5.0 \times 10^{-3}} = \frac{0.10}{0.005} = 20\text{ N/m}^2 \text{ (or } 20\text{ Pa)}$$
+    </div>
+
+      <h4>1. Coalescing and Breaking of Liquid Drops and Bubbles</h4>
+    <p>
+      When two or more liquid drops or soap bubbles merge (<strong>coalesce</strong>), or
+      when a single drop/bubble splits (<strong>breaks</strong>) into smaller ones, the
+      total surface area and surface energy change. Because surface energy equals
+      $\gamma\,\Delta A$, any decrease in surface area releases energy (often as heat or
+      kinetic energy), whereas increasing surface area requires external work.
+    </p>
+    <img
+      src="coalescing_drops_bubbles.png"
+      alt="Figure 5.8: Combined liquid drops in vacuum and Figure 5.9: Coalescing of soap bubbles in air"
+      class="note-image"
+    >
+
+    <h4>Combining Two Liquid Drops of Radii $r_1$ and $r_2$ into a Drop of Radius $R$ (Figure 5.8)</h4>
+    <ul>
+      <li>
+        Assuming volume is conserved when two spherical drops of radii $r_1$ and $r_2$
+        combine into a single drop of radius $R$:
+        $$\frac{4}{3}\pi R^3 = \frac{4}{3}\pi r_1^3 + \frac{4}{3}\pi r_2^3 \implies R^3 = r_1^3 + r_2^3$$
+      </li>
+      <li>
+        For $n$ identical small drops each of radius $r$ combining into one large drop
+        of radius $R$, this becomes:
+        $$\frac{4}{3}\pi R^3 = n\left(\frac{4}{3}\pi r^3\right) \implies R = n^{1/3}r$$
+      </li>
+      <li>
+        The initial surface area of the two drops is $A_i = 4\pi r_1^2 + 4\pi r_2^2$,
+        and the final surface area is $A_f = 4\pi R^2$. Since $R^2 < r_1^2 + r_2^2$ for
+        conserved volume, the surface area <strong>decreases</strong> by:
+        $$\Delta A = 4\pi(r_1^2 + r_2^2 - R^2)$$
+      </li>
+      <li>
+        The surface energy released (heat liberated under isothermal conditions) is:
+        $$\Delta U = \gamma\,\Delta A = 4\pi\gamma(r_1^2 + r_2^2 - R^2)$$
+      </li>
+    </ul>
+
+    <h4>Radius of the Common Interface When Two Soap Bubbles Coalesce (Figure 5.9)</h4>
+    <ul>
+      <li>
+        Consider two soap bubbles of radii $r_1$ and $r_2$ ($r_1 < r_2$) in atmospheric
+        pressure $P_A$, forming a common curved interface of radius $R$ as shown in
+        Figure 5.9.
+      </li>
+      <li>
+        The internal pressures inside the smaller and larger bubbles are:
+        $$P_1 = P_A + \frac{4\gamma}{r_1} \qquad \text{and} \qquad P_2 = P_A + \frac{4\gamma}{r_2}$$
+      </li>
+      <li>
+        Since $r_1 < r_2$, we have $P_1 > P_2$, so the common interface bulges toward
+        the larger bubble (its center of curvature lies on the side of the smaller
+        bubble).
+      </li>
+      <li>
+        Across the single curved interface separating regions of pressure $P_1$ and
+        $P_2$, the pressure difference is:
+        $$P_1 - P_2 = \frac{4\gamma}{R}$$
+      </li>
+      <li>
+        Substituting $P_1$ and $P_2$:
+        $$\left(P_A + \frac{4\gamma}{r_1}\right) - \left(P_A + \frac{4\gamma}{r_2}\right) = \frac{4\gamma}{R}$$
+      </li>
+      <li>
+        Dividing through by $4\gamma$ yields the radius of curvature $R$ of the
+        interface:
+        $$\frac{1}{R} = \frac{1}{r_1} - \frac{1}{r_2} \implies R = \frac{r_1 r_2}{r_2 - r_1}$$
+      </li>
+    </ul>
+
+    <h4>Breaking a Large Drop into $n$ Small Drops (Work Required)</h4>
+    <ul>
+      <li>
+        When a single drop of radius $R$ breaks into $n$ smaller drops each of radius
+        $r = R/n^{1/3}$, the total surface area <strong>increases</strong> from
+        $A_1 = 4\pi R^2$ to $A_2 = n(4\pi r^2)$.
+      </li>
+      <li>
+        The net increase in surface area is:
+        $$\Delta A = 4\pi(n r^2 - R^2) = 4\pi R^2\left(n^{1/3} - 1\right)$$
+      </li>
+      <li>
+        The minimum external work required to break the drop (for a single free surface
+        per drop) is:
+        $$W = \gamma\,\Delta A = 4\pi\gamma R^2\left(n^{1/3} - 1\right)$$
+      </li>
+    </ul>
+
+    <div class="formula-box">
+      $$R = \frac{r_1 r_2}{r_2 - r_1} \qquad \text{and} \qquad \Delta U = \gamma\,\Delta A$$
+    </div>
+
+    <div class="example-box">
+      <strong>Worked Example:</strong><br>
+      Two soap bubbles of radii $r_1 = 3.0\text{ cm}$ and $r_2 = 6.0\text{ cm}$ coalesce
+      in air to form a common interface as shown in Figure 5.9. Find the radius of
+      curvature $R$ of the interface boundary.<br><br>
+
+      <strong>Solution:</strong><br>
+      Radius of smaller bubble: $r_1 = 3.0\text{ cm}$<br>
+      Radius of larger bubble: $r_2 = 6.0\text{ cm}$<br>
+      $$R = \frac{r_1 r_2}{r_2 - r_1} = \frac{3.0 \times 6.0}{6.0 - 3.0} = \frac{18.0}{3.0} = 6.0\text{ cm}$$
+    </div>
+      <h4>1. Measuring Surface Tension of a Liquid by Capillarity Method</h4>
+    <p>
+      When a narrow capillary tube of internal radius $r$ is dipped vertically into a
+      liquid of density $\rho$ that wets the tube (contact angle $\theta < 90^\circ$),
+      the liquid rises to a height $h$ until the upward vertical force of surface
+      tension balances the downward weight of the raised liquid column.
+    </p>
+    <img
+      src="capillary_surface_tension.png"
+      alt="Figure 5.12: Measurement of surface tension using capillary tube"
+      class="note-image"
+    >
+
+    <h4>Formula for Surface Tension ($\gamma$) via Capillary Rise</h4>
+    <ul>
+      <li>
+        The liquid meets the inner wall of the capillary tube along a circle of
+        circumference $2\pi r$.
+      </li>
+      <li>
+        Surface tension $\gamma$ acts tangentially to the liquid meniscus at the angle
+        of contact $\theta$, with total tangential force $F = 2\pi r \gamma$ along the
+        boundary.
+      </li>
+      <li>
+        Resolving this force vertically gives the upward pulling force balancing the
+        liquid column:
+        $$F_{\text{up}} = F\cos\theta = 2\pi r \gamma \cos\theta$$
+      </li>
+      <li>
+        Ignoring the small volume of liquid inside the curved meniscus, the raised
+        liquid column of height $h$ and cross-sectional area $\pi r^2$ has volume
+        $V = \pi r^2 h$ and mass $m = \rho V = \rho \pi r^2 h$.
+      </li>
+      <li>
+        The downward weight of the raised liquid column is:
+        $$W = mg = \rho \pi r^2 h g$$
+      </li>
+      <li>
+        At equilibrium ($F_{\text{up}} = W$):
+        $$2\pi r \gamma \cos\theta = \rho \pi r^2 h g$$
+      </li>
+      <li>
+        Dividing both sides by $2\pi r \cos\theta$ gives the surface tension $\gamma$:
+        $$\gamma = \frac{\rho g h r}{2\cos\theta}$$
+      </li>
+      <li>
+        For a liquid that completely wets the glass ($\theta = 0^\circ$, so
+        $\cos 0^\circ = 1$), this simplifies to:
+        $$\gamma = \frac{\rho g h r}{2}$$
+      </li>
+    </ul>
+
+    <div class="formula-box">
+      $$\gamma = \frac{\rho g h r}{2\cos\theta}$$
+    </div>
+
+    <div class="example-box">
+      <strong>Worked Example:</strong><br>
+      A capillary tube of internal radius $r = 0.50\text{ mm}$ is dipped vertically into
+      a liquid of density $\rho = 800\text{ kg/m}^3$ and angle of contact
+      $\theta = 0^\circ$. If the liquid rises to a height $h = 3.6\text{ cm}$, calculate
+      the surface tension $\gamma$ of the liquid (take $g = 10\text{ m/s}^2$).<br><br>
+
+      <strong>Solution:</strong><br>
+      Internal radius: $r = 0.50\text{ mm} = 5.0 \times 10^{-4}\text{ m}$<br>
+      Height of rise: $h = 3.6\text{ cm} = 3.6 \times 10^{-2}\text{ m}$<br>
+      Density: $\rho = 800\text{ kg/m}^3$<br>
+      $$\gamma = \frac{\rho g h r}{2\cos\theta} = \frac{800 \times 10 \times (3.6 \times 10^{-2}) \times (5.0 \times 10^{-4})}{2\cos 0^\circ} = \frac{0.144}{2} = 0.072\text{ N/m}$$
+    </div>
+        <h4>5. Factors Affecting Surface Tension</h4>
+    <p>Surface tension ($\gamma$ or $T$) depends on intermolecular cohesive forces and surface conditions. Below are four key factors that affect the surface tension of a liquid:</p>
+
+    <h4>i. Temperature</h4>
+    <ul>
+        <li>As <strong>temperature increases</strong>, molecular kinetic energy increases and cohesive forces weaken, so surface tension <strong>decreases</strong>.</li>
+        <li>At the <strong>critical temperature</strong>, the liquid–vapor boundary disappears and surface tension becomes zero ($\gamma \to 0$).</li>
+        <li>For many liquids, surface tension decreases nearly linearly with temperature over moderate ranges:
+            $$\gamma_t \approx \gamma_0 (1 - \alpha \Delta T)$$
+        </li>
+    </ul>
+
+    <h4>ii. Impurities (Soluble vs. Insoluble)</h4>
+    <ul>
+        <li><strong>Soluble impurities (e.g., detergents, soaps, or surfactants):</strong> Reduce surface tension because surfactant molecules gather at the surface and weaken cohesive attraction between surface liquid molecules.</li>
+        <li><strong>Highly soluble inorganic salts (e.g., common salt in water):</strong> Often <strong>increase</strong> surface tension slightly because strong electrostatic attraction pulls ions into the bulk and strengthens cohesive pull.</li>
+        <li><strong>Insoluble oily or greasy films:</strong> Lower surface tension by replacing strong liquid–air cohesive pull with weaker adhesive interaction at the surface.</li>
+    </ul>
+
+    <h4>iii. Nature of the Liquid</h4>
+    <ul>
+        <li>Different liquids have different intermolecular cohesive forces.</li>
+        <li>Liquids with strong intermolecular attraction (such as water due to hydrogen bonding or mercury due to metallic bonding) have higher surface tension than liquids with weaker attraction (such as alcohol or ether).</li>
+    </ul>
+
+    <h4>iv. Medium (Gas or Vapor) in Contact with the Surface</h4>
+    <ul>
+        <li>Surface tension depends on the medium above the free surface because vapor or gas molecules exert slight attractive forces on surface liquid molecules.</li>
+        <li>Increasing the density or attraction of the medium above the liquid slightly reduces the net inward pull on surface molecules, lowering surface tension.</li>
+    </ul>
+
+    <table class="matching-table">
+        <thead>
+            <tr>
+                <th>Factor / Condition</th>
+                <th>Effect on Surface Tension ($\gamma$)</th>
+                <th>Brief Physical Reason</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Temperature increases</td>
+                <td>Decreases</td>
+                <td>Thermal motion weakens cohesive attraction</td>
+            </tr>
+            <tr>
+                <td>Soap / detergent added</td>
+                <td>Decreases</td>
+                <td>Surfactants lower surface cohesive pull</td>
+            </tr>
+            <tr>
+                <td>Stronger cohesive liquid (e.g., water vs. alcohol)</td>
+                <td>Higher $\gamma$</td>
+                <td>Greater molecular attraction in the liquid</td>
+            </tr>
+        </tbody>
+    </table>
+    <h4>Practice Questions</h4>
+
+    <div class="example-box">
+      <strong>Question 1:</strong> Provide a short explanation of each of the following
+      cases using the principles of surface tension:<br />
+      (a) Certain insects can walk across the surface of water.<br />
+      (b) A steel needle placed gently on water can float, but sinks as soon as soap or
+      detergent is added.<br />
+      (c) Water wets glass whereas mercury does not.<br />
+      (d) Water rises up a paper towel dipped into it.
+
+      <button type="button" class="solution-toggle" onclick="toggleSolution(this)">Show Solution</button>
+      <div class="solution-content">
+        <strong>Solution:</strong>
+        <ul>
+          <li>
+            <strong>(a)</strong> Upward vertical surface-tension force along the depressed
+            water surface beneath the insect's legs supports its weight.
+          </li>
+          <li>
+            <strong>(b)</strong> Surface tension balances the weight of a carefully placed
+            needle on pure water, whereas adding detergent reduces surface tension so the
+            needle sinks.
+          </li>
+          <li>
+            <strong>(c)</strong> Adhesive forces between water and glass exceed cohesive
+            forces within water (giving a concave meniscus and wetting), while cohesive
+            forces in mercury exceed its adhesion to glass (giving a convex meniscus and
+            non-wetting).
+          </li>
+          <li>
+            <strong>(d)</strong> Tiny spaces between paper fibers act as capillary tubes
+            that draw water upward by surface tension and adhesion.
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="example-box">
+      <strong>Question 2(a):</strong> Using a diagram, describe what happens to a nearly
+      spherical water drop resting on a clean horizontal plate when a small amount of
+      detergent is added, and explain the cause of the change.
+
+      <button type="button" class="solution-toggle" onclick="toggleSolution(this)">Show Solution</button>
+      <div class="solution-content">
+        <strong>Solution:</strong><br />
+        <img
+          src="water_drop_detergent.png"
+          alt="Nearly spherical water droplet spreading on a horizontal surface after detergent is added"
+          class="note-image"
+        />
+        Adding a trace of detergent lowers the surface tension of the water drop, reducing
+        the inward pull on its surface and allowing the drop to flatten and spread out over
+        a larger area.
+      </div>
+    </div>
+    <div class="example-box">
+      <strong>Question 3:</strong> Suppose blowing a soap bubble of radius $r$ requires
+      energy $E$; prove that the additional energy required to double its radius to $2r$
+      is $\Delta E = 24\pi\gamma r^2$, where $\gamma$ is the surface tension of the soap
+      solution.
+
+      <button type="button" class="solution-toggle" onclick="toggleSolution(this)">Show Solution</button>
+      <div class="solution-content">
+        <strong>Solution:</strong><br />
+        Because a soap bubble has two free surfaces, its initial total surface area at
+        radius $r$ is $A_1 = 2(4\pi r^2) = 8\pi r^2$, so:
+        $$E = \gamma A_1 = 8\pi\gamma r^2$$
+        When the radius doubles to $2r$, the new total surface area is:
+        $$A_2 = 2\left[4\pi(2r)^2\right] = 32\pi r^2$$
+        The extra energy needed to increase the radius from $r$ to $2r$ is:
+        $$\Delta E = \gamma(A_2 - A_1) = \gamma(32\pi r^2 - 8\pi r^2) = 24\pi\gamma r^2$$
+      </div>
+    </div>
+
+    <div class="example-box">
+      <strong>Question 5:</strong> When two soap bubbles of radii $r_1$ and $r_2$ (with
+      $r_1 < r_2$) coalesce in air, prove that the radius of curvature $R$ of their
+      common interface is given by $R = \dfrac{r_1 r_2}{r_2 - r_1}$.
+
+      <button type="button" class="solution-toggle" onclick="toggleSolution(this)">Show Solution</button>
+      <div class="solution-content">
+        <strong>Solution:</strong><br />
+        In air of pressure $P_A$, the pressures inside the smaller and larger soap bubbles
+        are:
+        $$P_1 = P_A + \frac{4\gamma}{r_1} \qquad \text{and} \qquad P_2 = P_A + \frac{4\gamma}{r_2}$$
+        Since $r_1 < r_2$, we have $P_1 > P_2$, so the common interface of radius $R$
+        bulges into the larger bubble. Across this single curved interface:
+        $$P_1 - P_2 = \frac{4\gamma}{R}$$
+        Substituting $P_1$ and $P_2$:
+        $$\left(P_A + \frac{4\gamma}{r_1}\right) - \left(P_A + \frac{4\gamma}{r_2}\right) = \frac{4\gamma}{R}$$
+        $$\frac{1}{R} = \frac{1}{r_1} - \frac{1}{r_2} = \frac{r_2 - r_1}{r_1 r_2} \implies R = \frac{r_1 r_2}{r_2 - r_1}$$
+      </div>
+    </div>
+
+    <div class="example-box">
+      <strong>Question 2(b):</strong> Two soap bubbles of radii $6\text{ cm}$ and
+      $8\text{ cm}$ coalesce into a single bubble. State the condition under which the
+      result holds and calculate the radius of the combined bubble.
+
+      <button type="button" class="solution-toggle" onclick="toggleSolution(this)">Show Solution</button>
+      <div class="solution-content">
+        <strong>Solution:</strong><br />
+        <strong>Condition:</strong> The bubbles coalesce isothermally (at constant
+        temperature) with conservation of trapped air mass (and in standard
+        volume-addition form, treating excess pressure as negligible compared to
+        atmospheric pressure).<br /><br />
+        Conserving total volume ($V = V_1 + V_2$):
+        $$\frac{4}{3}\pi R^3 = \frac{4}{3}\pi(6^3 + 8^3)$$
+        $$R^3 = 216 + 512 = 728\text{ cm}^3 \implies R = (728)^{1/3} \approx 9.00\text{ cm}$$
+      </div>
+    </div>
+
+    <div class="example-box">
+      <strong>Question 4:</strong> If the excess pressure inside one soap bubble is four
+      times that inside another soap bubble, find the ratio of their volumes.
+
+      <button type="button" class="solution-toggle" onclick="toggleSolution(this)">Show Solution</button>
+      <div class="solution-content">
+        <strong>Solution:</strong><br />
+        For a soap bubble, $\Delta P = \dfrac{4\gamma}{r}$, so
+        $r \propto \dfrac{1}{\Delta P}$:
+        $$\frac{r_1}{r_2} = \frac{\Delta P_2}{\Delta P_1} = \frac{1}{4}$$
+        Since volume is proportional to $r^3$:
+        $$\frac{V_1}{V_2} = \left(\frac{r_1}{r_2}\right)^3 = \left(\frac{1}{4}\right)^3 = \frac{1}{64}$$
+      </div>
+    </div>
+
+    <div class="example-box">
+      <strong>Question 6:</strong> Water (surface tension $7.2 \times 10^{-2}\text{ N/m}$)
+      rises by $6.2\text{ cm}$ in a capillary tube. Find the depression of mercury in the
+      same tube given that mercury has surface tension $0.54\text{ N/m}$, contact angle
+      $140^\circ$, and density $13600\text{ kg/m}^3$.
+
+      <button type="button" class="solution-toggle" onclick="toggleSolution(this)">Show Solution</button>
+      <div class="solution-content">
+        <strong>Solution:</strong><br />
+        For water ($\theta_1 \approx 0^\circ$, $\rho_1 = 1000\text{ kg/m}^3$) and mercury
+        ($\theta_2 = 140^\circ$, $\rho_2 = 13600\text{ kg/m}^3$) in the same tube of radius
+        $r$:
+        $$h_2 = h_1 \cdot \frac{\gamma_2}{\gamma_1} \cdot \frac{\rho_1}{\rho_2} \cdot \frac{\cos\theta_2}{\cos\theta_1}$$
+        Using $\cos 140^\circ \approx -0.7660$ and $\cos 0^\circ = 1$:
+        $$h_2 = 6.2 \times \frac{0.54}{7.2 \times 10^{-2}} \times \frac{1000}{13600} \times (-0.7660) \approx -2.62\text{ cm}$$
+        Mercury is depressed by <strong>$2.62\text{ cm}$</strong>.
+      </div>
+    </div>
+
+    <div class="example-box">
+      <strong>Question 7(a):</strong> A soap solution has surface tension $0.03\text{ N/m}$.
+      Calculate the work done in blowing a soap bubble of radius $0.5\text{ cm}$.
+
+      <button type="button" class="solution-toggle" onclick="toggleSolution(this)">Show Solution</button>
+      <div class="solution-content">
+        <strong>Solution:</strong><br />
+        Given $\gamma = 0.03\text{ N/m}$ and $r = 0.5\text{ cm} = 5.0 \times 10^{-3}\text{ m}$.
+        Since a soap bubble has two free surfaces, total surface area is $A = 8\pi r^2$:
+        $$W = \gamma A = 0.03 \times 8\pi (5.0 \times 10^{-3})^2 \approx 1.88 \times 10^{-5}\text{ J}$$
+      </div>
+    </div>
+
+    <div class="example-box">
+      <strong>Question 7(b):</strong> A U-tube has internal arm diameters of
+      $1.0\text{ mm}$ and $1.5\text{ mm}$ and contains water of surface tension
+      $0.0736\text{ N/m}$ with zero angle of contact. Determine the height difference
+      between the water menisci in the two arms.
+
+      <button type="button" class="solution-toggle" onclick="toggleSolution(this)">Show Solution</button>
+      <div class="solution-content">
+        <strong>Solution:</strong><br />
+        Here $r_1 = 5.0 \times 10^{-4}\text{ m}$, $r_2 = 7.5 \times 10^{-4}\text{ m}$,
+        $\rho = 1000\text{ kg/m}^3$, and $\theta = 0^\circ$. Taking $g = 9.8\text{ m/s}^2$:
+        $$\Delta h = h_1 - h_2 = \frac{2\gamma\cos\theta}{\rho g}\left(\frac{1}{r_1} - \frac{1}{r_2}\right)$$
+        $$\Delta h = \frac{2 \times 0.0736 \times 1}{1000 \times 9.8}\left(\frac{1}{5.0 \times 10^{-4}} - \frac{1}{7.5 \times 10^{-4}}\right) \approx 0.0100\text{ m} = 1.00\text{ cm}$$
+        (Using $g = 10\text{ m/s}^2$ gives $\Delta h \approx 0.98\text{ cm}$.)
+      </div>
+    </div>
+
+    <div class="example-box">
+      <strong>Question 8:</strong> Air is blown through a tube of internal diameter
+      $1.5\text{ mm}$ submerged to a depth of $1.5\text{ cm}$ in mineral oil of specific
+      gravity $0.85$. Calculate the unit surface energy of the oil if the maximum bubble
+      pressure is $150\text{ N/m}^2$.
+
+      <button type="button" class="solution-toggle" onclick="toggleSolution(this)">Show Solution</button>
+      <div class="solution-content">
+        <strong>Solution:</strong><br />
+        Given $r = 7.5 \times 10^{-4}\text{ m}$, depth $h_{\text{depth}} = 0.015\text{ m}$,
+        $\rho = 0.85 \times 1000 = 850\text{ kg/m}^3$, and $P_{\max} = 150\text{ N/m}^2$.
+        With $g = 9.8\text{ m/s}^2$:
+        $$P_{\max} = \rho g h_{\text{depth}} + \frac{2\gamma}{r}$$
+        $$150 = (850 \times 9.8 \times 0.015) + \frac{2\gamma}{7.5 \times 10^{-4}} = 124.95 + \frac{2\gamma}{7.5 \times 10^{-4}}$$
+        $$\gamma = \frac{(150 - 124.95) \times 7.5 \times 10^{-4}}{2} \approx 9.39 \times 10^{-3}\text{ J/m}^2$$
+        (With $g = 10\text{ m/s}^2$, $\gamma \approx 8.44 \times 10^{-3}\text{ J/m}^2$.)
+      </div>
+    </div>
+
+    <div class="example-box">
+      <strong>Question 9:</strong> A non-wetting wire of density
+      $1.4\text{ g/cm}^3$ rests on a liquid of surface tension
+      $4.4 \times 10^{-4}\text{ N/cm}$ (as shown in the source image). Find the maximum
+      radius of the wire that can float on the liquid.
+
+      <button type="button" class="solution-toggle" onclick="toggleSolution(this)">Show Solution</button>
+      <div class="solution-content">
+        <strong>Solution:</strong><br />
+        Given $\rho = 1.4\text{ g/cm}^3 = 1400\text{ kg/m}^3$ and printed
+        $\gamma = 4.4 \times 10^{-4}\text{ N/cm} = 0.044\text{ N/m}$. Equating the weight of
+        a wire of length $L$ to upward surface tension force $2\gamma L$ (with
+        $g = 9.8\text{ m/s}^2$):
+        $$\rho \pi r^2 L g = 2\gamma L \implies r = \sqrt{\frac{2\gamma}{\pi \rho g}}$$
+        $$r = \sqrt{\frac{2 \times 0.044}{\pi \times 1400 \times 9.8}} \approx 1.43 \times 10^{-3}\text{ m} = 1.43\text{ mm}$$
+        (If $\gamma = 4.4 \times 10^{-4}\text{ N/m}$ is intended literally,
+        $r \approx 0.143\text{ mm}$.)
+      </div>
+    </div>
+
+    <div class="example-box">
+      <strong>Question 10:</strong> A square frame of side $L$ is dipped into a liquid of
+      surface tension $\gamma$ and withdrawn so a liquid film forms across it. Find the
+      total surface-tension force acting on the frame.
+
+      <button type="button" class="solution-toggle" onclick="toggleSolution(this)">Show Solution</button>
+      <div class="solution-content">
+        <strong>Solution:</strong><br />
+        The perimeter of the square frame is $4L$, and the liquid film has two free
+        surfaces, so:
+        $$F = 2\gamma(4L) = 8\gamma L$$
+      </div>
+    </div>
+
+     <div class="footer-credit">
+     <span>Author & Designer(IT): Waziri.R.Ngonyani</span>
+     <span>Contact#: 0782469810</span>
+ </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
 <div class="notes-container">
     <div class="topic-header">
         <h2>TOPIC-07: OSCILLATIONS AND WAVES</h2>
@@ -2606,51 +3404,30 @@
     $$v = \sqrt{\frac{Y}{\rho}}$$
 </div>
         <h4>3. Velocity of Sound in Liquid</h4>
-<p>
-    The velocity of sound in a liquid depends on its bulk modulus ($B$) and equilibrium density ($\rho$).
-    (a) Use dimensional analysis to relate $v$ and $B$.
-    (b) Find the velocity of sound in (i) seawater ($\rho = 1025\text{ kg m}^{-3}$, $B = 2.34 \times 10^{9}\text{ N m}^{-2}$) and (ii) ethanol ($\rho = 789\text{ kg m}^{-3}$, $B = 0.89 \times 10^{9}\text{ N m}^{-2}$).
-</p>
-    <p>
-        <strong>(a)</strong> Let $v = k B^a \rho^b$, where $k$ is a dimensionless constant. Using the dimensions $[v] = \text{LT}^{-1}$, $[B] = \text{ML}^{-1}\text{T}^{-2}$, and $[\rho] = \text{ML}^{-3}$:
-    </p>
-    <div class="formula-box">
-        $$\text{LT}^{-1} = (\text{ML}^{-1}\text{T}^{-2})^a (\text{ML}^{-3})^b = \text{M}^{a+b}\text{L}^{-a-3b}\text{T}^{-2a}$$
-    </div>
-    <p>
-        Equating powers of matching dimensions gives:
-    </p>
-    <ul>
-        <li>For $\text{T}$: $-2a = -1 \implies a = \frac{1}{2}$</li>
-        <li>For $\text{M}$: $a + b = 0 \implies \frac{1}{2} + b = 0 \implies b = -\frac{1}{2}$</li>
-        <li>Check $\text{L}$: $-a - 3b = -\frac{1}{2} - 3\left(-\frac{1}{2}\right) = 1$</li>
-    </ul>
-    <p>
-        With proportionality constant $k = 1$:
-    </p>
-    <div class="formula-box">
-        $$v = \sqrt{\frac{B}{\rho}}$$
-    </div>
 
-    <p>
-        <strong>(b) (i) Velocity of sound in seawater:</strong> Using $v = \sqrt{\dfrac{B}{\rho}}$ with $B = 2.34 \times 10^{9}\text{ N m}^{-2}$ and $\rho = 1025\text{ kg m}^{-3}$:
-    </p>
-    <div class="formula-box">
-        $$v_{\text{seawater}} = \sqrt{\frac{2.34 \times 10^{9}}{1025}} = \sqrt{2.283 \times 10^{6}} \approx 1511\text{ m s}^{-1}$$
-    </div>
-
-    <p>
-        <strong>(b) (ii) Velocity of sound in ethanol:</strong> Using $v = \sqrt{\dfrac{B}{\rho}}$ with $B = 0.89 \times 10^{9}\text{ N m}^{-2}$ and $\rho = 789\text{ kg m}^{-3}$:
-    </p>
-    <div class="formula-box">
-        $$v_{\text{ethanol}} = \sqrt{\frac{0.89 \times 10^{9}}{789}} = \sqrt{1.128 \times 10^{6}} \approx 1062\text{ m s}^{-1}$$
-    </div>
+    <p>Liquids resist volume compression through their bulk modulus ($B$), making sound travel slower than in most solids but faster than in gases.</p>
+    <h4>Step-by-Step Derivation</h4>
+    <ol>
+        <li>Bulk modulus $B$ is the ratio of pressure change ($\Delta P$) to fractional volume decrease ($-\frac{\Delta V}{V}$):
+            <div class="formula-box">
+                $$B = -\frac{\Delta P}{\Delta V / V} \implies |\Delta P| = B\frac{|\Delta V|}{V}$$
+            </div>
+        </li>
+        <li>In a longitudinal wave of wavelength $\lambda$, a layer of thickness $\Delta x$ undergoes compression/expansion with fractional volume change of order $\frac{\Delta \xi}{\lambda}$ and restoring force $F = |\Delta P|A$.</li>
+        <li>Using Newton's second law ($F = ma$) over a wave cycle where acceleration scales as $\omega^2 \xi$ and mass is $\rho A \Delta x$, wave speed satisfies $v^2 = \frac{B}{\rho}$:
+            <div class="formula-box">
+                $$v_{\text{liquid}} = \sqrt{\frac{B}{\rho}}$$
+            </div">"
+        </li>
+    </ol>
         <h4>4. Velocity of Sound in Gas</h4>
     <p>Gases are highly compressible with low density, giving the lowest speed of sound. Because sound compressions and rarefactions occur rapidly without significant heat exchange, they follow an adiabatic process.</p>
     <h4>Step-by-Step Derivation</h4>
     <ol>
         <li>Starting from the fluid wave speed relation:
-            <div cla
+            <div class="formula-box">
+                $$v = \sqrt{\frac{B}{\rho}}$$
+            </div>
         </li>
         <li>For an adiabatic process with adiabatic index $\gamma = \frac{C_p}{C_v}$, $PV^\gamma = \text{constant}$. Taking small changes gives $\Delta P \cdot V^\gamma + \gamma P V^{\gamma - 1}\Delta V = 0$.</li>
         <li>Divide by $V^\gamma$ to find the adiabatic bulk modulus ($B_{\text{ad}} = -\frac{\Delta P}{\Delta V/V}$):
@@ -3496,7 +4273,23 @@
 
   
   
-  
+   <h4>Worked Examples</h4>
+    <div class="example-box">
+        <h4>Example 1</h4>
+        <p>The velocity of sound in a material depends on Young's modulus ($Y$) and density ($\rho$). (a) Use dimensional analysis to relate $v$ and $Y$. (b) Find the velocity of sound in (i) steel ($\rho = 7800\text{ kg m}^{-3}$, $Y = 2.0 \times 10^{11}\text{ N m}^{-2}$) and (ii) water ($\rho = 1000\text{ kg m}^{-3}$, bulk modulus $B = 2.04 \times 10^{9}\text{ N m}^{-2}$).</p>
+        <p><strong>Solution:</strong></p>
+        <p>(a) Let $v = k Y^a \rho^b$. Using dimensions $[v] = LT^{-1}$, $[Y] = ML^{-1}T^{-2}$, and $[\rho] = ML^{-3}$:</p>
+        <div class="formula-box">
+            $$LT^{-1} = (ML^{-1}T^{-2})^a (ML^{-3})^b = M^{a+b} L^{-a-3b} T^{-2a}$$
+        </div>
+        <p>Equating powers: $-2a = -1 \implies a = \frac{1}{2}$, and $a + b = 0 \implies b = -\frac{1}{2}$. With proportionality constant $k = 1$:</p>
+        <div class="formula-box">
+            $$v = \sqrt{\frac{Y}{\rho}}$$
+        </div>
+        <p>(b)(i) For steel: $v = \sqrt{\frac{2.0 \times 10^{11}}{7800}} \approx 5064\text{ m s}^{-1}$.</p>
+        <p>(b)(ii) For water (using bulk modulus $B$): $v = \sqrt{\frac{2.04 \times 10^{9}}{1000}} \approx 1428\text{ m s}^{-1}$.</p>
+    </div>
+
   
   
   
