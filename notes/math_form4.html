@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -27,7 +26,7 @@
 
     <!-- 2) TYPES OF MATRICES -->
     <div class="section-header">
-        <h3>2. Types of Matrices</h3>
+        <h3>7.2:Types of Matrices</h3>
     </div>
     <table class="matching-table">
         <thead>
@@ -83,7 +82,7 @@
 
     <!-- 3) ADDITION AND SUBTRACTION OF MATRICES -->
     <div class="section-header">
-        <h3>3. Addition and Subtraction of Matrices</h3>
+        <h3>7.3: Addition and Subtraction of Matrices</h3>
     </div>
     <p><strong>Condition for Compatibility:</strong> Two or more matrices can only be added or subtracted if they are of the <strong>exact same order</strong> ($m \times n$). We add or subtract their corresponding elements.</p>
 
@@ -109,7 +108,7 @@
 
     <!-- 4) SCALAR MULTIPLICATION OF MATRICES -->
     <div class="section-header">
-        <h3>4. Scalar Multiplication of Matrices</h3>
+        <h3>7.4. Scalar Multiplication of Matrices</h3>
     </div>
     <p>Multiplying a matrix $A$ by a real number (scalar) $k$ means multiplying <strong>every element</strong> of $A$ by $k$.</p>
 
@@ -133,7 +132,7 @@
 
     <!-- 5) MULTIPLICATION OF MATRICES -->
     <div class="section-header">
-        <h3>5. Multiplication of Matrices</h3>
+        <h3>7.5. Multiplication of Matrices</h3>
     </div>
     <p><strong>Condition for Compatibility:</strong> The matrix product $AB$ is defined if and only if the number of <strong>columns in $A$</strong> equals the number of <strong>rows in $B$</strong>.</p>
     <p>If $A$ has order $m \times n$ and $B$ has order $n \times p$, then the product $C = AB$ has order $m \times p$.</p>
@@ -162,7 +161,7 @@
 
     <!-- 6) IDENTITY MATRIX FOR MULTIPLICATION -->
     <div class="section-header">
-        <h3>6. Identity Matrix for Multiplication</h3>
+        <h3>7.6: Identity Matrix for Multiplication</h3>
     </div>
     <p>The <strong>multiplicative identity matrix</strong>, denoted by $I$ (or $I_n$ for order $n \times n$), is a square matrix with $1$'s along the leading (main) diagonal and $0$'s elsewhere.</p>
 
@@ -191,12 +190,517 @@
     Since $I$ is an identity matrix, $I \cdot I' = I'$.
     Since $I'$ is also an identity matrix, $I \cdot I' = I$.
     Equating both results gives $I = I'$. Thus, the identity matrix of a given order is unique.</p>
+        <h4>Exercise 1</h4>
+    <p>Answer the following questions. Click <strong>Show Solution</strong> under each question to reveal the step-by-step working and final answer.</p>
 
-  
-  
-  
-  
-  
+    <!-- Question 1 -->
+    <div class="example-box">
+        <p><strong>1.</strong> Given $A = \begin{pmatrix} 3 & 4 \end{pmatrix}$ and $B = \begin{pmatrix} 2 \\ 3 \end{pmatrix}$. Find: (a) $AB$ and (b) $BA$</p>
+        <button class="toggle-btn" onclick="toggleSolution(this)">Show Solution</button>
+        <div class="solution-content">
+            <p><strong>(a) Finding $AB$:</strong></p>
+            <p>Matrix $A$ is of order $1 \times 2$ and matrix $B$ is of order $2 \times 1$, so $AB$ will be of order $1 \times 1$.</p>
+            <div class="formula-box">
+                $$AB = \begin{pmatrix} 3 & 4 \end{pmatrix} \begin{pmatrix} 2 \\ 3 \end{pmatrix} = \begin{pmatrix} (3 \times 2) + (4 \times 3) \end{pmatrix} = \begin{pmatrix} 6 + 12 \end{pmatrix} = \begin{pmatrix} 18 \end{pmatrix}$$
+            </div>
+            <p><strong>(b) Finding $BA$:</strong></p>
+            <p>Matrix $B$ is of order $2 \times 1$ and matrix $A$ is of order $1 \times 2$, so $BA$ will be of order $2 \times 2$.</p>
+            <div class="formula-box">
+                $$BA = \begin{pmatrix} 2 \\ 3 \end{pmatrix} \begin{pmatrix} 3 & 4 \end{pmatrix} = \begin{pmatrix} 2 \times 3 & 2 \times 4 \\ 3 \times 3 & 3 \times 4 \end{pmatrix} = \begin{pmatrix} 6 & 8 \\ 9 & 12 \end{pmatrix}$$
+            </div>
+        </div>
+    </div>
+
+    <!-- Question 2 -->
+    <div class="example-box">
+        <p><strong>2.</strong> Given $A = \begin{pmatrix} 3 & 2 \\ 1 & 5 \end{pmatrix}$, $B = \begin{pmatrix} 1 & -1 \\ -1 & 1 \end{pmatrix}$, and $C = \begin{pmatrix} 5 & 7 \\ 6 & -8 \end{pmatrix}$. Find:</p>
+        <p>(a) $AB$ &nbsp;&nbsp;&nbsp;&nbsp; (b) $BC$ &nbsp;&nbsp;&nbsp;&nbsp; (c) $AC$ &nbsp;&nbsp;&nbsp;&nbsp; (d) $CA$ &nbsp;&nbsp;&nbsp;&nbsp; (e) $A^2$ &nbsp;&nbsp;&nbsp;&nbsp; (f) $C^2$</p>
+        <button class="toggle-btn" onclick="toggleSolution(this)">Show Solution</button>
+        <div class="solution-content">
+            <p><strong>(a) $AB$:</strong></p>
+            <div class="formula-box">
+                $$AB = \begin{pmatrix} 3 & 2 \\ 1 & 5 \end{pmatrix} \begin{pmatrix} 1 & -1 \\ -1 & 1 \end{pmatrix} = \begin{pmatrix} 3(1)+2(-1) & 3(-1)+2(1) \\ 1(1)+5(-1) & 1(-1)+5(1) \end{pmatrix} = \begin{pmatrix} 1 & -1 \\ -4 & 4 \end{pmatrix}$$
+            </div>
+            <p><strong>(b) $BC$:</strong></p>
+            <div class="formula-box">
+                $$BC = \begin{pmatrix} 1 & -1 \\ -1 & 1 \end{pmatrix} \begin{pmatrix} 5 & 7 \\ 6 & -8 \end{pmatrix} = \begin{pmatrix} 1(5)+(-1)(6) & 1(7)+(-1)(-8) \\ -1(5)+1(6) & -1(7)+1(-8) \end{pmatrix} = \begin{pmatrix} -1 & 15 \\ 1 & -15 \end{pmatrix}$$
+            </div>
+            <p><strong>(c) $AC$:</strong></p>
+            <div class="formula-box">
+                $$AC = \begin{pmatrix} 3 & 2 \\ 1 & 5 \end{pmatrix} \begin{pmatrix} 5 & 7 \\ 6 & -8 \end{pmatrix} = \begin{pmatrix} 3(5)+2(6) & 3(7)+2(-8) \\ 1(5)+5(6) & 1(7)+5(-8) \end{pmatrix} = \begin{pmatrix} 27 & 5 \\ 35 & -33 \end{pmatrix}$$
+            </div>
+            <p><strong>(d) $CA$:</strong></p>
+            <div class="formula-box">
+                $$CA = \begin{pmatrix} 5 & 7 \\ 6 & -8 \end{pmatrix} \begin{pmatrix} 3 & 2 \\ 1 & 5 \end{pmatrix} = \begin{pmatrix} 5(3)+7(1) & 5(2)+7(5) \\ 6(3)+(-8)(1) & 6(2)+(-8)(5) \end{pmatrix} = \begin{pmatrix} 22 & 45 \\ 10 & -28 \end{pmatrix}$$
+            </div>
+            <p><strong>(e) $A^2 = A \times A$:</strong></p>
+            <div class="formula-box">
+                $$A^2 = \begin{pmatrix} 3 & 2 \\ 1 & 5 \end{pmatrix} \begin{pmatrix} 3 & 2 \\ 1 & 5 \end{pmatrix} = \begin{pmatrix} 3(3)+2(1) & 3(2)+2(5) \\ 1(3)+5(1) & 1(2)+5(5) \end{pmatrix} = \begin{pmatrix} 11 & 16 \\ 8 & 27 \end{pmatrix}$$
+            </div>
+            <p><strong>(f) $C^2 = C \times C$:</strong></p>
+            <div class="formula-box">
+                $$C^2 = \begin{pmatrix} 5 & 7 \\ 6 & -8 \end{pmatrix} \begin{pmatrix} 5 & 7 \\ 6 & -8 \end{pmatrix} = \begin{pmatrix} 5(5)+7(6) & 5(7)+7(-8) \\ 6(5)+(-8)(6) & 6(7)+(-8)(-8) \end{pmatrix} = \begin{pmatrix} 67 & -21 \\ -18 & 106 \end{pmatrix}$$
+            </div>
+        </div>
+    </div>
+
+    <!-- Question 3 -->
+    <div class="example-box">
+        <p><strong>3.</strong> Given $L = \begin{pmatrix} 3 & 2 \\ 1 & 5 \end{pmatrix}$, $M = \begin{pmatrix} 1 & -1 \\ -1 & 1 \end{pmatrix}$, and $N = \begin{pmatrix} 5 & 7 \\ 6 & -8 \end{pmatrix}$. Find:</p>
+        <p>(a) $3L - 2M$ &nbsp;&nbsp;&nbsp;&nbsp; (b) $4M + 6N$ &nbsp;&nbsp;&nbsp;&nbsp; (c) $6M - 4N$ &nbsp;&nbsp;&nbsp;&nbsp; (d) $5(L + M)$ &nbsp;&nbsp;&nbsp;&nbsp; (e) $5(L - M)$</p>
+        <button class="toggle-btn" onclick="toggleSolution(this)">Show Solution</button>
+        <div class="solution-content">
+            <p><strong>(a) $3L - 2M$:</strong></p>
+            <div class="formula-box">
+                $$3\begin{pmatrix} 3 & 2 \\ 1 & 5 \end{pmatrix} - 2\begin{pmatrix} 1 & -1 \\ -1 & 1 \end{pmatrix} = \begin{pmatrix} 9 & 6 \\ 3 & 15 \end{pmatrix} - \begin{pmatrix} 2 & -2 \\ -2 & 2 \end{pmatrix} = \begin{pmatrix} 7 & 8 \\ 5 & 13 \end{pmatrix}$$
+            </div>
+            <p><strong>(b) $4M + 6N$:</strong></p>
+            <div class="formula-box">
+                $$4\begin{pmatrix} 1 & -1 \\ -1 & 1 \end{pmatrix} + 6\begin{pmatrix} 5 & 7 \\ 6 & -8 \end{pmatrix} = \begin{pmatrix} 4 & -4 \\ -4 & 4 \end{pmatrix} + \begin{pmatrix} 30 & 42 \\ 36 & -48 \end{pmatrix} = \begin{pmatrix} 34 & 38 \\ 32 & -44 \end{pmatrix}$$
+            </div>
+            <p><strong>(c) $6M - 4N$:</strong></p>
+            <div class="formula-box">
+                $$6\begin{pmatrix} 1 & -1 \\ -1 & 1 \end{pmatrix} - 4\begin{pmatrix} 5 & 7 \\ 6 & -8 \end{pmatrix} = \begin{pmatrix} 6 & -6 \\ -6 & 6 \end{pmatrix} - \begin{pmatrix} 20 & 28 \\ 24 & -32 \end{pmatrix} = \begin{pmatrix} -14 & -34 \\ -30 & 38 \end{pmatrix}$$
+            </div>
+            <p><strong>(d) $5(L + M)$:</strong></p>
+            <div class="formula-box">
+                $$5\left[\begin{pmatrix} 3 & 2 \\ 1 & 5 \end{pmatrix} + \begin{pmatrix} 1 & -1 \\ -1 & 1 \end{pmatrix}\right] = 5\begin{pmatrix} 4 & 1 \\ 0 & 6 \end{pmatrix} = \begin{pmatrix} 20 & 5 \\ 0 & 30 \end{pmatrix}$$
+            </div>
+            <p><strong>(e) $5(L - M)$:</strong></p>
+            <div class="formula-box">
+                $$5\left[\begin{pmatrix} 3 & 2 \\ 1 & 5 \end{pmatrix} - \begin{pmatrix} 1 & -1 \\ -1 & 1 \end{pmatrix}\right] = 5\begin{pmatrix} 2 & 3 \\ 2 & 4 \end{pmatrix} = \begin{pmatrix} 10 & 15 \\ 10 & 20 \end{pmatrix}$$
+            </div>
+        </div>
+    </div>
+
+    <!-- Question 4 -->
+    <div class="example-box">
+        <p><strong>4.</strong> Using the matrices $R = \begin{pmatrix} 9 & 7 \\ 8 & 6 \end{pmatrix}$, $S = \begin{pmatrix} 5 & 3 \\ 4 & 2 \end{pmatrix}$, and $T = \begin{pmatrix} 2 & 4 \\ 0 & 5 \end{pmatrix}$; find:</p>
+        <p>(a) $R(ST)$ &nbsp;&nbsp;&nbsp;&nbsp; (b) $(RS)T$</p>
+        <button class="toggle-btn" onclick="toggleSolution(this)">Show Solution</button>
+        <div class="solution-content">
+            <p><strong>(a) $R(ST)$:</strong></p>
+            <p>First compute $ST$:</p>
+            <div class="formula-box">
+                $$ST = \begin{pmatrix} 5 & 3 \\ 4 & 2 \end{pmatrix} \begin{pmatrix} 2 & 4 \\ 0 & 5 \end{pmatrix} = \begin{pmatrix} 5(2)+3(0) & 5(4)+3(5) \\ 4(2)+2(0) & 4(4)+2(5) \end{pmatrix} = \begin{pmatrix} 10 & 35 \\ 8 & 26 \end{pmatrix}$$
+            </div>
+            <p>Now multiply $R$ by $ST$:</p>
+            <div class="formula-box">
+                $$R(ST) = \begin{pmatrix} 9 & 7 \\ 8 & 6 \end{pmatrix} \begin{pmatrix} 10 & 35 \\ 8 & 26 \end{pmatrix} = \begin{pmatrix} 9(10)+7(8) & 9(35)+7(26) \\ 8(10)+6(8) & 8(35)+6(26) \end{pmatrix} = \begin{pmatrix} 146 & 497 \\ 128 & 436 \end{pmatrix}$$
+            </div>
+            <p><strong>(b) $(RS)T$:</strong></p>
+            <p>First compute $RS$:</p>
+            <div class="formula-box">
+                $$RS = \begin{pmatrix} 9 & 7 \\ 8 & 6 \end{pmatrix} \begin{pmatrix} 5 & 3 \\ 4 & 2 \end{pmatrix} = \begin{pmatrix} 9(5)+7(4) & 9(3)+7(2) \\ 8(5)+6(4) & 8(3)+6(2) \end{pmatrix} = \begin{pmatrix} 73 & 41 \\ 64 & 36 \end{pmatrix}$$
+            </div>
+            <p>Now multiply $RS$ by $T$:</p>
+            <div class="formula-box">
+                $$(RS)T = \begin{pmatrix} 73 & 41 \\ 64 & 36 \end{pmatrix} \begin{pmatrix} 2 & 4 \\ 0 & 5 \end{pmatrix} = \begin{pmatrix} 73(2)+41(0) & 73(4)+41(5) \\ 64(2)+36(0) & 64(4)+36(5) \end{pmatrix} = \begin{pmatrix} 146 & 497 \\ 128 & 436 \end{pmatrix}$$
+            </div>
+        </div>
+    </div>
+
+    <!-- Question 5 -->
+    <div class="example-box">
+        <p><strong>5.</strong> Given $A = \begin{pmatrix} 4 & 4 \\ 2 & 1 \end{pmatrix}$, $B = \begin{pmatrix} 3 & 0 \\ 0 & 3 \end{pmatrix}$, and $C = \begin{pmatrix} -2 & 4 \\ 4 & 5 \end{pmatrix}$. Find:</p>
+        <p>(a) $A(B + C)$ &nbsp;&nbsp;&nbsp;&nbsp; (b) $AB + AC$</p>
+        <p>(c) Is matrix multiplication distributive over matrix addition? Give reasons.</p>
+        <button class="toggle-btn" onclick="toggleSolution(this)">Show Solution</button>
+        <div class="solution-content">
+            <p><strong>(a) $A(B + C)$:</strong></p>
+            <div class="formula-box">
+                $$B + C = \begin{pmatrix} 3 & 0 \\ 0 & 3 \end{pmatrix} + \begin{pmatrix} -2 & 4 \\ 4 & 5 \end{pmatrix} = \begin{pmatrix} 1 & 4 \\ 4 & 8 \end{pmatrix}$$
+            </div>
+            <div class="formula-box">
+                $$A(B + C) = \begin{pmatrix} 4 & 4 \\ 2 & 1 \end{pmatrix} \begin{pmatrix} 1 & 4 \\ 4 & 8 \end{pmatrix} = \begin{pmatrix} 4(1)+4(4) & 4(4)+4(8) \\ 2(1)+1(4) & 2(4)+1(8) \end{pmatrix} = \begin{pmatrix} 20 & 48 \\ 6 & 16 \end{pmatrix}$$
+            </div>
+            <p><strong>(b) $AB + AC$:</strong></p>
+            <div class="formula-box">
+                $$AB = \begin{pmatrix} 4 & 4 \\ 2 & 1 \end{pmatrix} \begin{pmatrix} 3 & 0 \\ 0 & 3 \end{pmatrix} = \begin{pmatrix} 12 & 12 \\ 6 & 3 \end{pmatrix}$$
+            </div>
+            <div class="formula-box">
+                $$AC = \begin{pmatrix} 4 & 4 \\ 2 & 1 \end{pmatrix} \begin{pmatrix} -2 & 4 \\ 4 & 5 \end{pmatrix} = \begin{pmatrix} 4(-2)+4(4) & 4(4)+4(5) \\ 2(-2)+1(4) & 2(4)+1(5) \end{pmatrix} = \begin{pmatrix} 8 & 36 \\ 0 & 13 \end{pmatrix}$$
+            </div>
+            <div class="formula-box">
+                $$AB + AC = \begin{pmatrix} 12 & 12 \\ 6 & 3 \end{pmatrix} + \begin{pmatrix} 8 & 36 \\ 0 & 13 \end{pmatrix} = \begin{pmatrix} 20 & 48 \\ 6 & 16 \end{pmatrix}$$
+            </div>
+            <p><strong>(c) Conclusion:</strong></p>
+            <p><strong>Yes</strong>, matrix multiplication is distributive over matrix addition because $A(B + C) = AB + AC = \begin{pmatrix} 20 & 48 \\ 6 & 16 \end{pmatrix}$.</p>
+        </div>
+    </div>
+
+    <!-- Question 6 -->
+    <div class="example-box">
+        <p><strong>6.</strong> Given $E = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, $F = \begin{pmatrix} -1 & 1 \\ 0 & -1 \end{pmatrix}$, $G = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$, and $H = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}$.</p>
+        <p>Find: (a) $EF$ &nbsp;&nbsp;&nbsp;&nbsp; (b) $GE$ &nbsp;&nbsp;&nbsp;&nbsp; (c) $EH$</p>
+        <button class="toggle-btn" onclick="toggleSolution(this)">Show Solution</button>
+        <div class="solution-content">
+            <p><strong>(a) $EF$:</strong></p>
+            <div class="formula-box">
+                $$EF = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix} \begin{pmatrix} -1 & 1 \\ 0 & -1 \end{pmatrix} = \begin{pmatrix} 0(-1)+(-1)(0) & 0(1)+(-1)(-1) \\ 1(-1)+0(0) & 1(1)+0(-1) \end{pmatrix} = \begin{pmatrix} 0 & 1 \\ -1 & 1 \end{pmatrix}$$
+            </div>
+            <p><strong>(b) $GE$:</strong></p>
+            <div class="formula-box">
+                $$GE = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix} = \begin{pmatrix} 0(0)+1(1) & 0(-1)+1(0) \\ -1(0)+0(1) & -1(-1)+0(0) \end{pmatrix} = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}$$
+            </div>
+            <p><strong>(c) $EH$:</strong></p>
+            <div class="formula-box">
+                $$EH = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix} \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} = \begin{pmatrix} 0(1)+(-1)(0) & 0(0)+(-1)(1) \\ 1(1)+0(0) & 1(0)+0(1) \end{pmatrix} = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$$
+            </div>
+        </div>
+    </div>
+
+    <!-- Question 7 -->
+    <div class="example-box">
+        <p><strong>7.</strong> Find:</p>
+        <p>(a) $\begin{pmatrix} 4 & 3 \\ 2 & 1 \end{pmatrix} \times \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}$ &nbsp;&nbsp;&nbsp;&nbsp; (b) $\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} \times \begin{pmatrix} 4 & 3 \\ 2 & 1 \end{pmatrix}$</p>
+        <p>(c) $\begin{pmatrix} -5 & -7 \\ 6 & 8 \end{pmatrix} \times \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}$ &nbsp;&nbsp;&nbsp;&nbsp; (d) $\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} \times \begin{pmatrix} -5 & -7 \\ 6 & 8 \end{pmatrix}$</p>
+        <p>(e) $\begin{pmatrix} 18 & -12 \\ 13 & -14 \end{pmatrix} \times \begin{pmatrix} 2 & -3 \\ -1 & 4 \end{pmatrix}$ &nbsp;&nbsp;&nbsp;&nbsp; (f) $\begin{pmatrix} -36 & -18 \\ -24 & -12 \end{pmatrix} \times \begin{pmatrix} -1 & -2 \\ -3 & -4 \end{pmatrix}$</p>
+        <button class="toggle-btn" onclick="toggleSolution(this)">Show Solution</button>
+        <div class="solution-content">
+            <p><strong>(a)</strong> Multiplying by the identity matrix $I$ leaves the matrix unchanged:</p>
+            <div class="formula-box">
+                $$\begin{pmatrix} 4 & 3 \\ 2 & 1 \end{pmatrix} \times \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} = \begin{pmatrix} 4(1)+3(0) & 4(0)+3(1) \\ 2(1)+1(0) & 2(0)+1(1) \end{pmatrix} = \begin{pmatrix} 4 & 3 \\ 2 & 1 \end{pmatrix}$$
+            </div>
+            <p><strong>(b)</strong></p>
+            <div class="formula-box">
+                $$\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} \times \begin{pmatrix} 4 & 3 \\ 2 & 1 \end{pmatrix} = \begin{pmatrix} 1(4)+0(2) & 1(3)+0(1) \\ 0(4)+1(2) & 0(3)+1(1) \end{pmatrix} = \begin{pmatrix} 4 & 3 \\ 2 & 1 \end{pmatrix}$$
+            </div>
+            <p><strong>(c)</strong></p>
+            <div class="formula-box">
+                $$\begin{pmatrix} -5 & -7 \\ 6 & 8 \end{pmatrix} \times \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} = \begin{pmatrix} -5 & -7 \\ 6 & 8 \end{pmatrix}$$
+            </div>
+            <p><strong>(d)</strong></p>
+            <div class="formula-box">
+                $$\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} \times \begin{pmatrix} -5 & -7 \\ 6 & 8 \end{pmatrix} = \begin{pmatrix} -5 & -7 \\ 6 & 8 \end{pmatrix}$$
+            </div>
+            <p><strong>(e)</strong></p>
+            <div class="formula-box">
+                $$\begin{pmatrix} 18 & -12 \\ 13 & -14 \end{pmatrix} \times \begin{pmatrix} 2 & -3 \\ -1 & 4 \end{pmatrix} = \begin{pmatrix} 18(2)+(-12)(-1) & 18(-3)+(-12)(4) \\ 13(2)+(-14)(-1) & 13(-3)+(-14)(4) \end{pmatrix} = \begin{pmatrix} 48 & -102 \\ 40 & -95 \end{pmatrix}$$
+            </div>
+            <p><strong>(f)</strong></p>
+            <div class="formula-box">
+                $$\begin{pmatrix} -36 & -18 \\ -24 & -12 \end{pmatrix} \times \begin{pmatrix} -1 & -2 \\ -3 & -4 \end{pmatrix} = \begin{pmatrix} (-36)(-1)+(-18)(-3) & (-36)(-2)+(-18)(-4) \\ (-24)(-1)+(-12)(-3) & (-24)(-2)+(-12)(-4) \end{pmatrix} = \begin{pmatrix} 90 & 144 \\ 60 & 96 \end{pmatrix}$$
+            </div>
+        </div>
+    </div>
+
+    <!-- Question 8 -->
+    <div class="example-box">
+        <p><strong>8.</strong> Given that $H = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$ and $K = \begin{pmatrix} \frac{1}{\sqrt{2}} & \frac{-1}{\sqrt{2}} \\ \frac{1}{\sqrt{2}} & \frac{-1}{\sqrt{2}} \end{pmatrix}$. Find:</p>
+        <p>(a) $HK$ &nbsp;&nbsp;&nbsp;&nbsp; (b) $KH$</p>
+        <button class="toggle-btn" onclick="toggleSolution(this)">Show Solution</button>
+        <div class="solution-content">
+            <p><strong>(a) $HK$:</strong></p>
+            <div class="formula-box">
+                $$HK = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix} \begin{pmatrix} \frac{1}{\sqrt{2}} & \frac{-1}{\sqrt{2}} \\ \frac{1}{\sqrt{2}} & \frac{-1}{\sqrt{2}} \end{pmatrix} = \begin{pmatrix} 1\left(\frac{1}{\sqrt{2}}\right)+0 & 1\left(\frac{-1}{\sqrt{2}}\right)+0 \\ 0+(-1)\left(\frac{1}{\sqrt{2}}\right) & 0+(-1)\left(\frac{-1}{\sqrt{2}}\right) \end{pmatrix} = \begin{pmatrix} \frac{1}{\sqrt{2}} & -\frac{1}{\sqrt{2}} \\ -\frac{1}{\sqrt{2}} & \frac{1}{\sqrt{2}} \end{pmatrix}$$
+            </div>
+            <p><strong>(b) $KH$:</strong></p>
+            <div class="formula-box">
+                $$KH = \begin{pmatrix} \frac{1}{\sqrt{2}} & \frac{-1}{\sqrt{2}} \\ \frac{1}{\sqrt{2}} & \frac{-1}{\sqrt{2}} \end{pmatrix} \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix} = \begin{pmatrix} \frac{1}{\sqrt{2}}(1)+0 & 0+\left(\frac{-1}{\sqrt{2}}\right)(-1) \\ \frac{1}{\sqrt{2}}(1)+0 & 0+\left(\frac{-1}{\sqrt{2}}\right)(-1) \end{pmatrix} = \begin{pmatrix} \frac{1}{\sqrt{2}} & \frac{1}{\sqrt{2}} \\ \frac{1}{\sqrt{2}} & \frac{1}{\sqrt{2}} \end{pmatrix}$$
+            </div>
+        </div>
+    </div>
+
+    <!-- Question 9 -->
+    <div class="example-box">
+        <p><strong>9.</strong> (a) Calculate $AB$ in each of the following:</p>
+        <p>(i) $A = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ and $B = \begin{pmatrix} 1 \\ 2 \end{pmatrix}$ &nbsp;&nbsp;&nbsp;&nbsp; (ii) $A = \begin{pmatrix} 0 & -1 \\ -1 & 0 \end{pmatrix}$ and $B = \begin{pmatrix} 2 \\ 1 \end{pmatrix}$</p>
+        <p>(iii) $A = \begin{pmatrix} -1 & 0 \\ 1 & -1 \end{pmatrix}$ and $B = \begin{pmatrix} 1 \\ 2 \end{pmatrix}$ &nbsp;&nbsp;&nbsp;&nbsp; (iv) $A = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}$ and $B = \begin{pmatrix} 2 \\ 1 \end{pmatrix}$</p>
+        <p>(b) Is it possible to calculate $BA$ in each case? Why?</p>
+        <button class="toggle-btn" onclick="toggleSolution(this)">Show Solution</button>
+        <div class="solution-content">
+            <p><strong>(a) Calculating $AB$:</strong></p>
+            <p><strong>(i)</strong></p>
+            <div class="formula-box">
+                $$AB = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} \begin{pmatrix} 1 \\ 2 \end{pmatrix} = \begin{pmatrix} 0(1)+1(2) \\ 1(1)+0(2) \end{pmatrix} = \begin{pmatrix} 2 \\ 1 \end{pmatrix}$$
+            </div>
+            <p><strong>(ii)</strong></p>
+            <div class="formula-box">
+                $$AB = \begin{pmatrix} 0 & -1 \\ -1 & 0 \end{pmatrix} \begin{pmatrix} 2 \\ 1 \end{pmatrix} = \begin{pmatrix} 0(2)+(-1)(1) \\ -1(2)+0(1) \end{pmatrix} = \begin{pmatrix} -1 \\ -2 \end{pmatrix}$$
+            </div>
+            <p><strong>(iii)</strong></p>
+            <div class="formula-box">
+                $$AB = \begin{pmatrix} -1 & 0 \\ 1 & -1 \end{pmatrix} \begin{pmatrix} 1 \\ 2 \end{pmatrix} = \begin{pmatrix} -1(1)+0(2) \\ 1(1)+(-1)(2) \end{pmatrix} = \begin{pmatrix} -1 \\ -1 \end{pmatrix}$$
+            </div>
+            <p><strong>(iv)</strong></p>
+            <div class="formula-box">
+                $$AB = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} \begin{pmatrix} 2 \\ 1 \end{pmatrix} = \begin{pmatrix} 1(2)+0(1) \\ 0(2)+1(1) \end{pmatrix} = \begin{pmatrix} 2 \\ 1 \end{pmatrix}$$
+            </div>
+            <p><strong>(b) Possibility of $BA$:</strong></p>
+            <p><strong>No</strong>, it is not possible to calculate $BA$ in any of the cases. Matrix $B$ has order $2 \times 1$ (1 column) and matrix $A$ has order $2 \times 2$ (2 rows). Because the number of columns in $B$ ($1$) does not equal the number of rows in $A$ ($2$), the product $BA$ is undefined.</p>
+        </div>
+    </div>
+
+    <!-- Question 10 -->
+    <div class="example-box">
+        <p><strong>10.</strong> (a) Given $A = \begin{pmatrix} a & c \\ b & d \end{pmatrix}$ and $B = \begin{pmatrix} 0 & -1 \\ -1 & 0 \end{pmatrix}$. Find $A$ if $AB = \begin{pmatrix} 6 & 5 \\ 4 & 2 \end{pmatrix}$.</p>
+        <p>(b) Given $P = \begin{pmatrix} -2 & 6 \\ 4 & 2 \end{pmatrix}$ and $Q = \begin{pmatrix} p & r \\ q & s \end{pmatrix}$. Find $Q$ if $PQ = \begin{pmatrix} 4 & -4 \\ 6 & -6 \end{pmatrix}$.</p>
+        <button class="toggle-btn" onclick="toggleSolution(this)">Show Solution</button>
+        <div class="solution-content">
+            <p><strong>(a) Finding $A$:</strong></p>
+            <div class="formula-box">
+                $$AB = \begin{pmatrix} a & c \\ b & d \end{pmatrix} \begin{pmatrix} 0 & -1 \\ -1 & 0 \end{pmatrix} = \begin{pmatrix} -c & -a \\ -d & -b \end{pmatrix}$$
+            </div>
+            <p>Equating corresponding entries to $\begin{pmatrix} 6 & 5 \\ 4 & 2 \end{pmatrix}$:</p>
+            <ul>
+                <li>$-c = 6 \implies c = -6$</li>
+                <li>$-a = 5 \implies a = -5$</li>
+                <li>$-d = 4 \implies d = -4$</li>
+                <li>$-b = 2 \implies b = -2$</li>
+            </ul>
+            <div class="formula-box">
+                $$A = \begin{pmatrix} -5 & -6 \\ -2 & -4 \end{pmatrix}$$
+            </div>
+            <p><strong>(b) Finding $Q$:</strong></p>
+            <div class="formula-box">
+                $$PQ = \begin{pmatrix} -2 & 6 \\ 4 & 2 \end{pmatrix} \begin{pmatrix} p & r \\ q & s \end{pmatrix} = \begin{pmatrix} -2p + 6q & -2r + 6s \\ 4p + 2q & 4r + 2s \end{pmatrix} = \begin{pmatrix} 4 & -4 \\ 6 & -6 \end{pmatrix}$$
+            </div>
+            <p>Solve for $p$ and $q$:</p>
+            <ul>
+                <li>$-2p + 6q = 4 \implies -p + 3q = 2 \implies p = 3q - 2$</li>
+                <li>$4p + 2q = 6 \implies 2p + q = 3$</li>
+                <li>Substitute $p$: $2(3q - 2) + q = 3 \implies 7q - 4 = 3 \implies q = 1$, and $p = 3(1) - 2 = 1$.</li>
+            </ul>
+            <p>Solve for $r$ and $s$:</p>
+            <ul>
+                <li>$-2r + 6s = -4 \implies -r + 3s = -2 \implies r = 3s + 2$</li>
+                <li>$4r + 2s = -6 \implies 2r + s = -3$</li>
+                <li>Substitute $r$: $2(3s + 2) + s = -3 \implies 7s + 4 = -3 \implies s = -1$, and $r = 3(-1) + 2 = -1$.</li>
+            </ul>
+            <div class="formula-box">
+                $$Q = \begin{pmatrix} 1 & -1 \\ 1 & -1 \end{pmatrix}$$
+            </div>
+        </div>
+    </div>
+
+    <!-- Question 11 -->
+    <div class="example-box">
+        <p><strong>11.</strong> If $A = \begin{pmatrix} 4 & 3 \\ 3 & 2 \end{pmatrix}$ and $B = \begin{pmatrix} 5 & 2 \\ 3 & 2 \end{pmatrix}$. Find: (a) $AB$ &nbsp;&nbsp;&nbsp;&nbsp; (b) $BA$ &nbsp;&nbsp;&nbsp;&nbsp; (c) $A^2$</p>
+        <button class="toggle-btn" onclick="toggleSolution(this)">Show Solution</button>
+        <div class="solution-content">
+            <p><strong>(a) $AB$:</strong></p>
+            <div class="formula-box">
+                $$AB = \begin{pmatrix} 4 & 3 \\ 3 & 2 \end{pmatrix} \begin{pmatrix} 5 & 2 \\ 3 & 2 \end{pmatrix} = \begin{pmatrix} 4(5)+3(3) & 4(2)+3(2) \\ 3(5)+2(3) & 3(2)+2(2) \end{pmatrix} = \begin{pmatrix} 29 & 14 \\ 21 & 10 \end{pmatrix}$$
+            </div>
+            <p><strong>(b) $BA$:</strong></p>
+            <div class="formula-box">
+                $$BA = \begin{pmatrix} 5 & 2 \\ 3 & 2 \end{pmatrix} \begin{pmatrix} 4 & 3 \\ 3 & 2 \end{pmatrix} = \begin{pmatrix} 5(4)+2(3) & 5(3)+2(2) \\ 3(4)+2(3) & 3(3)+2(2) \end{pmatrix} = \begin{pmatrix} 26 & 19 \\ 18 & 13 \end{pmatrix}$$
+            </div>
+            <p><strong>(c) $A^2$:</strong></p>
+            <div class="formula-box">
+                $$A^2 = \begin{pmatrix} 4 & 3 \\ 3 & 2 \end{pmatrix} \begin{pmatrix} 4 & 3 \\ 3 & 2 \end{pmatrix} = \begin{pmatrix} 4(4)+3(3) & 4(3)+3(2) \\ 3(4)+2(3) & 3(3)+2(2) \end{pmatrix} = \begin{pmatrix} 25 & 18 \\ 18 & 13 \end{pmatrix}$$
+            </div>
+        </div>
+    </div>
+
+    <!-- Question 12 -->
+    <div class="example-box">
+        <p><strong>12.</strong> If $X = \begin{pmatrix} -5 & 4 \\ 3 & 6 \end{pmatrix}$ and $Y = \begin{pmatrix} 7 & -3 \\ 8 & 2 \end{pmatrix}$. Find: (a) $3X + 2Y$ &nbsp;&nbsp;&nbsp;&nbsp; (b) $4X - Y$</p>
+        <button class="toggle-btn" onclick="toggleSolution(this)">Show Solution</button>
+        <div class="solution-content">
+            <p><strong>(a) $3X + 2Y$:</strong></p>
+            <div class="formula-box">
+                $$3\begin{pmatrix} -5 & 4 \\ 3 & 6 \end{pmatrix} + 2\begin{pmatrix} 7 & -3 \\ 8 & 2 \end{pmatrix} = \begin{pmatrix} -15 & 12 \\ 9 & 18 \end{pmatrix} + \begin{pmatrix} 14 & -6 \\ 16 & 4 \end{pmatrix} = \begin{pmatrix} -1 & 6 \\ 25 & 22 \end{pmatrix}$$
+            </div>
+            <p><strong>(b) $4X - Y$:</strong></p>
+            <div class="formula-box">
+                $$4\begin{pmatrix} -5 & 4 \\ 3 & 6 \end{pmatrix} - \begin{pmatrix} 7 & -3 \\ 8 & 2 \end{pmatrix} = \begin{pmatrix} -20 & 16 \\ 12 & 24 \end{pmatrix} - \begin{pmatrix} 7 & -3 \\ 8 & 2 \end{pmatrix} = \begin{pmatrix} -27 & 19 \\ 4 & 22 \end{pmatrix}$$
+            </div>
+        </div>
+    </div>
+
+    <!-- Question 13 -->
+    <div class="example-box">
+        <p><strong>13.</strong> If $A = \begin{pmatrix} 9 & 4 \\ 3 & 6 \end{pmatrix}$ and $B = \begin{pmatrix} 8 & 3 \\ 5 & 2 \end{pmatrix}$. Find: (a) $BA$ &nbsp;&nbsp;&nbsp;&nbsp; (b) $3A - 2B$</p>
+        <button class="toggle-btn" onclick="toggleSolution(this)">Show Solution</button>
+        <div class="solution-content">
+            <p><strong>(a) $BA$:</strong></p>
+            <div class="formula-box">
+                $$BA = \begin{pmatrix} 8 & 3 \\ 5 & 2 \end{pmatrix} \begin{pmatrix} 9 & 4 \\ 3 & 6 \end{pmatrix} = \begin{pmatrix} 8(9)+3(3) & 8(4)+3(6) \\ 5(9)+2(3) & 5(4)+2(6) \end{pmatrix} = \begin{pmatrix} 81 & 50 \\ 51 & 32 \end{pmatrix}$$
+            </div>
+            <p><strong>(b) $3A - 2B$:</strong></p>
+            <div class="formula-box">
+                $$3\begin{pmatrix} 9 & 4 \\ 3 & 6 \end{pmatrix} - 2\begin{pmatrix} 8 & 3 \\ 5 & 2 \end{pmatrix} = \begin{pmatrix} 27 & 12 \\ 9 & 18 \end{pmatrix} - \begin{pmatrix} 16 & 6 \\ 10 & 4 \end{pmatrix} = \begin{pmatrix} 11 & 6 \\ -1 & 14 \end{pmatrix}$$
+            </div>
+        </div>
+    </div>
+
+    <!-- Question 14 -->
+    <div class="example-box">
+        <p><strong>14.</strong> If $R = \begin{pmatrix} -4 & 7 \\ 5 & -4 \end{pmatrix}$ and $S = \begin{pmatrix} -9 & 5 \\ -2 & 6 \end{pmatrix}$. Find: (a) $4R$ &nbsp;&nbsp;&nbsp;&nbsp; (b) $S + 2R$ &nbsp;&nbsp;&nbsp;&nbsp; (c) $SR$</p>
+        <button class="toggle-btn" onclick="toggleSolution(this)">Show Solution</button>
+        <div class="solution-content">
+            <p><strong>(a) $4R$:</strong></p>
+            <div class="formula-box">
+                $$4R = 4\begin{pmatrix} -4 & 7 \\ 5 & -4 \end{pmatrix} = \begin{pmatrix} -16 & 28 \\ 20 & -16 \end{pmatrix}$$
+            </div>
+            <p><strong>(b) $S + 2R$:</strong></p>
+            <div class="formula-box">
+                $$S + 2R = \begin{pmatrix} -9 & 5 \\ -2 & 6 \end{pmatrix} + 2\begin{pmatrix} -4 & 7 \\ 5 & -4 \end{pmatrix} = \begin{pmatrix} -9 & 5 \\ -2 & 6 \end{pmatrix} + \begin{pmatrix} -8 & 14 \\ 10 & -8 \end{pmatrix} = \begin{pmatrix} -17 & 19 \\ 8 & -2 \end{pmatrix}$$
+            </div>
+            <p><strong>(c) $SR$:</strong></p>
+            <div class="formula-box">
+                $$SR = \begin{pmatrix} -9 & 5 \\ -2 & 6 \end{pmatrix} \begin{pmatrix} -4 & 7 \\ 5 & -4 \end{pmatrix} = \begin{pmatrix} (-9)(-4)+5(5) & (-9)(7)+5(-4) \\ (-2)(-4)+6(5) & (-2)(7)+6(-4) \end{pmatrix} = \begin{pmatrix} 61 & -83 \\ 38 & -38 \end{pmatrix}$$
+            </div>
+        </div>
+    </div>
+
+    <!-- Question 15 -->
+    <div class="example-box">
+        <p><strong>15.</strong> If $X = \begin{pmatrix} 12 & -3 \\ 0 & 7 \end{pmatrix}$ and $Y = \begin{pmatrix} -9 & 15 \\ 3 & -7 \end{pmatrix}$. Find:</p>
+        <p>(a) $XY$ &nbsp;&nbsp;&nbsp;&nbsp; (b) $X^2$ &nbsp;&nbsp;&nbsp;&nbsp; (c) $X + 3Y$</p>
+        <button class="toggle-btn" onclick="toggleSolution(this)">Show Solution</button>
+        <div class="solution-content">
+            <p><strong>(a) $XY$:</strong></p>
+            <div class="formula-box">
+                $$XY = \begin{pmatrix} 12 & -3 \\ 0 & 7 \end{pmatrix} \begin{pmatrix} -9 & 15 \\ 3 & -7 \end{pmatrix} = \begin{pmatrix} 12(-9)+(-3)(3) & 12(15)+(-3)(-7) \\ 0(-9)+7(3) & 0(15)+7(-7) \end{pmatrix} = \begin{pmatrix} -117 & 201 \\ 21 & -49 \end{pmatrix}$$
+            </div>
+            <p><strong>(b) $X^2$:</strong></p>
+            <div class="formula-box">
+                $$X^2 = \begin{pmatrix} 12 & -3 \\ 0 & 7 \end{pmatrix} \begin{pmatrix} 12 & -3 \\ 0 & 7 \end{pmatrix} = \begin{pmatrix} 12(12)+(-3)(0) & 12(-3)+(-3)(7) \\ 0(12)+7(0) & 0(-3)+7(7) \end{pmatrix} = \begin{pmatrix} 144 & -57 \\ 0 & 49 \end{pmatrix}$$
+            </div>
+            <p><strong>(c) $X + 3Y$:</strong></p>
+            <div class="formula-box">
+                $$X + 3Y = \begin{pmatrix} 12 & -3 \\ 0 & 7 \end{pmatrix} + 3\begin{pmatrix} -9 & 15 \\ 3 & -7 \end{pmatrix} = \begin{pmatrix} 12 & -3 \\ 0 & 7 \end{pmatrix} + \begin{pmatrix} -27 & 45 \\ 9 & -21 \end{pmatrix} = \begin{pmatrix} -15 & 42 \\ 9 & -14 \end{pmatrix}$$
+            </div>
+        </div>
+    </div>
+
+    <!-- Question 16 -->
+    <div class="example-box">
+        <p><strong>16.</strong> If $J = \begin{pmatrix} 7 & 2 \\ 5 & 3 \end{pmatrix}$ and $K = \begin{pmatrix} 6 \\ 3 \end{pmatrix}$, find $JK$.</p>
+        <button class="toggle-btn" onclick="toggleSolution(this)">Show Solution</button>
+        <div class="solution-content">
+            <div class="formula-box">
+                $$JK = \begin{pmatrix} 7 & 2 \\ 5 & 3 \end{pmatrix} \begin{pmatrix} 6 \\ 3 \end{pmatrix} = \begin{pmatrix} 7(6) + 2(3) \\ 5(6) + 3(3) \end{pmatrix} = \begin{pmatrix} 42 + 6 \\ 30 + 9 \end{pmatrix} = \begin{pmatrix} 48 \\ 39 \end{pmatrix}$$
+            </div>
+        </div>
+    </div>
+
+    <!-- Question 17 -->
+    <div class="example-box">
+        <p><strong>17.</strong> If $U = \begin{pmatrix} -6 & 4 \\ 4 & 5 \end{pmatrix}$ and $V = \begin{pmatrix} -8 \\ 3 \end{pmatrix}$, find: (a) $UV$ &nbsp;&nbsp;&nbsp;&nbsp; (b) $U^2V$</p>
+        <button class="toggle-btn" onclick="toggleSolution(this)">Show Solution</button>
+        <div class="solution-content">
+            <p><strong>(a) $UV$:</strong></p>
+            <div class="formula-box">
+                $$UV = \begin{pmatrix} -6 & 4 \\ 4 & 5 \end{pmatrix} \begin{pmatrix} -8 \\ 3 \end{pmatrix} = \begin{pmatrix} (-6)(-8) + 4(3) \\ 4(-8) + 5(3) \end{pmatrix} = \begin{pmatrix} 48 + 12 \\ -32 + 15 \end{pmatrix} = \begin{pmatrix} 60 \\ -17 \end{pmatrix}$$
+            </div>
+            <p><strong>(b) $U^2V$:</strong></p>
+            <p>Using $U^2V = U(UV)$:</p>
+            <div class="formula-box">
+                $$U^2V = \begin{pmatrix} -6 & 4 \\ 4 & 5 \end{pmatrix} \begin{pmatrix} 60 \\ -17 \end{pmatrix} = \begin{pmatrix} (-6)(60) + 4(-17) \\ 4(60) + 5(-17) \end{pmatrix} = \begin{pmatrix} -360 - 68 \\ 240 - 85 \end{pmatrix} = \begin{pmatrix} -428 \\ 155 \end{pmatrix}$$
+            </div>
+        </div>
+    </div>
+
+    <!-- 1) DETERMINANT OF A MATRIX -->
+   <div class="section-header">
+        <h3>7.6:Determinant of a Matrix</h3>
+    </div>
+    <p>The <strong>determinant</strong> is a scalar value computed from a <strong>square matrix</strong> ($n \times n$). Only square matrices have determinants. For a matrix $A$, its determinant is denoted by $\det(A)$ or $|A|$.</p>
+
+    <h4>a) Determinant of a $1 \times 1$ Matrix</h4>
+    <p>If $A = \begin{pmatrix} a \end{pmatrix}$, then $\det(A) = a$.</p>
+
+    <h4>b) Determinant of a $2 \times 2$ Matrix</h4>
+    <p>For a $2 \times 2$ matrix $A = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$, the determinant is the product of the leading (main) diagonal elements minus the product of the secondary diagonal elements:</p>
+
+    <div class="formula-box">
+        $$\det(A) = \begin{vmatrix} a & b \\ c & d \end{vmatrix} = ad - bc$$
+    </div>
+
+    <h4>c) Determinant of a $3 \times 3$ Matrix (Cofactor Expansion along Row 1)</h4>
+    <p>For $A = \begin{pmatrix} a_1 & b_1 & c_1 \\ a_2 & b_2 & c_2 \\ a_3 & b_3 & c_3 \end{pmatrix}$, expanding along the first row with alternating signs $+, -, +$ gives:</p>
+
+    <div class="formula-box">
+        $$\det(A) = a_1 \begin{vmatrix} b_2 & c_2 \\ b_3 & c_3 \end{vmatrix} - b_1 \begin{vmatrix} a_2 & c_2 \\ a_3 & c_3 \end{vmatrix} + c_1 \begin{vmatrix} a_2 & b_2 \\ a_3 & b_3 \end{vmatrix}$$
+    </div>
+
+    <h4>Key Properties &amp; Proofs</h4>
+    <ul>
+        <li><strong>Determinant of the Identity Matrix ($\det(I_2) = 1$):</strong><br>
+        <em>Proof:</em> Let $I_2 = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}$. Applying the $2 \times 2$ determinant formula:
+        $$\det(I_2) = (1)(1) - (0)(0) = 1 - 0 = 1.$$</li>
+
+        <li><strong>Determinant of a Transpose ($\det(A^T) = \det(A)$):</strong><br>
+        <em>Proof for $2 \times 2$:</em> Let $A = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$. Then $A^T = \begin{pmatrix} a & c \\ b & d \end{pmatrix}$.
+        $$\det(A^T) = (a)(d) - (c)(b) = ad - bc = \det(A).$$</li>
+
+        <li><strong>Multiplicative Property ($\det(AB) = \det(A)\det(B)$):</strong><br>
+        <em>Proof for $2 \times 2$:</em> Let $A = \begin{pmatrix} a_1 & b_1 \\ c_1 & d_1 \end{pmatrix}$ and $B = \begin{pmatrix} a_2 & b_2 \\ c_2 & d_2 \end{pmatrix}$.
+        $$AB = \begin{pmatrix} a_1a_2 + b_1c_2 & a_1b_2 + b_1d_2 \\ c_1a_2 + d_1c_2 & c_1b_2 + d_1d_2 \end{pmatrix}$$
+        $$\det(AB) = (a_1a_2 + b_1c_2)(c_1b_2 + d_1d_2) - (a_1b_2 + b_1d_2)(c_1a_2 + d_1c_2)$$
+        Expanding and canceling identical cross terms ($a_1b_1a_2c_2$ and $c_1d_1b_2d_2$) leaves:
+        $$\det(AB) = a_1d_1a_2d_2 - a_1d_1b_2c_2 - b_1c_1a_2d_2 + b_1c_1b_2c_2 = (a_1d_1 - b_1c_1)(a_2d_2 - b_2c_2) = \det(A)\det(B).$$</li>
+    </ul>
+
+    <div class="example-box">
+        <strong>Example 1:</strong> Find the determinant of $A = \begin{pmatrix} 5 & 2 \\ 3 & 4 \end{pmatrix}$.
+        <p>$$\det(A) = (5)(4) - (2)(3) = 20 - 6 = 14$$</p>
+    </div>
+
+    <!-- 2) SINGULAR AND NON-SINGULAR MATRIX -->
+    <div class="section-header">
+        <h3>7.8: Singular and Non-Singular Matrices</h3>
+    </div>
+    <p>Square matrices are classified by whether their determinant equals zero or not. This distinction directly determines whether a matrix has a multiplicative inverse ($A^{-1}$).</p>
+
+    <table class="matching-table">
+        <thead>
+            <tr>
+                <th>Classification</th>
+                <th>Determinant Condition</th>
+                <th>Inverse ($A^{-1}$)</th>
+                <th>Example</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Non-Singular (Invertible) Matrix</strong></td>
+                <td>$\det(A) \neq 0$</td>
+                <td>Exists ($A^{-1}$ is unique)</td>
+                <td>$A = \begin{pmatrix} 2 & 1 \\ 1 & 3 \end{pmatrix}$, $\det(A) = 6 - 1 = 5 \neq 0$</td>
+            </tr>
+            <tr>
+                <td><strong>Singular (Non-Invertible) Matrix</strong></td>
+                <td>$\det(A) = 0$</td>
+                <td>Does not exist</td>
+                <td>$B = \begin{pmatrix} 2 & 4 \\ 1 & 2 \end{pmatrix}$, $\det(B) = 4 - 4 = 0$</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="law-quote">
+        Invertibility Criterion: A square matrix $A$ is non-singular (invertible) if and only if $\det(A) \neq 0$.
+    </div>
+
+    <h4>Proof: Why a Singular Matrix Has No Inverse (for $2 \times 2$)</h4>
+    <p><em>Proof by Contradiction:</em> Suppose $A = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$ is singular, so $\det(A) = ad - bc = 0$. Assume for contradiction that $A$ has a multiplicative inverse $B = \begin{pmatrix} x & y \\ z & w \end{pmatrix}$ such that $AB = I_2$.</p>
+    <p>Taking determinants of both sides of $AB = I_2$ and using $\det(AB) = \det(A)\det(B)$:</p>
+    <div class="formula-box">
+        $$\det(A)\det(B) = \det(I_2) \implies 0 \cdot \det(B) = 1 \implies 0 = 1$$
+    </div>
+    <p>This is a contradiction ($0 \neq 1$). Therefore, no such inverse $B$ exists whenever $\det(A) = 0$. Hence, a matrix with $\det(A) = 0$ is non-invertible (singular).</p>
+
+    <h4>Geometric / Structural Note on Singularity</h4>
+    <p>In a $2 \times 2$ matrix, $\det(A) = 0$ occurs when one row (or column) is a scalar multiple of the other (linearly dependent), collapsing the area scaling factor of the linear transformation to zero.</p>
+
+    <div class="example-box">
+        <strong>Example 2:</strong> Determine whether $M = \begin{pmatrix} 6 & 3 \\ 4 & 2 \end{pmatrix}$ is singular or non-singular.
+        <p>$$\det(M) = (6)(2) - (3)(4) = 12 - 12 = 0$$</p>
+        <p>Since $\det(M) = 0$, $M$ is a <strong>singular matrix</strong> and has no inverse.</p>
+    </div>
+
+   
+
+
+
+
+
+
+
   
   
   
