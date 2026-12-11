@@ -1,5 +1,5 @@
 /* ==========================================
-   style.css - Physics Notes Stylesheet
+   physics_form2.css - Physics Notes Stylesheet
    ========================================== */
 
 *,
@@ -410,30 +410,32 @@ figcaption {
     }
 }
 
-/* Page & Print/PDF Styles */
-@page {
-    size: A4 portrait;
-    margin: 10mm;
+/* PDF Export Helper Rules */
+.pdf-exporting mjx-assistive-mml {
+    display: none !important;
 }
 
+.pdf-exporting .solution-content.show,
+.pdf-exporting .solution-content.is-open {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+/* Print & PDF Export Styles */
 @media print {
-    .skip-print,
     .pdf-action-bar,
     .topic-action-row,
     .topic-download-btn,
     .download-pdf-btn,
     .solution-toggle,
-    .toggle-sol-btn,
-    mjx-assistive-mml {
+    .toggle-sol-btn {
         display: none !important;
     }
 
     .solution-content,
     .solution-box {
         display: block !important;
-        animation: none !important;
-        opacity: 1 !important;
-        transform: none !important;
     }
 
     body {
@@ -449,12 +451,6 @@ figcaption {
         max-width: 100% !important;
         margin: 0 !important;
         padding: 0 !important;
-    }
-
-    .matching-table {
-        display: table !important;
-        width: 100% !important;
-        overflow-x: visible !important;
     }
 
     .formula-box,
@@ -474,4 +470,163 @@ figcaption {
         page-break-before: always;
         break-before: page;
     }
+}
+/* Clean MathJax SVG sizing & Two-Column PDF export stage */
+mjx-container[jax="SVG"] {
+    display: inline-block;
+    line-height: 0;
+    max-width: 100%;
+    vertical-align: middle;
+}
+
+.formula-box mjx-container[jax="SVG"],
+.equation-box mjx-container[jax="SVG"] {
+    display: block;
+    margin: 0 auto;
+}
+
+.pdf-export-stage {
+    position: fixed;
+    left: -12000px;
+    top: 0;
+    width: 1060px;
+    background: #ffffff;
+    z-index: -1;
+}
+
+.pdf-export-stage .notes-container {
+    width: 1060px;
+    max-width: 1060px;
+    margin: 0;
+    padding: 12px 14px;
+    box-shadow: none;
+    border: none;
+    border-radius: 0;
+}
+
+/* Two-Column Layout for Exported PDF */
+.pdf-export-stage.two-column-pdf .notes-container {
+    column-count: 2;
+    -webkit-column-count: 2;
+    column-gap: 24px;
+    -webkit-column-gap: 24px;
+    column-rule: 1px solid #cbd5e0;
+    -webkit-column-rule: 1px solid #cbd5e0;
+    column-fill: auto;
+    font-size: 13px;
+    line-height: 1.48;
+}
+
+/* Main Topic Header spans across both columns */
+.pdf-export-stage.two-column-pdf .topic-header {
+    column-span: all;
+    -webkit-column-span: all;
+    padding: 12px 15px;
+    margin-top: 0;
+    margin-bottom: 14px;
+}
+
+.pdf-export-stage.two-column-pdf .topic-header h2 {
+    font-size: 20px;
+}
+
+.pdf-export-stage.two-column-pdf .topic-header h3 {
+    font-size: 16px;
+}
+
+/* Sub-section headers stay inside columns cleanly */
+.pdf-export-stage.two-column-pdf .section-header {
+    padding: 8px 12px;
+    margin-top: 16px;
+    margin-bottom: 10px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+    break-after: avoid;
+    page-break-after: avoid;
+}
+
+.pdf-export-stage.two-column-pdf h3,
+.pdf-export-stage.two-column-pdf h4 {
+    font-size: 14.5px;
+    margin-top: 14px;
+    margin-bottom: 6px;
+    break-after: avoid;
+    page-break-after: avoid;
+}
+
+.pdf-export-stage.two-column-pdf p,
+.pdf-export-stage.two-column-pdf ul,
+.pdf-export-stage.two-column-pdf ol {
+    font-size: 13px;
+    line-height: 1.48;
+    margin-bottom: 9px;
+}
+
+.pdf-export-stage.two-column-pdf ul,
+.pdf-export-stage.two-column-pdf ol {
+    padding-left: 18px;
+}
+
+.pdf-export-stage.two-column-pdf .note-image {
+    width: 100%;
+    max-width: 380px;
+    margin: 10px auto;
+}
+
+.pdf-export-stage.two-column-pdf .formula-box,
+.pdf-export-stage.two-column-pdf .equation-box {
+    padding: 7px 10px;
+    margin: 8px 0;
+    font-size: 13px;
+    overflow-x: visible;
+}
+
+.pdf-export-stage.two-column-pdf .example-box,
+.pdf-export-stage.two-column-pdf .question-box,
+.pdf-export-stage.two-column-pdf .card,
+.pdf-export-stage.two-column-pdf .law-quote {
+    padding: 10px 12px;
+    margin: 10px 0;
+}
+
+.pdf-export-stage.two-column-pdf .matching-table {
+    display: table;
+    width: 100%;
+    font-size: 12px;
+    margin: 10px 0;
+    overflow-x: visible;
+}
+
+.pdf-export-stage.two-column-pdf .matching-table th,
+.pdf-export-stage.two-column-pdf .matching-table td {
+    padding: 5px 7px;
+}
+
+.pdf-export-stage.two-column-pdf .solution-content,
+.pdf-export-stage.two-column-pdf .solution-box {
+    display: block !important;
+    padding: 8px 10px;
+    margin-top: 8px;
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+.pdf-export-stage.two-column-pdf .footer-credit {
+    column-span: all;
+    -webkit-column-span: all;
+    margin-top: 18px;
+    padding-top: 8px;
+    font-size: 12px;
+}
+
+.pdf-export-stage .formula-box,
+.pdf-export-stage .equation-box,
+.pdf-export-stage .law-quote,
+.pdf-export-stage .card,
+.pdf-export-stage .note-image,
+.pdf-export-stage .question-figure,
+.pdf-export-stage tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
 }
