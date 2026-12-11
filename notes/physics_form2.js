@@ -62,3 +62,24 @@ window.toggleSolution = function(button) {
         window.reRenderMath(solutionBox);
     }
 };
+function downloadNotesPDF() {
+    const originalTitle = document.title;
+    // Sets the suggested filename when the user clicks "Save as PDF"
+    document.title = "Physics_Form_5_Notes_Fluid_Mechanics_and_Waves";
+    window.print();
+    document.title = originalTitle;
+}
+    function toggleSolution(target, btn) {
+        const panel = typeof target === 'string'
+            ? document.getElementById(target)
+            : (btn ? btn.nextElementSibling : null);
+        if (!panel) return;
+        const isOpen = panel.style.display === 'block';
+        panel.style.display = isOpen ? 'none' : 'block';
+        if (btn) {
+            btn.textContent = isOpen ? 'Show Solution' : 'Hide Solution';
+        }
+    }
+    document.getElementById('downloadPdfBtn').addEventListener('click', function () {
+        window.print();
+    });
