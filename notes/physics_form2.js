@@ -13,15 +13,11 @@
             },
             chtml: {
                 scale: 1,
-                minScale: 0.8
+                minScale: 0.85,
+                matchFontHeight: true
             },
             svg: {
                 fontCache: 'global'
-            },
-            startup: {
-                pageReady() {
-                    return window.MathJax.startup.defaultPageReady();
-                }
             }
         };
     }
@@ -35,10 +31,15 @@
     }
 })();
 
-async function waitForMathJax(timeoutMs = 3000) {
+async function waitForMathJax(timeoutMs = 4000) {
     const start = Date.now();
     while (Date.now() - start < timeoutMs) {
         if (window.MathJax && typeof window.MathJax.typesetPromise === 'function') {
+            if (window.MathJax.startup && window.MathJax.startup.promise) {
+                try {
+                    await window.MathJax.startup.promise;
+                } catch (_) {}
+            }
             return true;
         }
         await new Promise((resolve) => setTimeout(resolve, 60));
@@ -52,9 +53,6 @@ window.reRenderMath = async function reRenderMath(targetEl) {
 
     try {
         const targets = targetEl ? [targetEl] : undefined;
-        if (typeof window.MathJax.typesetClear === 'function' && targetEl) {
-            window.MathJax.typesetClear(targets);
-        }
         await window.MathJax.typesetPromise(targets);
     } catch (err) {
         console.error('MathJax typeset error:', err);
@@ -90,7 +88,6 @@ window.toggleSolution = function toggleSolution(targetOrBtn, maybeBtn) {
     let isOpen;
 
     if (panel.classList.contains('solution-content')) {
-        // Clear any leftover inline display so CSS (.solution-content / .show) stays in control
         panel.style.display = '';
         isOpen = panel.classList.toggle('show');
         panel.classList.toggle('is-open', isOpen);
@@ -152,6 +149,8 @@ async function exportElementToPdf(element, fileName, button) {
         button.textContent = 'Preparing PDF...';
     }
 
+    await waitForMathJax();
+
     const pdfReady = await ensureHtml2PdfScript();
     if (!pdfReady) {
         if (button) {
@@ -162,10 +161,8 @@ async function exportElementToPdf(element, fileName, button) {
         return;
     }
 
-    await window.reRenderMath(element);
-
     const hiddenElements = [];
-    element.querySelectorAll('.pdf-action-bar, .topic-action-row, .solution-toggle, .toggle-sol-btn').forEach((el) => {
+    element.querySelectorAll('.pdf-action-bar, .topic-action-row, .solution-toggle, .toggle-sol-btn, mjx-assistive-mml').forEach((el) => {
         hiddenElements.push({ el, prevDisplay: el.style.display });
         el.style.display = 'none';
     });
@@ -179,13 +176,23 @@ async function exportElementToPdf(element, fileName, button) {
         }
     });
 
+    document.body.classList.add('pdf-exporting');
+
+    // Allow layout & MathJax glyphs to settle before html2canvas snapshot
+    await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+
     try {
         await window.html2pdf()
             .set({
                 margin: [8, 8, 8, 8],
                 filename: fileName,
-                image: { type: 'jpeg', quality: 0.98 },
-                html2canvas: { scale: 2, useCORS: true, logging: false },
+                image: { type: 'jpeg', quality: 0.96 },
+                html2canvas: {
+                    scale: 1.5,
+                    useCORS: true,
+                    logging: false,
+                    backgroundColor: '#ffffff'
+                },
                 jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' },
                 pagebreak: { mode: ['css', 'legacy'] }
             })
@@ -195,6 +202,7 @@ async function exportElementToPdf(element, fileName, button) {
         console.error('PDF export failed, falling back to print:', err);
         window.print();
     } finally {
+        document.body.classList.remove('pdf-exporting');
         hiddenSolutions.forEach((sol) => {
             sol.classList.remove('show');
         });
