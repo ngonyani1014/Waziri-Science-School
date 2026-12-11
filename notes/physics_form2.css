@@ -410,6 +410,18 @@ figcaption {
     }
 }
 
+/* PDF Export Helper Rules */
+.pdf-exporting mjx-assistive-mml {
+    display: none !important;
+}
+
+.pdf-exporting .solution-content.show,
+.pdf-exporting .solution-content.is-open {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+}
+
 /* Print & PDF Export Styles */
 @media print {
     .pdf-action-bar,
