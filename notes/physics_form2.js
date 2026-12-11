@@ -17,6 +17,11 @@
             },
             svg: {
                 fontCache: 'global'
+            },
+            startup: {
+                pageReady() {
+                    return window.MathJax.startup.defaultPageReady();
+                }
             }
         };
     }
@@ -30,50 +35,76 @@
     }
 })();
 
-window.reRenderMath = async function reRenderMath(targetEl) {
-    if (window.MathJax && typeof window.MathJax.typesetPromise === 'function') {
-        try {
-            const targets = targetEl ? [targetEl] : undefined;
-            await window.MathJax.typesetPromise(targets);
-        } catch (err) {
-            console.error('MathJax typeset error:', err);
+async function waitForMathJax(timeoutMs = 3000) {
+    const start = Date.now();
+    while (Date.now() - start < timeoutMs) {
+        if (window.MathJax && typeof window.MathJax.typesetPromise === 'function') {
+            return true;
         }
+        await new Promise((resolve) => setTimeout(resolve, 60));
+    }
+    return Boolean(window.MathJax && typeof window.MathJax.typesetPromise === 'function');
+}
+
+window.reRenderMath = async function reRenderMath(targetEl) {
+    const ready = await waitForMathJax();
+    if (!ready) return;
+
+    try {
+        const targets = targetEl ? [targetEl] : undefined;
+        if (typeof window.MathJax.typesetClear === 'function' && targetEl) {
+            window.MathJax.typesetClear(targets);
+        }
+        await window.MathJax.typesetPromise(targets);
+    } catch (err) {
+        console.error('MathJax typeset error:', err);
     }
 };
+
+function resolveButton(explicitBtn) {
+    if (explicitBtn && explicitBtn.nodeType === 1) return explicitBtn;
+    if (typeof window.event !== 'undefined' && window.event && window.event.target) {
+        return window.event.target.closest('button');
+    }
+    return null;
+}
 
 // Supports both toggleSolution(this) and toggleSolution('sol-id', this)
 window.toggleSolution = function toggleSolution(targetOrBtn, maybeBtn) {
     let panel = null;
-    let btn = null;
+    let btn = resolveButton(maybeBtn);
 
     if (typeof targetOrBtn === 'string') {
         panel = document.getElementById(targetOrBtn);
-        btn = maybeBtn || null;
     } else if (targetOrBtn && targetOrBtn.nodeType === 1) {
         btn = targetOrBtn;
         panel = btn.nextElementSibling;
         if (!panel || (!panel.classList.contains('solution-content') && !panel.classList.contains('solution-box'))) {
-            const parentBox = btn.closest('.example-box, .question-box');
+            const parentBox = btn.closest('.example-box, .question-box, article');
             panel = parentBox ? parentBox.querySelector('.solution-content, .solution-box') : null;
         }
     }
 
     if (!panel) return;
 
-    const usesClassToggle = panel.classList.contains('solution-content') && !panel.style.display;
     let isOpen;
 
-    if (usesClassToggle) {
+    if (panel.classList.contains('solution-content')) {
+        // Clear any leftover inline display so CSS (.solution-content / .show) stays in control
+        panel.style.display = '';
         isOpen = panel.classList.toggle('show');
+        panel.classList.toggle('is-open', isOpen);
     } else {
-        const currentlyOpen = panel.style.display === 'block' || panel.classList.contains('show');
-        panel.style.display = currentlyOpen ? 'none' : 'block';
-        panel.classList.toggle('show', !currentlyOpen);
-        isOpen = !currentlyOpen;
+        const currentlyHidden = panel.style.display === 'none' || panel.getAttribute('data-collapsed') === 'true';
+        isOpen = currentlyHidden;
+        panel.style.display = isOpen ? 'block' : 'none';
+        panel.setAttribute('data-collapsed', String(!isOpen));
+        panel.classList.toggle('show', isOpen);
     }
 
     if (btn) {
         btn.textContent = isOpen ? 'Hide Solution' : 'Show Solution';
+        btn.setAttribute('aria-expanded', String(isOpen));
     }
 
     if (isOpen) {
@@ -89,18 +120,46 @@ function sanitizeFileName(name, fallback = 'Physics_Notes') {
     return (cleaned || fallback) + '.pdf';
 }
 
+function ensureHtml2PdfScript() {
+    if (typeof window.html2pdf === 'function') {
+        return Promise.resolve(true);
+    }
+
+    return new Promise((resolve) => {
+        const existing = document.getElementById('html2pdf-script');
+        if (existing) {
+            existing.addEventListener('load', () => resolve(typeof window.html2pdf === 'function'), { once: true });
+            existing.addEventListener('error', () => resolve(false), { once: true });
+            return;
+        }
+
+        const script = document.createElement('script');
+        script.id = 'html2pdf-script';
+        script.async = true;
+        script.src = 'https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js';
+        script.onload = () => resolve(typeof window.html2pdf === 'function');
+        script.onerror = () => resolve(false);
+        document.head.appendChild(script);
+    });
+}
+
 async function exportElementToPdf(element, fileName, button) {
     if (!element) return;
-
-    if (typeof window.html2pdf !== 'function') {
-        window.print();
-        return;
-    }
 
     const originalText = button ? button.textContent : '';
     if (button) {
         button.disabled = true;
         button.textContent = 'Preparing PDF...';
+    }
+
+    const pdfReady = await ensureHtml2PdfScript();
+    if (!pdfReady) {
+        if (button) {
+            button.disabled = false;
+            button.textContent = originalText;
+        }
+        window.print();
+        return;
     }
 
     await window.reRenderMath(element);
@@ -111,14 +170,24 @@ async function exportElementToPdf(element, fileName, button) {
         el.style.display = 'none';
     });
 
+    const hiddenSolutions = [];
+    element.querySelectorAll('.solution-content').forEach((sol) => {
+        const wasShown = sol.classList.contains('show') || sol.classList.contains('is-open');
+        if (!wasShown) {
+            hiddenSolutions.push(sol);
+            sol.classList.add('show');
+        }
+    });
+
     try {
         await window.html2pdf()
             .set({
-                margin: 8,
+                margin: [8, 8, 8, 8],
                 filename: fileName,
                 image: { type: 'jpeg', quality: 0.98 },
                 html2canvas: { scale: 2, useCORS: true, logging: false },
-                jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }
+                jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' },
+                pagebreak: { mode: ['css', 'legacy'] }
             })
             .from(element)
             .save();
@@ -126,6 +195,9 @@ async function exportElementToPdf(element, fileName, button) {
         console.error('PDF export failed, falling back to print:', err);
         window.print();
     } finally {
+        hiddenSolutions.forEach((sol) => {
+            sol.classList.remove('show');
+        });
         hiddenElements.forEach(({ el, prevDisplay }) => {
             el.style.display = prevDisplay;
         });
@@ -138,10 +210,16 @@ async function exportElementToPdf(element, fileName, button) {
 
 window.downloadNotesPDF = function downloadNotesPDF(button) {
     const container = document.getElementById('allNotes') || document.querySelector('.notes-container');
-    exportElementToPdf(container, 'Physics_Form_5_Notes_Fluid_Mechanics_and_Waves.pdf', button);
+    exportElementToPdf(container, 'Physics_Notes_Complete.pdf', button);
 };
 
 document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('.solution-toggle, .toggle-sol-btn').forEach((btn) => {
+        if (!btn.hasAttribute('aria-expanded')) {
+            btn.setAttribute('aria-expanded', 'false');
+        }
+    });
+
     const allPdfBtn = document.getElementById('downloadPdfBtn');
     if (allPdfBtn) {
         allPdfBtn.addEventListener('click', function () {
