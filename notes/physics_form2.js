@@ -83,3 +83,17 @@ function downloadNotesPDF() {
     document.getElementById('downloadPdfBtn').addEventListener('click', function () {
         window.print();
     });
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    document.getElementById('downloadPdfBtn').addEventListener('click', function () {
+        const notesElement = document.querySelector('.notes-container');
+        html2pdf()
+            .set({
+                margin: 10,
+                filename: 'Physics_Form_5_Notes.pdf',
+                image: { type: 'jpeg', quality: 0.98 },
+                html2canvas: { scale: 2, useCORS: true },
+                jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }
+            })
+            .from(notesElement)
+            .save();
+    });
