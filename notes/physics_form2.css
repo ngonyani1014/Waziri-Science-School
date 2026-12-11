@@ -471,3 +471,62 @@ figcaption {
         break-before: page;
     }
 }
+/* Clean MathJax SVG sizing & PDF export stage */
+mjx-container[jax="SVG"] {
+    display: inline-block;
+    line-height: 0;
+    max-width: 100%;
+    vertical-align: middle;
+}
+
+.formula-box mjx-container[jax="SVG"],
+.equation-box mjx-container[jax="SVG"] {
+    display: block;
+    margin: 0 auto;
+}
+
+.pdf-export-stage {
+    position: fixed;
+    left: -10000px;
+    top: 0;
+    width: 800px;
+    background: #ffffff;
+    z-index: -1;
+}
+
+.pdf-export-stage .notes-container {
+    width: 800px;
+    max-width: 800px;
+    margin: 0;
+    padding: 16px;
+    box-shadow: none;
+    border: none;
+    border-radius: 0;
+}
+
+.pdf-export-stage .matching-table {
+    display: table;
+    width: 100%;
+    overflow-x: visible;
+}
+
+.pdf-export-stage .solution-content,
+.pdf-export-stage .solution-box {
+    display: block !important;
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+.pdf-export-stage .formula-box,
+.pdf-export-stage .equation-box,
+.pdf-export-stage .example-box,
+.pdf-export-stage .question-box,
+.pdf-export-stage .law-quote,
+.pdf-export-stage .card,
+.pdf-export-stage .note-image,
+.pdf-export-stage .question-figure,
+.pdf-export-stage tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
