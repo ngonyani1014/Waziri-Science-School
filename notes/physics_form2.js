@@ -1,4 +1,4 @@
-// physics_form2.js - Faster Two-Column PDF Export, MathJax v3 (SVG) & Solution Toggles
+// physics_form2.js - Fast Two-Column PDF Export, Quick Print, MathJax v3 (SVG) & Solution Toggles
 
 (function initMathJax() {
     if (!window.MathJax) {
@@ -36,7 +36,7 @@ async function waitForMathJax(timeoutMs = 3500) {
                 try {
                     await Promise.race([
                         window.MathJax.startup.promise,
-                        new Promise((r) => setTimeout(r, 1500))
+                        new Promise((resolve) => setTimeout(resolve, 1500))
                     ]);
                 } catch (_) {}
             }
@@ -137,6 +137,42 @@ window.toggleSolution = function toggleSolution(targetOrBtn, explicitBtn) {
     setSolutionState(panel, btn, !isCurrentlyOpen);
 };
 
+window.quickPrintNotes = function quickPrintNotes(button) {
+    const originalText = button ? button.textContent : '';
+    if (button) {
+        button.disabled = true;
+        button.textContent = 'Opening Print...';
+    }
+
+    const panels = Array.from(document.querySelectorAll('.solution-content, .solution-box'));
+    const prevStates = panels.map((panel) => ({
+        panel,
+        hadShow: panel.classList.contains('show'),
+        hadIsOpen: panel.classList.contains('is-open'),
+        prevDisplay: panel.style.display
+    }));
+
+    panels.forEach((panel) => {
+        panel.classList.add('show', 'is-open');
+        panel.style.display = 'block';
+    });
+
+    try {
+        window.print();
+    } finally {
+        prevStates.forEach(({ panel, hadShow, hadIsOpen, prevDisplay }) => {
+            panel.classList.toggle('show', hadShow);
+            panel.classList.toggle('is-open', hadIsOpen);
+            panel.style.display = prevDisplay;
+        });
+
+        if (button) {
+            button.disabled = false;
+            button.textContent = originalText;
+        }
+    }
+};
+
 function sanitizeFileName(name, fallback = 'Physics_Notes') {
     const cleaned = String(name || fallback)
         .trim()
@@ -188,7 +224,7 @@ function buildPdfStage(sourceElements) {
     sourceElements.forEach((el) => {
         const clone = el.cloneNode(true);
         clone
-            .querySelectorAll('.pdf-action-bar, .topic-action-row, .solution-toggle, .toggle-sol-btn, mjx-assistive-mml')
+            .querySelectorAll('.pdf-action-bar, .topic-action-row, .solution-toggle, .toggle-sol-btn, .quick-print-btn, mjx-assistive-mml')
             .forEach((node) => node.remove());
 
         clone.querySelectorAll('.solution-content, .solution-box').forEach((sol) => {
@@ -228,7 +264,6 @@ async function exportElementsToPdf(sourceElements, fileName, button) {
     try {
         await waitForImages(stage);
 
-        // Render MathJax tu ikiwa clone haina SVG zilizokwisha tengenezwa
         if (!stage.querySelector('mjx-container[jax="SVG"]')) {
             await window.reRenderMath(stage);
         }
@@ -298,6 +333,12 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         if (!btn.hasAttribute('onclick')) {
             btn.addEventListener('click', () => window.toggleSolution(btn));
+        }
+    });
+
+    document.querySelectorAll('.quick-print-btn').forEach((btn) => {
+        if (!btn.hasAttribute('onclick')) {
+            btn.addEventListener('click', () => window.quickPrintNotes(btn));
         }
     });
 
