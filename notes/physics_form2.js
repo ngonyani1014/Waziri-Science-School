@@ -1,6 +1,6 @@
-// physics_form2.js - Fast Two-Column PDF Export, Quick Print, MathJax v3 (SVG) & Solution Toggles
+// physics_form2.js - MathJax v3 (SVG), Solution Toggles, Quick Print & 2-Column PDF Export
 
-(function initMathJax() {
+(function setupMathJax() {
     if (!window.MathJax) {
         window.MathJax = {
             tex: {
@@ -28,7 +28,7 @@
     }
 })();
 
-async function waitForMathJax(timeoutMs = 3500) {
+async function waitForMathJax(timeoutMs = 5000) {
     const start = Date.now();
     while (Date.now() - start < timeoutMs) {
         if (window.MathJax && typeof window.MathJax.typesetPromise === 'function') {
@@ -58,25 +58,7 @@ window.reRenderMath = async function reRenderMath(targetEl) {
     }
 };
 
-async function waitForImages(container, timeoutMs = 1500) {
-    const imgs = Array.from(container.querySelectorAll('img'));
-    if (!imgs.length) return;
-
-    await Promise.race([
-        Promise.all(
-            imgs.map((img) => {
-                if (img.complete) return Promise.resolve();
-                return new Promise((resolve) => {
-                    img.addEventListener('load', resolve, { once: true });
-                    img.addEventListener('error', resolve, { once: true });
-                });
-            })
-        ),
-        new Promise((resolve) => setTimeout(resolve, timeoutMs))
-    ]);
-}
-
-function resolveSolutionPanel(targetOrBtn) {
+function findSolutionPanel(targetOrBtn) {
     if (typeof targetOrBtn === 'string') {
         return document.getElementById(targetOrBtn);
     }
@@ -88,34 +70,32 @@ function resolveSolutionPanel(targetOrBtn) {
         return btn.nextElementSibling;
     }
 
-    const wrapper = btn.closest('.example-box, .question-box, .card, article, section, div') || document;
-    return wrapper.querySelector('.solution-content, .solution-box');
+    const box = btn.closest('.example-box, .question-box, .card, article, section, div') || document;
+    return box.querySelector('.solution-content, .solution-box');
 }
 
-function setSolutionState(panel, btn, isOpen) {
-    if (!panel) return;
+function setSolutionsOpen(container, open) {
+    const panels = Array.from(container.querySelectorAll('.solution-content, .solution-box'));
+    const saved = panels.map((panel) => ({
+        panel,
+        hadShow: panel.classList.contains('show'),
+        hadOpen: panel.classList.contains('is-open'),
+        prevDisplay: panel.style.display
+    }));
 
-    if (panel.classList.contains('solution-content')) {
-        panel.style.display = '';
-        panel.classList.toggle('show', isOpen);
-        panel.classList.toggle('is-open', isOpen);
-    } else {
-        panel.style.display = isOpen ? 'block' : 'none';
-        panel.setAttribute('data-collapsed', String(!isOpen));
-        panel.classList.toggle('show', isOpen);
-        panel.classList.toggle('is-open', isOpen);
-    }
+    panels.forEach((panel) => {
+        panel.classList.toggle('show', open);
+        panel.classList.toggle('is-open', open);
+        panel.style.display = open ? 'block' : 'none';
+    });
 
-    if (btn) {
-        const showText = btn.dataset.showText || 'Show Solution';
-        const hideText = btn.dataset.hideText || 'Hide Solution';
-        btn.textContent = isOpen ? hideText : showText;
-        btn.setAttribute('aria-expanded', String(isOpen));
-    }
-
-    if (isOpen) {
-        window.reRenderMath(panel);
-    }
+    return () => {
+        saved.forEach(({ panel, hadShow, hadOpen, prevDisplay }) => {
+            panel.classList.toggle('show', hadShow);
+            panel.classList.toggle('is-open', hadOpen);
+            panel.style.display = prevDisplay;
+        });
+    };
 }
 
 window.toggleSolution = function toggleSolution(targetOrBtn, explicitBtn) {
@@ -126,62 +106,60 @@ window.toggleSolution = function toggleSolution(targetOrBtn, explicitBtn) {
               ? targetOrBtn
               : null;
 
-    const panel = resolveSolutionPanel(targetOrBtn);
+    const panel = findSolutionPanel(targetOrBtn);
     if (!panel) return;
 
-    const isCurrentlyOpen =
+    const shouldOpen = !(
         panel.classList.contains('show') ||
         panel.classList.contains('is-open') ||
-        panel.style.display === 'block';
+        panel.style.display === 'block'
+    );
 
-    setSolutionState(panel, btn, !isCurrentlyOpen);
+    panel.classList.toggle('show', shouldOpen);
+    panel.classList.toggle('is-open', shouldOpen);
+    panel.style.display = shouldOpen ? 'block' : 'none';
+
+    if (btn) {
+        const showLabel = btn.dataset.showText || 'Show Solution';
+        const hideLabel = btn.dataset.hideText || 'Hide Solution';
+        btn.textContent = shouldOpen ? hideLabel : showLabel;
+        btn.setAttribute('aria-expanded', String(shouldOpen));
+    }
+
+    if (shouldOpen) {
+        window.reRenderMath(panel);
+    }
 };
 
 window.quickPrintNotes = function quickPrintNotes(button) {
-    const originalText = button ? button.textContent : '';
+    const oldText = button ? button.textContent : '';
     if (button) {
         button.disabled = true;
         button.textContent = 'Opening Print...';
     }
 
-    const panels = Array.from(document.querySelectorAll('.solution-content, .solution-box'));
-    const prevStates = panels.map((panel) => ({
-        panel,
-        hadShow: panel.classList.contains('show'),
-        hadIsOpen: panel.classList.contains('is-open'),
-        prevDisplay: panel.style.display
-    }));
-
-    panels.forEach((panel) => {
-        panel.classList.add('show', 'is-open');
-        panel.style.display = 'block';
-    });
+    const restore = setSolutionsOpen(document, true);
 
     try {
         window.print();
     } finally {
-        prevStates.forEach(({ panel, hadShow, hadIsOpen, prevDisplay }) => {
-            panel.classList.toggle('show', hadShow);
-            panel.classList.toggle('is-open', hadIsOpen);
-            panel.style.display = prevDisplay;
-        });
-
+        restore();
         if (button) {
             button.disabled = false;
-            button.textContent = originalText;
+            button.textContent = oldText;
         }
     }
 };
 
-function sanitizeFileName(name, fallback = 'Physics_Notes') {
-    const cleaned = String(name || fallback)
+function makePdfFileName(title, fallback = 'Physics_Notes') {
+    const clean = String(title || fallback)
         .trim()
         .replace(/[^a-zA-Z0-9_-]+/g, '_')
         .replace(/^_+|_+$/g, '');
-    return `${cleaned || fallback}_2Col.pdf`;
+    return `${clean || fallback}_2Col.pdf`;
 }
 
-function ensureHtml2PdfScript(timeoutMs = 3500) {
+function loadHtml2Pdf(timeoutMs = 4000) {
     if (typeof window.html2pdf === 'function') {
         return Promise.resolve(true);
     }
@@ -207,31 +185,48 @@ function ensureHtml2PdfScript(timeoutMs = 3500) {
     ]);
 }
 
-function buildPdfStage(sourceElements) {
+async function waitForImages(root, timeoutMs = 2000) {
+    const imgs = Array.from(root.querySelectorAll('img'));
+    if (!imgs.length) return;
+
+    await Promise.race([
+        Promise.all(
+            imgs.map((img) => {
+                if (img.complete) return Promise.resolve();
+                return new Promise((resolve) => {
+                    img.addEventListener('load', resolve, { once: true });
+                    img.addEventListener('error', resolve, { once: true });
+                });
+            })
+        ),
+        new Promise((resolve) => setTimeout(resolve, timeoutMs))
+    ]);
+}
+
+function createExportStage(elements) {
     const stage = document.createElement('div');
     stage.className = 'pdf-export-stage two-column-pdf';
     stage.setAttribute('aria-hidden', 'true');
+    stage.style.cssText = [
+        'position:fixed',
+        'left:0',
+        'top:0',
+        'width:1000px',
+        'opacity:0.01',
+        'pointer-events:none',
+        'z-index:9999',
+        'background:#ffffff'
+    ].join(';');
 
-    stage.style.position = 'fixed';
-    stage.style.left = '0';
-    stage.style.top = '0';
-    stage.style.width = '1000px';
-    stage.style.opacity = '0.01';
-    stage.style.pointerEvents = 'none';
-    stage.style.zIndex = '9999';
-    stage.style.background = '#ffffff';
-
-    sourceElements.forEach((el) => {
+    elements.forEach((el) => {
         const clone = el.cloneNode(true);
         clone
-            .querySelectorAll('.pdf-action-bar, .topic-action-row, .solution-toggle, .toggle-sol-btn, .quick-print-btn, mjx-assistive-mml')
+            .querySelectorAll(
+                '.pdf-action-bar, .topic-action-row, .solution-toggle, .toggle-sol-btn, .quick-print-btn, mjx-assistive-mml'
+            )
             .forEach((node) => node.remove());
 
-        clone.querySelectorAll('.solution-content, .solution-box').forEach((sol) => {
-            sol.style.display = 'block';
-            sol.classList.add('show', 'is-open');
-        });
-
+        setSolutionsOpen(clone, true);
         stage.appendChild(clone);
     });
 
@@ -239,42 +234,40 @@ function buildPdfStage(sourceElements) {
     return stage;
 }
 
-async function exportElementsToPdf(sourceElements, fileName, button) {
-    const validElements = (Array.isArray(sourceElements) ? sourceElements : [sourceElements]).filter(Boolean);
-    if (!validElements.length) return;
+async function downloadPdfDirect(elements, fileName, button) {
+    const list = (Array.isArray(elements) ? elements : [elements]).filter(Boolean);
+    if (!list.length) return;
 
-    const originalText = button ? button.textContent : '';
+    const oldText = button ? button.textContent : '';
     if (button) {
         button.disabled = true;
         button.textContent = 'Generating PDF...';
     }
 
-    const pdfReady = await ensureHtml2PdfScript();
-    if (!pdfReady) {
+    const ready = await loadHtml2Pdf();
+    if (!ready) {
         if (button) {
             button.disabled = false;
-            button.textContent = originalText;
+            button.textContent = oldText;
         }
-        window.print();
+        window.quickPrintNotes(button);
         return;
     }
 
-    const stage = buildPdfStage(validElements);
+    const stage = createExportStage(list);
 
     try {
         await waitForImages(stage);
-
         if (!stage.querySelector('mjx-container[jax="SVG"]')) {
             await window.reRenderMath(stage);
         }
-
         await new Promise((resolve) => requestAnimationFrame(resolve));
 
         await window.html2pdf()
             .set({
                 margin: [8, 8, 8, 8],
                 filename: fileName,
-                image: { type: 'jpeg', quality: 0.72 },
+                image: { type: 'jpeg', quality: 0.75 },
                 html2canvas: {
                     scale: 1,
                     useCORS: true,
@@ -305,25 +298,24 @@ async function exportElementsToPdf(sourceElements, fileName, button) {
             .from(stage)
             .save();
     } catch (err) {
-        console.error('Fast PDF export fell back to print:', err);
-        window.print();
+        console.error('Direct PDF export error:', err);
+        window.quickPrintNotes(button);
     } finally {
         if (stage.parentNode) {
             stage.parentNode.removeChild(stage);
         }
         if (button) {
             button.disabled = false;
-            button.textContent = originalText;
+            button.textContent = oldText;
         }
     }
 }
 
 window.downloadNotesPDF = function downloadNotesPDF(button) {
-    const allContainers = Array.from(document.querySelectorAll('.notes-container'));
-    const firstTopic = allContainers[0];
-    const target = allContainers.length ? allContainers : document.getElementById('allNotes');
-    const rawTitle = firstTopic ? firstTopic.getAttribute('data-pdf-title') : 'Physics_Notes';
-    exportElementsToPdf(target, sanitizeFileName(rawTitle, 'Physics_Notes'), button);
+    const containers = Array.from(document.querySelectorAll('.notes-container'));
+    const target = containers.length ? containers : document.getElementById('allNotes');
+    const title = containers[0]?.getAttribute('data-pdf-title') || 'Physics_Notes';
+    downloadPdfDirect(target, makePdfFileName(title, 'Physics_Notes'), button);
 };
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -351,13 +343,13 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('.topic-download-btn').forEach((btn) => {
         if (!btn.hasAttribute('onclick')) {
             btn.addEventListener('click', () => {
-                const topicContainer =
+                const container =
                     btn.closest('.notes-container') ||
                     btn.closest('.topic-action-row')?.nextElementSibling;
-                if (!topicContainer) return;
+                if (!container) return;
 
-                const rawTitle = topicContainer.getAttribute('data-pdf-title') || 'Physics_Topic_Notes';
-                exportElementsToPdf(topicContainer, sanitizeFileName(rawTitle, 'Physics_Topic_Notes'), btn);
+                const title = container.getAttribute('data-pdf-title') || 'Physics_Topic_Notes';
+                downloadPdfDirect(container, makePdfFileName(title, 'Physics_Topic_Notes'), btn);
             });
         }
     });
