@@ -354,3 +354,26 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 });
+function setPrintTopic(topicValue) {
+    if (!topicValue || topicValue === "all") {
+        document.body.removeAttribute("data-print-topic");
+    } else {
+        document.body.setAttribute("data-print-topic", topicValue);
+    }
+}
+
+function printSelectedTopic() {
+    const selectEl = document.getElementById("topicPrintSelect");
+    const chosen = selectEl ? selectEl.value : "all";
+    setPrintTopic(chosen);
+
+    // Subiri kidogo ili CSS na MathJax (kama zipo) vitulie kisha ufungue print dialog
+    setTimeout(() => {
+        window.print();
+    }, 150);
+}
+
+// Rejesha hali ya kawaida baada ya kufunga dirisha la print
+window.addEventListener("afterprint", () => {
+    document.body.removeAttribute("data-print-topic");
+});
