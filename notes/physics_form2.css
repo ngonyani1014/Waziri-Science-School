@@ -1,5 +1,5 @@
 /* =========================================================
-   physics_form2.css - Merged Notes, Solutions & PDF/Print Style
+   style.css - Form 5 Physics Notes, Solutions & PDF/Print Style
    ========================================================= */
 
 :root {
@@ -46,19 +46,48 @@ body {
 }
 
 /* =========================================================
-   PDF ACTION BARS & BUTTONS
+   PDF & PRINT ACTION BARS & BUTTONS
    ========================================================= */
 .pdf-action-bar {
     max-width: 800px;
     margin: 0 auto 14px auto;
     display: flex;
     justify-content: flex-end;
+    gap: 8px;
+    flex-wrap: wrap;
 }
 
 .topic-action-row {
     display: flex;
     justify-content: flex-end;
     margin-bottom: 12px;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.quick-print-btn {
+    background-color: var(--solution-btn);
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 9px 14px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.12);
+    transition: background-color 0.2s ease, opacity 0.2s ease;
+}
+
+.quick-print-btn:hover {
+    background-color: var(--solution-border);
+}
+
+.quick-print-btn:disabled {
+    opacity: 0.65;
+    cursor: wait;
 }
 
 .download-pdf-btn,
@@ -441,7 +470,8 @@ mjx-container[jax="SVG"] {
     .pdf-action-bar,
     .topic-action-row,
     .solution-toggle,
-    .toggle-sol-btn {
+    .toggle-sol-btn,
+    .quick-print-btn {
         display: none !important;
     }
 
