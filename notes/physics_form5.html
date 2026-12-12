@@ -5,87 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Physics Form 5 Notes</title>
     <link rel="stylesheet" href="physics_form2.css">
-
-    <!-- MathJax v3 -->
-    <script>
-      window.MathJax = {
-        tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
-      };
-    </script>
-    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-
-    <style>
-        .pdf-action-bar {
-            display: flex;
-            justify-content: flex-end;
-            max-width: 900px;
-            margin: 15px auto 0 auto;
-            padding: 0 15px;
-        }
-
-        .download-pdf-btn {
-            background-color: #1a56db;
-            color: #ffffff;
-            border: none;
-            padding: 10px 18px;
-            font-size: 15px;
-            font-weight: 600;
-            border-radius: 6px;
-            cursor: pointer;
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
-            transition: background-color 0.2s ease;
-        }
-
-        .download-pdf-btn:hover {
-            background-color: #1e429f;
-        }
-
-        @media print {
-            .pdf-action-bar,
-            .solution-toggle,
-            .toggle-sol-btn {
-                display: none !important;
-            }
-
-            .solution-content,
-            .solution-box {
-                display: block !important;
-            }
-
-            body {
-                background: #ffffff !important;
-                margin: 0;
-                padding: 0;
-            }
-
-            .notes-container {
-                box-shadow: none !important;
-                border: none !important;
-                width: 100% !important;
-                max-width: 100% !important;
-                margin: 0 !important;
-                padding: 0 !important;
-            }
-
-            .formula-box,
-            .example-box,
-            .question-box,
-            .law-quote,
-            .note-image,
-            table {
-                break-inside: avoid;
-                page-break-inside: avoid;
-            }
-
-            .notes-container + .notes-container {
-                page-break-before: always;
-                break-before: page;
-            }
-        }
-    </style>
 </head>
 <body>
 
@@ -4710,22 +4629,6 @@
     <span>Contact#: 0782469810</span>
 </div>
 
-<script>
-    function toggleSolution(target, btn) {
-        const panel = typeof target === 'string'
-            ? document.getElementById(target)
-            : (btn ? btn.nextElementSibling : null);
-        if (!panel) return;
-        const isOpen = panel.style.display === 'block';
-        panel.style.display = isOpen ? 'none' : 'block';
-        if (btn) {
-            btn.textContent = isOpen ? 'Show Solution' : 'Hide Solution';
-        }
-    }
-
-    document.getElementById('downloadPdfBtn').addEventListener('click', function () {
-        window.print();
-    });
-</script>
+<script src="physics_form2.js"></script>
 </body>
 </html>
