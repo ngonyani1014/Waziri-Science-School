@@ -8,27 +8,20 @@
     <script src="physics_form2.js" defer></script>
 </head>
 <body>
-
-    <!-- Bar Kuu ya Juu: Quick Print / PDF & 2-Column PDF Export -->
+   <div id="allNotes">
     <div class="pdf-action-bar">
-        <button type="button" class="quick-print-btn" onclick="quickPrintNotes(this)">
-            Quick Print / PDF
-        </button>
-        <button type="button" id="downloadPdfBtn" class="download-pdf-btn" onclick="downloadNotesPDF(this)">
-            Download 2-Col PDF
+        <label for="topicPrintSelect"><strong>Select the topic:</strong></label>
+        <select id="topicPrintSelect" onchange="setPrintTopic(this.value)">
+            <option value="all">Mada Zote (All Topics)</option>
+            <option value="topic-05">TOPIC-05: Fluid Mechanics</option>
+            <option value="topic-07">TOPIC-07: Oscillations and Waves</option>
+        </select>
+        <button type="button" class="quick-print-btn" onclick="printSelectedTopic()">
+            Print/download
         </button>
     </div>
-
-    <div id="allNotes">
-
         <!-- MADA YA 1: FLUID MECHANICS -->
         <section class="notes-container" data-pdf-title="Form5_Physics_Fluid_Mechanics_Surface_Tension">
-            <div class="topic-action-row">
-                <button type="button" class="topic-download-btn">
-                    Download Topic PDF
-                </button>
-            </div>
-
             <!-- Topic Header -->
             <div class="topic-header">
                 <h2>TOPIC-05: FLUID MECHANICS</h2>
@@ -822,18 +815,12 @@
             </div>
         </section>
 
-        <!-- MADA YA 2: OSCILLATIONS AND WAVES -->
-        <section class="notes-container" data-pdf-title="Form5_Physics_Oscillations_And_Waves">
-            <div class="topic-action-row">
-                <button type="button" class="topic-download-btn">
-                    Download Topic PDF
-                </button>
-            </div>
-
-            <div class="topic-header">
-                <h2>TOPIC-07: OSCILLATIONS AND WAVES</h2>
-                <h3>7.1: Simple Harmonic Motion</h3>
-            </div>
+    <!-- TOPIC 01: STATIC ELECTRICITY -->
+    <div class="notes-container">
+        <div class="topic-header">
+            <h2>TOPIC-07: OSCILLATIONS AND WAVES</h2>
+            <h3>7.1: Simple Harmonic Motion</h3>
+        </div>
             <h4>The Concept of Vibration</h4>
             <p>
                 <strong>Vibration</strong> is a repetitive, back-and-forth (oscillatory) motion of an object or particle about a central <strong>equilibrium (rest) position</strong>. Vibrations are the origin of mechanical waves and sound.
