@@ -9,24 +9,22 @@
 </head>
 <body>
    <div id="allNotes">
-    <div class="pdf-action-bar">
-        <label for="topicPrintSelect"><strong>Select the topic:</strong></label>
-        <select id="topicPrintSelect" onchange="setPrintTopic(this.value)">
-            <option value="all">Mada Zote (All Topics)</option>
-            <option value="topic-05">TOPIC-05: Fluid Mechanics</option>
-            <option value="topic-07">TOPIC-07: Oscillations and Waves</option>
-        </select>
-        <button type="button" class="quick-print-btn" onclick="printSelectedTopic()">
-            Print/download
-        </button>
-    </div>
-        <!-- MADA YA 1: FLUID MECHANICS -->
-        <section class="notes-container" data-pdf-title="Form5_Physics_Fluid_Mechanics_Surface_Tension">
-            <!-- Topic Header -->
-            <div class="topic-header">
-                <h2>TOPIC-05: FLUID MECHANICS</h2>
-                <h3>5.1: Surface Tension</h3>
-            </div>
+   <div class="pdf-action-bar">
+    <label for="topicPrintSelect"><strong>Select the topic:</strong></label>
+    <select id="topicPrintSelect" onchange="setPrintTopic(this.value)">
+        <option value="all">Mada Zote (All Topics)</option>
+        <option value="topic-05">TOPIC-05: Fluid Mechanics</option>
+        <option value="topic-07">TOPIC-07: Oscillations and Waves</option>
+    </select>
+    <button type="button" class="quick-print-btn" onclick="printSelectedTopic(this)">
+        Print/download
+    </button>
+</div>
+  <div class="notes-container">
+      <div class="topic-header">
+          <h2>TOPIC-05: FLUID MECHANICS </h2>
+          <h3>7.1: Surface Tension </h3>
+      </div>
             <p>Fluid mechanics is the branch of physics and engineering that studies how fluids—liquids, gases, and plasmas—behave both at rest and in motion, as well as the forces acting on them or exerted by them. Unlike a solid, a fluid continuously deforms (flows) under even the smallest shear stress.</p>
             <p><strong>Why It Matters</strong></p>
             <p>Fluid mechanics underpins water supply and irrigation pipes, aircraft and vehicle aerodynamics, weather and ocean currents, blood circulation, and hydraulic machinery.</p>
@@ -813,7 +811,7 @@
                 <span>Author &amp; Designer(IT): Waziri.R.Ngonyani</span>
                 <span>Contact#: 0782469810</span>
             </div>
-        </section>
+            </div>
 
     <!-- TOPIC 01: STATIC ELECTRICITY -->
     <div class="notes-container">
