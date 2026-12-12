@@ -514,27 +514,22 @@ mjx-container[jax="SVG"] {
         break-before: page;
     }
 }
+/* Keep MathJax / formula blocks at normal weight */
+mjx-container,
+mjx-container *,
+.equation-box,
+.formula,
+.math-display {
+    font-weight: 400 !important;
+}
+
 @media print {
-    /* Ficha bar ya kuchagua na vifungo wakati wa ku-print */
-    .pdf-action-bar,
-    .topic-action-row,
-    .toggle-sol-btn,
-    .solution-toggle {
-        display: none !important;
-    }
-
-    /* Kama topic maalum imechaguliwa, ficha sections zingine zote */
-    body[data-print-topic="topic-05"] section.notes-container:not([data-topic="topic-05"]),
-    body[data-print-topic="topic-07"] section.notes-container:not([data-topic="topic-07"]) {
-        display: none !important;
-    }
-
-    /* Hakikisha topic iliyochaguliwa inaanza vizuri ukurasa wa kwanza */
-    section.notes-container {
-        break-inside: avoid-page;
-        page-break-inside: avoid;
-        margin: 0;
-        padding: 0;
-        box-shadow: none;
+    mjx-container,
+    mjx-container *,
+    .equation-box,
+    .formula,
+    .math-display {
+        font-weight: 400 !important;
+        -webkit-font-smoothing: antialiased;
     }
 }
