@@ -1,4 +1,4 @@
-// physics_form2.js - MathJax v3 (SVG), Solution Toggles, Quick Print & 2-Column PDF Export
+// physics_form2.js - MathJax v3 (SVG), Solution Toggles, Topic Print & 2-Column PDF Export
 
 (function setupMathJax() {
     if (!window.MathJax) {
@@ -28,6 +28,16 @@
     }
 })();
 
+let activePrintCleanup = null;
+
+function normalizeMathWeight(root = document) {
+    root.querySelectorAll('.formula-box, .equation-box, mjx-container, mjx-container *').forEach((el) => {
+        if (el.style) {
+            el.style.fontWeight = '400';
+        }
+    });
+}
+
 async function waitForMathJax(timeoutMs = 5000) {
     const start = Date.now();
     while (Date.now() - start < timeoutMs) {
@@ -53,6 +63,7 @@ window.reRenderMath = async function reRenderMath(targetEl) {
 
     try {
         await window.MathJax.typesetPromise(targetEl ? [targetEl] : undefined);
+        normalizeMathWeight(targetEl || document);
     } catch (err) {
         console.error('MathJax typeset error:', err);
     }
@@ -131,24 +142,99 @@ window.toggleSolution = function toggleSolution(targetOrBtn, explicitBtn) {
     }
 };
 
-window.quickPrintNotes = function quickPrintNotes(button) {
-    const oldText = button ? button.textContent : '';
-    if (button) {
-        button.disabled = true;
-        button.textContent = 'Opening Print...';
+function getTopicContainers() {
+    return Array.from(document.querySelectorAll('#allNotes .notes-container, .notes-container'));
+}
+
+function resolveSelectedTopicContainers(selectedValue = 'all') {
+    const containers = getTopicContainers();
+    if (!selectedValue || selectedValue === 'all') {
+        return containers;
     }
 
-    const restore = setSolutionsOpen(document, true);
+    const matched = containers.filter((el) => {
+        if (el.id === selectedValue) return true;
+        if (el.dataset.topic === selectedValue) return true;
+        const headingText = el.querySelector('.topic-header h2')?.textContent || '';
+        return headingText.toUpperCase().includes(String(selectedValue).toUpperCase());
+    });
+
+    return matched.length ? matched : containers;
+}
+
+window.setPrintTopic = function setPrintTopic(topicId) {
+    const select = document.getElementById('topicPrintSelect');
+    const chosen = topicId || (select ? select.value : 'all');
+    if (select && select.value !== chosen) {
+        select.value = chosen;
+    }
+    document.body.setAttribute('data-selected-topic', chosen);
+};
+
+function applyTopicPrintFilter(selectedValue) {
+    const allContainers = getTopicContainers();
+    const selectedContainers = new Set(resolveSelectedTopicContainers(selectedValue));
+
+    allContainers.forEach((container) => {
+        const isSelected = selectedContainers.has(container);
+        container.classList.toggle('print-skip-topic', !isSelected);
+    });
+}
+
+function clearTopicPrintFilter() {
+    getTopicContainers().forEach((container) => {
+        container.classList.remove('print-skip-topic');
+    });
+}
+
+window.printSelectedTopic = function printSelectedTopic(button) {
+    const select = document.getElementById('topicPrintSelect');
+    const selectedTopic = select ? select.value : 'all';
+    const btn =
+        button ||
+        document.querySelector('.pdf-action-bar .quick-print-btn') ||
+        null;
+
+    const oldText = btn ? btn.textContent : '';
+    if (btn) {
+        btn.disabled = true;
+        btn.textContent = 'Opening Print...';
+    }
+
+    if (typeof activePrintCleanup === 'function') {
+        activePrintCleanup();
+        activePrintCleanup = null;
+    }
+
+    applyTopicPrintFilter(selectedTopic);
+    const restoreSolutions = setSolutionsOpen(document, true);
+    normalizeMathWeight(document);
+
+    activePrintCleanup = () => {
+        clearTopicPrintFilter();
+        restoreSolutions();
+        normalizeMathWeight(document);
+        if (btn) {
+            btn.disabled = false;
+            btn.textContent = oldText;
+        }
+        activePrintCleanup = null;
+    };
 
     try {
         window.print();
     } finally {
-        restore();
-        if (button) {
-            button.disabled = false;
-            button.textContent = oldText;
-        }
+        // Defer cleanup slightly so print preview captures expanded solutions and filtered topics
+        setTimeout(() => {
+            if (typeof activePrintCleanup === 'function') {
+                activePrintCleanup();
+            }
+        }, 250);
     }
+};
+
+window.quickPrintNotes = function quickPrintNotes(button) {
+    window.printSelectedTopic(button);
 };
 
 function makePdfFileName(title, fallback = 'Physics_Notes') {
@@ -227,6 +313,7 @@ function createExportStage(elements) {
             .forEach((node) => node.remove());
 
         setSolutionsOpen(clone, true);
+        normalizeMathWeight(clone);
         stage.appendChild(clone);
     });
 
@@ -261,6 +348,7 @@ async function downloadPdfDirect(elements, fileName, button) {
         if (!stage.querySelector('mjx-container[jax="SVG"]')) {
             await window.reRenderMath(stage);
         }
+        normalizeMathWeight(stage);
         await new Promise((resolve) => requestAnimationFrame(resolve));
 
         await window.html2pdf()
@@ -312,25 +400,32 @@ async function downloadPdfDirect(elements, fileName, button) {
 }
 
 window.downloadNotesPDF = function downloadNotesPDF(button) {
-    const containers = Array.from(document.querySelectorAll('.notes-container'));
+    const select = document.getElementById('topicPrintSelect');
+    const selectedTopic = select ? select.value : 'all';
+    const containers = resolveSelectedTopicContainers(selectedTopic);
     const target = containers.length ? containers : document.getElementById('allNotes');
     const title = containers[0]?.getAttribute('data-pdf-title') || 'Physics_Notes';
     downloadPdfDirect(target, makePdfFileName(title, 'Physics_Notes'), button);
 };
 
+window.addEventListener('afterprint', () => {
+    if (typeof activePrintCleanup === 'function') {
+        activePrintCleanup();
+    } else {
+        clearTopicPrintFilter();
+        normalizeMathWeight(document);
+    }
+});
+
 document.addEventListener('DOMContentLoaded', () => {
+    normalizeMathWeight(document);
+
     document.querySelectorAll('.solution-toggle, .toggle-sol-btn').forEach((btn) => {
         if (!btn.hasAttribute('aria-expanded')) {
             btn.setAttribute('aria-expanded', 'false');
         }
         if (!btn.hasAttribute('onclick')) {
             btn.addEventListener('click', () => window.toggleSolution(btn));
-        }
-    });
-
-    document.querySelectorAll('.quick-print-btn').forEach((btn) => {
-        if (!btn.hasAttribute('onclick')) {
-            btn.addEventListener('click', () => window.quickPrintNotes(btn));
         }
     });
 
@@ -353,27 +448,4 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         }
     });
-});
-function setPrintTopic(topicValue) {
-    if (!topicValue || topicValue === "all") {
-        document.body.removeAttribute("data-print-topic");
-    } else {
-        document.body.setAttribute("data-print-topic", topicValue);
-    }
-}
-
-function printSelectedTopic() {
-    const selectEl = document.getElementById("topicPrintSelect");
-    const chosen = selectEl ? selectEl.value : "all";
-    setPrintTopic(chosen);
-
-    // Subiri kidogo ili CSS na MathJax (kama zipo) vitulie kisha ufungue print dialog
-    setTimeout(() => {
-        window.print();
-    }, 150);
-}
-
-// Rejesha hali ya kawaida baada ya kufunga dirisha la print
-window.addEventListener("afterprint", () => {
-    document.body.removeAttribute("data-print-topic");
 });
