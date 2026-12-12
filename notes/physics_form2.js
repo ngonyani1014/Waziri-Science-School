@@ -1,4 +1,4 @@
-// physics_form2.js - Direct Two-Column PDF Download with html2pdf.js, MathJax v3 (SVG) & Solution Toggles
+// physics_form2.js - Faster Two-Column PDF Export, MathJax v3 (SVG) & Solution Toggles
 
 (function initMathJax() {
     if (!window.MathJax) {
@@ -28,18 +28,21 @@
     }
 })();
 
-async function waitForMathJax(timeoutMs = 7000) {
+async function waitForMathJax(timeoutMs = 3500) {
     const start = Date.now();
     while (Date.now() - start < timeoutMs) {
         if (window.MathJax && typeof window.MathJax.typesetPromise === 'function') {
             if (window.MathJax.startup && window.MathJax.startup.promise) {
                 try {
-                    await window.MathJax.startup.promise;
+                    await Promise.race([
+                        window.MathJax.startup.promise,
+                        new Promise((r) => setTimeout(r, 1500))
+                    ]);
                 } catch (_) {}
             }
             return true;
         }
-        await new Promise((resolve) => setTimeout(resolve, 60));
+        await new Promise((resolve) => setTimeout(resolve, 50));
     }
     return Boolean(window.MathJax && typeof window.MathJax.typesetPromise === 'function');
 }
@@ -55,7 +58,7 @@ window.reRenderMath = async function reRenderMath(targetEl) {
     }
 };
 
-async function waitForImages(container, timeoutMs = 3000) {
+async function waitForImages(container, timeoutMs = 1500) {
     const imgs = Array.from(container.querySelectorAll('img'));
     if (!imgs.length) return;
 
@@ -142,27 +145,30 @@ function sanitizeFileName(name, fallback = 'Physics_Notes') {
     return `${cleaned || fallback}_2Col.pdf`;
 }
 
-function ensureHtml2PdfScript() {
+function ensureHtml2PdfScript(timeoutMs = 3500) {
     if (typeof window.html2pdf === 'function') {
         return Promise.resolve(true);
     }
 
-    return new Promise((resolve) => {
-        const existing = document.getElementById('html2pdf-script');
-        if (existing) {
-            existing.addEventListener('load', () => resolve(typeof window.html2pdf === 'function'), { once: true });
-            existing.addEventListener('error', () => resolve(false), { once: true });
-            return;
-        }
+    return Promise.race([
+        new Promise((resolve) => {
+            const existing = document.getElementById('html2pdf-script');
+            if (existing) {
+                existing.addEventListener('load', () => resolve(typeof window.html2pdf === 'function'), { once: true });
+                existing.addEventListener('error', () => resolve(false), { once: true });
+                return;
+            }
 
-        const script = document.createElement('script');
-        script.id = 'html2pdf-script';
-        script.async = true;
-        script.src = 'https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js';
-        script.onload = () => resolve(typeof window.html2pdf === 'function');
-        script.onerror = () => resolve(false);
-        document.head.appendChild(script);
-    });
+            const script = document.createElement('script');
+            script.id = 'html2pdf-script';
+            script.async = true;
+            script.src = 'https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js';
+            script.onload = () => resolve(typeof window.html2pdf === 'function');
+            script.onerror = () => resolve(false);
+            document.head.appendChild(script);
+        }),
+        new Promise((resolve) => setTimeout(() => resolve(typeof window.html2pdf === 'function'), timeoutMs))
+    ]);
 }
 
 function buildPdfStage(sourceElements) {
@@ -170,7 +176,6 @@ function buildPdfStage(sourceElements) {
     stage.className = 'pdf-export-stage two-column-pdf';
     stage.setAttribute('aria-hidden', 'true');
 
-    // Weka stage ndani ya viewport kwa uwazi mdogo ili html2canvas ichore safu mbili na SVG bila kukata
     stage.style.position = 'fixed';
     stage.style.left = '0';
     stage.style.top = '0';
@@ -208,9 +213,7 @@ async function exportElementsToPdf(sourceElements, fileName, button) {
         button.textContent = 'Generating PDF...';
     }
 
-    await waitForMathJax();
     const pdfReady = await ensureHtml2PdfScript();
-
     if (!pdfReady) {
         if (button) {
             button.disabled = false;
@@ -224,16 +227,21 @@ async function exportElementsToPdf(sourceElements, fileName, button) {
 
     try {
         await waitForImages(stage);
-        await window.reRenderMath(stage);
-        await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(resolve, 150))));
+
+        // Render MathJax tu ikiwa clone haina SVG zilizokwisha tengenezwa
+        if (!stage.querySelector('mjx-container[jax="SVG"]')) {
+            await window.reRenderMath(stage);
+        }
+
+        await new Promise((resolve) => requestAnimationFrame(resolve));
 
         await window.html2pdf()
             .set({
                 margin: [8, 8, 8, 8],
                 filename: fileName,
-                image: { type: 'jpeg', quality: 0.88 },
+                image: { type: 'jpeg', quality: 0.72 },
                 html2canvas: {
-                    scale: 1.25,
+                    scale: 1,
                     useCORS: true,
                     allowTaint: true,
                     logging: false,
@@ -262,7 +270,7 @@ async function exportElementsToPdf(sourceElements, fileName, button) {
             .from(stage)
             .save();
     } catch (err) {
-        console.error('Direct PDF download failed, falling back to print:', err);
+        console.error('Fast PDF export fell back to print:', err);
         window.print();
     } finally {
         if (stage.parentNode) {
