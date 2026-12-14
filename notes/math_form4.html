@@ -693,7 +693,152 @@
         <p>Since $\det(M) = 0$, $M$ is a <strong>singular matrix</strong> and has no inverse.</p>
     </div>
 
-   
+
+        <!-- SECTION 1: INVERSE OF A MATRIX -->
+        <div class="section-header">
+            <h3>1. Inverse of a Matrix</h3>
+        </div>
+        <p>
+            Let $A$ be a square matrix of order $n \times n$. Matrix $A$ is said to be <strong>invertible</strong> (or <strong>non-singular</strong>) if there exists a square matrix $B$ of the same order $n \times n$ such that:
+        </p>
+
+        <div class="formula-box">
+            $$AB = BA = I_n$$
+        </div>
+
+        <p>
+            where $I_n$ is the $n \times n$ identity matrix. The matrix $B$ is called the <strong>inverse of $A$</strong>, denoted by $A^{-1}$. If no such matrix exists (which occurs when $\det(A) = 0$), $A$ is called <strong>singular</strong> (non-invertible).
+        </p>
+
+        <h4>Proof: Uniqueness of the Inverse</h4>
+        <div class="law-quote">
+            If a matrix $A$ has an inverse, that inverse is unique.
+        </div>
+        <p><strong>Proof:</strong></p>
+        <ol>
+            <li>Suppose $B$ and $C$ are both inverses of $A$.</li>
+            <li>By definition of an inverse, $AC = I$ and $BA = I$.</li>
+            <li>Consider $B$:
+                $$B = BI = B(AC)$$
+            </li>
+            <li>By associativity of matrix multiplication:
+                $$B = (BA)C = IC = C$$
+            </li>
+        </ol>
+        <p>Therefore, $B = C$, proving that the inverse of a matrix is unique.</p>
+
+        <h4>Inverse of a $2 \times 2$ Matrix</h4>
+        <p>
+            For a $2 \times 2$ matrix $A = \begin{pmatrix} a &amp; b \\ c &amp; d \end{pmatrix}$, its determinant is $\det(A) = ad - bc$. If $\det(A) \neq 0$, then:
+        </p>
+
+        <div class="formula-box">
+            $$A^{-1} = \frac{1}{ad - bc}\begin{pmatrix} d &amp; -b \\ -c &amp; a \end{pmatrix}$$
+        </div>
+
+        <p><strong>Verification (Proof for $2 \times 2$):</strong></p>
+        <p>
+            Multiply $A$ by $\frac{1}{ad - bc}\begin{pmatrix} d &amp; -b \\ -c &amp; a \end{pmatrix}$:
+        </p>
+        <div class="formula-box">
+            $$A \cdot \frac{1}{ad - bc}\begin{pmatrix} d &amp; -b \\ -c &amp; a \end{pmatrix} = \frac{1}{ad - bc}\begin{pmatrix} ad - bc &amp; -ab + ab \\ cd - dc &amp; -bc + ad \end{pmatrix} = \frac{1}{ad - bc}\begin{pmatrix} ad - bc &amp; 0 \\ 0 &amp; ad - bc \end{pmatrix} = \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{pmatrix} = I_2$$
+        </div>
+        <p>Similarly, multiplying in reverse order gives $I_2$, confirming the formula.</p>
+
+        <div class="example-box">
+            <strong>Worked Example:</strong> Find the inverse of $A = \begin{pmatrix} 4 &amp; 3 \\ 2 &amp; 2 \end{pmatrix}$.<br><br>
+            <strong>Solution:</strong><br>
+            First find the determinant: $\det(A) = (4)(2) - (3)(2) = 8 - 6 = 2 \neq 0$.<br>
+            Swap the main diagonal entries ($4$ and $2$) and change the signs of the off-diagonal entries ($3$ and $2$):<br>
+            $$A^{-1} = \frac{1}{2}\begin{pmatrix} 2 &amp; -3 \\ -2 &amp; 4 \end{pmatrix} = \begin{pmatrix} 1 &amp; -\frac{3}{2} \\ -1 &amp; 2 \end{pmatrix}$$
+        </div>
+
+        <!-- SECTION 2: PROPERTIES OF INVERSE OF A MATRIX -->
+        <div class="section-header">
+            <h3>2. Properties of the Inverse of a Matrix</h3>
+        </div>
+
+        <p>
+            Throughout this section, assume $A$ and $B$ are invertible $n \times n$ matrices and $k$ is a non-zero scalar.
+        </p>
+
+        <table class="matching-table">
+            <thead>
+                <tr>
+                    <th>Property</th>
+                    <th>Formula</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Inverse of the inverse</td>
+                    <td>$(A^{-1})^{-1} = A$</td>
+                </tr>
+                <tr>
+                    <td>Reversal law for products</td>
+                    <td>$(AB)^{-1} = B^{-1}A^{-1}$</td>
+                </tr>
+                <tr>
+                    <td>Transpose of the inverse</td>
+                    <td>$(A^T)^{-1} = (A^{-1})^T$</td>
+                </tr>
+                <tr>
+                    <td>Scalar multiple of inverse</td>
+                    <td>$(kA)^{-1} = \dfrac{1}{k}A^{-1}$</td>
+                </tr>
+                <tr>
+                    <td>Determinant of the inverse</td>
+                    <td>$\det(A^{-1}) = \dfrac{1}{\det(A)}$</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h4>Proofs of Key Properties</h4>
+
+        <p><strong>1. Inverse of the Inverse: $(A^{-1})^{-1} = A$</strong></p>
+        <p>
+            By definition of $A^{-1}$, we have $A^{-1}A = I$ and $AA^{-1} = I$. This shows that $A$ itself acts as the inverse of $A^{-1}$. Since inverses are unique, $(A^{-1})^{-1} = A$.
+        </p>
+
+        <p><strong>2. Reversal Law for Products: $(AB)^{-1} = B^{-1}A^{-1}$</strong></p>
+        <p>
+            To prove that $B^{-1}A^{-1}$ is the inverse of $AB$, we multiply $(AB)$ and $(B^{-1}A^{-1})$:
+        </p>
+        <div class="formula-box">
+            $$(AB)(B^{-1}A^{-1}) = A(BB^{-1})A^{-1} = A(I)A^{-1} = AA^{-1} = I$$
+        </div>
+        <p>
+            Likewise, $(B^{-1}A^{-1})(AB) = B^{-1}(A^{-1}A)B = B^{-1}(I)B = B^{-1}B = I$. Because both products equal $I$, $(AB)^{-1} = B^{-1}A^{-1}$.
+        </p>
+
+        <p><strong>3. Transpose of the Inverse: $(A^T)^{-1} = (A^{-1})^T$</strong></p>
+        <p>
+            Start with $AA^{-1} = I$ and take the transpose of both sides using $(XY)^T = Y^T X^T$ and $I^T = I$:
+        </p>
+        <div class="formula-box">
+            $$(AA^{-1})^T = I^T \implies (A^{-1})^T A^T = I$$
+        </div>
+        <p>
+            Similarly, from $A^{-1}A = I$, taking transposes gives $A^T (A^{-1})^T = I$. Therefore, $(A^T)^{-1} = (A^{-1})^T$.
+        </p>
+
+        <p><strong>4. Scalar Multiple of Inverse: $(kA)^{-1} = \dfrac{1}{k}A^{-1}$ (for $k \neq 0$)</strong></p>
+        <div class="formula-box">
+            $$(kA)\left(\frac{1}{k}A^{-1}\right) = \left(k \cdot \frac{1}{k}\right)(AA^{-1}) = 1 \cdot I = I$$
+        </div>
+        <p>
+            And $\left(\frac{1}{k}A^{-1}\right)(kA) = \left(\frac{1}{k} \cdot k\right)(A^{-1}A) = I$, so $(kA)^{-1} = \frac{1}{k}A^{-1}$.
+        </p>
+
+        <p><strong>5. Determinant of the Inverse: $\det(A^{-1}) = \dfrac{1}{\det(A)}$</strong></p>
+        <p>
+            Using $AA^{-1} = I$ and the multiplicative property of determinants $\det(XY) = \det(X)\det(Y)$:
+        </p>
+        <div class="formula-box">
+            $$\det(AA^{-1}) = \det(I) \implies \det(A)\det(A^{-1}) = 1 \implies \det(A^{-1}) = \frac{1}{\det(A)}$$
+        </div>
+
+       
 
 
 
