@@ -4292,14 +4292,1246 @@
 
                 <p><strong>Final Answer:</strong> The speed of the electromagnetic wave in the medium is <strong>$2.0 \times 10^8\text{ m/s}$</strong>.</p>
             </div>
+    <div class="section-header">
+        <h3>7.5:Physical Optics</h3>
+    </div>
+    <p><strong>Physical optics</strong> (also called <strong>wave optics</strong>) treats light as a transverse electromagnetic wave rather than merely a ray traveling in a straight line.</p>
 
-            <div class="footer-credit">
-                <span>Author &amp; Designer(IT): Waziri.R.Ngonyani</span>
-                <span>Contact#: 0782469810</span>
-            </div>
-        </section>
+    <p>While <strong>geometrical optics</strong> describes reflection, refraction, and image formation using rectilinear rays when obstacle sizes are much larger than the wavelength ($\gg \lambda$), physical optics explains wave effects such as <strong>interference</strong>, <strong>diffraction</strong>, and <strong>polarization</strong>.</p>
 
+    <div class="law-quote">
+        Light propagates as a wave with speed $c = \lambda f$, where $\lambda$ is wavelength and $f$ is frequency; phase changes ($\Delta\phi$) and optical path differences ($\Delta x$) govern how waves combine.
     </div>
 
+    <table class="matching-table">
+        <thead>
+            <tr>
+                <th>Feature</th>
+                <th>Geometrical Optics</th>
+                <th>Physical (Wave) Optics</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Representation</strong></td>
+                <td>Light rays</td>
+                <td>Wavefronts and electromagnetic waves</td>
+            </tr>
+            <tr>
+                <td><strong>Core Phenomena</strong></td>
+                <td>Reflection, refraction, lenses, mirrors</td>
+                <td>Interference, diffraction, polarization</td>
+            </tr>
+            <tr>
+                <td><strong>Key Regime</strong></td>
+                <td>Apertures/obstacles $\gg \lambda$</td>
+                <td>Apertures/obstacles comparable to $\lambda$</td>
+            </tr>
+        </tbody>
+    </table>
+        <h4>1. Interference of Light</h4>
+    <p><strong>Interference of light</strong> is the redistribution of light intensity caused by the <strong>superposition</strong> of two or more coherent light waves overlapping in space.</p>
+
+    <ul>
+        <li><strong>Constructive interference:</strong> Waves arrive in phase, adding their displacements to produce maximum amplitude and bright fringes.</li>
+        <li><strong>Destructive interference:</strong> Waves arrive out of phase (opposite in phase), canceling each other to produce minimum amplitude and dark fringes.</li>
+    </ul>
+
+    <img src="coherent_wave_interference.png" alt="Coherent waves from slits S1 and S2 interfering at point P on a screen at distance D" class="note-image">
+    <p>Consider two sinusoidal waves of equal amplitude $A$, angular frequency $\omega$, and wave number $k = \frac{2\pi}{\lambda}$ traveling from slits $S_1$ and $S_2$ to point $P$ along paths of lengths $r_1$ and $r_2$:</p>
+
+    <div class="formula-box">
+        $$y_1 = A\sin(kr_1 - \omega t), \qquad y_2 = A\sin(kr_2 - \omega t)$$
+    </div>
+
+    <p>By the <strong>principle of superposition</strong>, the resultant displacement at $P$ is $y = y_1 + y_2$. Using the trigonometric identity $\sin\alpha + \sin\beta = 2\sin\left(\frac{\alpha+\beta}{2}\right)\cos\left(\frac{\alpha-\beta}{2}\right)$:</p>
+
+    <div class="formula-box">
+        $$y = 2A\cos\left(\frac{k(r_2 - r_1)}{2}\right)\sin\left(k\frac{r_1 + r_2}{2} - \omega t\right)$$
+    </div>
+
+    <p>Let the path difference be $\Delta r = r_2 - r_1$. The resultant amplitude is:</p>
+
+    <div class="formula-box">
+        $$A_R = 2A\left|\cos\left(\frac{\pi \Delta r}{\lambda}\right)\right|$$
+    </div>
+
+    <p>From the double-slit geometry with slit separation $d$, screen distance $D$ ($D \gg d$), and fringe height $y_n$ from the central axis $O$, for small angle $\theta$:</p>
+
+    <div class="formula-box">
+        $$\Delta r \approx d\sin\theta \approx d\tan\theta = \frac{d\,y_n}{D}$$
+    </div>
+
+    <p><strong>1. Constructive Interference (Bright Fringes):</strong> Amplitude is maximum ($|A_R| = 2A$) when $\left|\cos\left(\frac{\pi \Delta r}{\lambda}\right)\right| = 1$, i.e., $\frac{\pi \Delta r}{\lambda} = n\pi$:</p>
+
+    <div class="formula-box">
+        $$\Delta r = n\lambda \implies y_n = \frac{n\lambda D}{d} \quad (n = 0, \pm 1, \pm 2, \dots)$$
+    </div>
+
+    <p><strong>2. Destructive Interference (Dark Fringes):</strong> Amplitude is zero ($A_R = 0$) when $\cos\left(\frac{\pi \Delta r}{\lambda}\right) = 0$, i.e., $\frac{\pi \Delta r}{\lambda} = \left(n + \frac{1}{2}\right)\pi$:</p>
+
+    <div class="formula-box">
+        $$\Delta r = \left(n + \frac{1}{2}\right)\lambda \implies y_n = \left(n + \frac{1}{2}\right)\frac{\lambda D}{d} \quad (n = 0, 1, 2, \dots)$$
+    </div>
+
+    <div class="example-box">
+        <strong>Fringe Width ($\beta$ or $\Delta y$):</strong> Distance between consecutive bright (or consecutive dark) fringes:<br>
+        $$\Delta y = y_{n+1} - y_n = \frac{\lambda D}{d}$$
+    </div>
+
+    <h4>(a) Necessary Conditions for Interference of Light</h4>
+
+    <p>A steady, distinct, and observable interference pattern requires the following conditions:</p>
+
+    <ol>
+        <li><strong>Coherence:</strong> The two sources must maintain a constant phase difference over time (requiring equal frequency and wavelength).</li>
+        <li><strong>Monochromaticity:</strong> Light should have a single wavelength (or very narrow wavelength band) so fringes of different colors do not overlap and wash out the pattern.</li>
+        <li><strong>Nearly equal amplitudes:</strong> Comparable wave amplitudes ensure complete cancellation at dark fringes, giving high contrast between bright and dark fringes.</li>
+        <li><strong>Suitable geometry ($d$ small, $D$ large):</strong> A small separation $d$ between coherent sources and a sufficiently large screen distance $D$ yield wider, easily observable fringes ($\Delta y = \frac{\lambda D}{d}$).</li>
+        <li><strong>Same state of polarization:</strong> Interfering waves must vibrate in the same plane (or share non-orthogonal components) to superpose effectively.</li>
+    </ol>
+        <h4>1. Fringe Shift</h4>
+
+    <p><strong>Fringe shift</strong> ($\Delta y$ or $x_0$) is the lateral displacement of the entire interference fringe pattern on a screen when a thin transparent medium (such as a glass plate or film) of thickness $t$ and refractive index $\mu$ (or $n$) is introduced into the path of one of the interfering beams.</p>
+
+    <p>Because light travels more slowly in a medium of higher refractive index ($\mu > 1$), its wavelength in the medium decreases to $\lambda' = \frac{\lambda}{\mu}$, adding an extra optical path length and shifting the central bright fringe toward the slit where the plate is placed.</p>
+
+    <div class="law-quote">
+        Introducing a thin transparent plate of thickness $t$ and refractive index $\mu$ in the path of one wave adds an optical path difference $(\mu - 1)t$ and shifts the fringe pattern by $\Delta y = \frac{(\mu - 1)t D}{d}$ toward the plate's side.
+    </div>
+
+    <img src="fringe_shift_experiment.png" alt="Fringe shift experiment showing a transparent plate in the path from slit S1 to point P on the screen" class="note-image">
+    <p>Consider a double-slit setup with slit separation $d$ and screen distance $D$ ($D \gg d$). Initially, without any plate, the central maximum forms at $O$ where the geometric path difference is zero ($r_1 = r_2$).</p>
+
+    <p>Now insert a thin transparent plate of thickness $t$ and refractive index $\mu$ (in air/vacuum of refractive index $\approx 1$) in the path of the wave from slit $S_1$ to a point $P$ at distance $y$ from the central axis:</p>
+
+    <ul>
+        <li>In a distance $t$ of air, the number of wavelengths is $\frac{t}{\lambda}$.</li>
+        <li>In the same thickness $t$ of the plate, the wavelength is $\lambda' = \frac{\lambda}{\mu}$, so the number of wavelengths is $\frac{t}{\lambda/\mu} = \frac{\mu t}{\lambda}$.</li>
+    </ul>
+
+    <p>The extra optical path introduced by replacing air of thickness $t$ with the plate of thickness $t$ is:</p>
+
+    <div class="formula-box">
+        $$\Delta x_{\text{plate}} = \mu t - t = (\mu - 1)t$$
+    </div>
+
+    <p>For a point $P$ at height $y$ above the central reference line, the geometric path difference in air is $\Delta x_{\text{geom}} \approx \frac{d \, y}{D}$. Therefore, the net optical path difference at $P$ is:</p>
+
+    <div class="formula-box">
+        $$\Delta x_{\text{total}} = \frac{d \, y}{D} - (\mu - 1)t$$
+    </div>
+
+    <p>The <strong>new central bright fringe</strong> (order $n = 0$) occurs where the net optical path difference is zero ($\Delta x_{\text{total}} = 0$). Let this shifted position be $y_0 = \Delta y$:</p>
+
+    <div class="formula-box">
+        $$\frac{d \, \Delta y}{D} - (\mu - 1)t = 0 \implies \frac{d \, \Delta y}{D} = (\mu - 1)t$$
+    </div>
+
+    <p>Solving for the fringe shift $\Delta y$:</p>
+
+    <div class="formula-box">
+        $$\Delta y = \frac{(\mu - 1)t D}{d}$$
+    </div>
+
+    <div class="example-box">
+        <strong>Shift in Terms of Fringe Width ($\beta$) and Number of Fringes ($N$):</strong><br>
+        Since fringe width is $\beta = \frac{\lambda D}{d}$, we can write:<br>
+        $$\Delta y = \frac{(\mu - 1)t}{\lambda}\left(\frac{\lambda D}{d}\right) = N\beta$$
+        where $N = \frac{(\mu - 1)t}{\lambda}$ is the number of fringes by which the pattern shifts.
+    </div>
+
+    <h4>Key Points on Fringe Shift</h4>
+
+    <ul>
+        <li><strong>Direction of shift:</strong> The fringe pattern shifts toward the side of the slit containing the transparent plate (because the wave passing through the plate is delayed and must travel a shorter remaining distance in air to catch up in phase).</li>
+        <li><strong>Fringe spacing unchanged:</strong> Inserting a uniform transparent plate shifts the positions of all fringes by the same amount $\Delta y$, while the spacing $\beta = \frac{\lambda D}{d}$ between adjacent fringes remains unchanged.</li>
+        <li><strong>Measurement of refractive index or thickness:</strong> Measuring $\Delta y$ or $N$ allows calculation of $\mu$ (if $t$ is known) or $t$ (if $\mu$ is known).</li>
+    </ul>
+
+        <h4>1. Newton's Rings Experiment</h4>
+    <p><strong>Newton's rings</strong> are a circular interference pattern of alternating bright and dark concentric rings formed when monochromatic light reflects from a thin air film trapped between a plano-convex lens of large radius of curvature and a flat glass plate.</p>
+
+    <p>In the experimental setup, light from a monochromatic source $S$ is directed onto a tilted glass plate $B$ and reflected downward onto a plano-convex lens $L$ resting on a flat glass plate $G$. Rays reflected from the lower curved surface of the lens and the upper surface of the glass plate interfere and are observed through a traveling microscope $M$.</p>
+
+    <div class="law-quote">
+        Because reflection at a denser medium introduces a $\pi$ phase change (equivalent to a $\frac{\lambda}{2}$ path difference), the center of Newton's rings in reflected light is dark ($t = 0$), and dark ring radii vary with $\sqrt{n}$.
+    </div>
+
+    <img src="newtons_rings_setup.png" alt="Experimental set up for Newton's rings showing microscope M, tilted glass plate B, source S, plano-convex lens L, and glass plate G" class="note-image">
+    <h4>Proof: Radius of Bright and Dark Rings</h4>
+
+    <p>At normal incidence, the optical path difference between light reflected from the top and bottom of a thin film of refractive index $\mu$ and thickness $t$ (accounting for the $\pi$ phase shift at the denser boundary) is:</p>
+
+    <div class="formula-box">
+        $$\Delta = 2\mu t + \frac{\lambda}{2}$$
+    </div>
+
+    <p>For an air film ($\mu = 1$):</p>
+
+    <div class="formula-box">
+        $$\Delta = 2t + \frac{\lambda}{2}$$
+    </div>
+
+    <p><strong>Condition for Dark Rings (Destructive Interference):</strong></p>
+
+    <div class="formula-box">
+        $$2t + \frac{\lambda}{2} = \left(n + \frac{1}{2}\right)\lambda \implies 2t = n\lambda \quad (n = 0, 1, 2, \dots)$$
+    </div>
+
+    <p><strong>Condition for Bright Rings (Constructive Interference):</strong></p>
+
+    <div class="formula-box">
+        $$2t + \frac{\lambda}{2} = n\lambda \implies 2t = \left(n - \frac{1}{2}\right)\lambda \quad (n = 1, 2, 3, \dots)$$
+    </div>
+
+    <p>From the intersecting chords geometry of a circle with radius of curvature $R$ (or diameter $2a$ where $R = a$) at ring radius $r$ and air-film thickness $t$:</p>
+
+    <div class="formula-box">
+        $$r^2 = t(2R - t)$$
+    </div>
+
+    <p>Since $t \ll 2R$ for a lens of large radius of curvature, $2R - t \approx 2R$:</p>
+
+    <div class="formula-box">
+        $$r^2 \approx 2Rt \implies t \approx \frac{r^2}{2R}$$
+    </div>
+
+    <p><strong>1. Radius and Diameter of the $n\text{th}$ Dark Ring:</strong> Substituting $t = \frac{r_n^2}{2R}$ into $2t = n\lambda$:</p>
+
+    <div class="formula-box">
+        $$2\left(\frac{r_n^2}{2R}\right) = n\lambda \implies r_n^2 = n\lambda R \implies r_n = \sqrt{n\lambda R}$$
+    </div>
+
+    <p>In terms of ring diameter $D_n = 2r_n$ and a liquid film of refractive index $\mu$ between the lens and plate:</p>
+
+    <div class="formula-box">
+        $$D_n^2 = \frac{4n\lambda R}{\mu}$$
+    </div>
+
+    <p><strong>2. Radius and Diameter of the $n\text{th}$ Bright Ring:</strong> Substituting $t = \frac{r_n^2}{2R}$ into $2t = \left(n - \frac{1}{2}\right)\lambda$:</p>
+
+    <div class="formula-box">
+        $$r_n^2 = \left(n - \frac{1}{2}\right)\lambda R \implies r_n = \sqrt{\left(n - \frac{1}{2}\right)\lambda R}$$
+    </div>
+
+    <div class="example-box">
+        <strong>Determining Wavelength ($\lambda$) or Refractive Index ($\mu$):</strong><br>
+        Taking the difference between squared diameters of the $(n+m)\text{th}$ and $n\text{th}$ rings eliminates zero-order error at the center:<br>
+        $$D_{n+m}^2 - D_n^2 = \frac{4m\lambda R}{\mu}$$
+    </div>
+
+    <table class="matching-table">
+        <thead>
+            <tr>
+                <th>Ring Type</th>
+                <th>Air-Film Condition ($2t$)</th>
+                <th>Ring Radius ($r_n$)</th>
+                <th>Center ($n=0$)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Dark Rings</strong></td>
+                <td>$n\lambda$</td>
+                <td>$\sqrt{n\lambda R}$</td>
+                <td>Dark ($r_0 = 0$)</td>
+            </tr>
+            <tr>
+                <td><strong>Bright Rings</strong></td>
+                <td>$\left(n - \frac{1}{2}\right)\lambda$</td>
+                <td>$\sqrt{\left(n - \frac{1}{2}\right)\lambda R}$</td>
+                <td>Not formed for $n \ge 1$</td>
+            </tr>
+        </tbody>
+    </table>
+
+        <h4>1. Production of Interference by Thin Films</h4>
+
+    <p><strong>Thin-film interference</strong> occurs when light waves reflecting from the top and bottom surfaces of a thin transparent film (such as a soap bubble, oil slick on water, or thin glass wedge) superpose and interfere.</p>
+
+    <p>In <strong>Figure 7.40(a)</strong>, an incident ray (<strong>1</strong>) strikes a thin film between air and a denser medium; part reflects from the top surface (<strong>2</strong>) and part refracts into the film (<strong>3</strong>), reflects from the bottom surface (<strong>4</strong>), and emerges into air (<strong>6</strong>) toward the camera, while part transmits below (<strong>5</strong>). In <strong>Figure 7.40(b)</strong>, two plates meet at apex <strong>M</strong> at a small wedge angle <strong>$\theta$</strong>, so film thickness <strong>$t$</strong> increases with distance <strong>$x$</strong> from <strong>M</strong> (shown at positions <strong>$P$</strong> at distance <strong>$x_1$</strong> and <strong>$Q$</strong> at distance <strong>$x_2$</strong>).</p>
+
+    <div class="law-quote">
+        Reflection at a boundary where light travels from a lower to a higher refractive index introduces a $\pi$ phase change (equivalent to a $\frac{\lambda}{2}$ path difference), whereas reflection from a lower-index medium introduces no phase reversal.
+    </div>
+
+    <img src="thin_film_interference.png" alt="Thin film of a soap bubble showing interference colors and ray diagram of reflections from front and back surfaces of a film" class="note-image">
+
+    <h4>Proof: Optical Path Difference and Interference Conditions in Reflected Light</h4>
+
+    <p>Consider a thin parallel film of refractive index $\mu$ and thickness $t$ surrounded by air ($\mu_{\text{air}} = 1$). A ray enters at angle of incidence $i$ and refracts at angle $r$ inside the film. The extra optical path difference inside the film between the two reflected rays is:</p>
+
+    <div class="formula-box">
+        $$\Delta_{\text{film}} = 2\mu t\cos r$$
+    </div>
+
+    <p>At the upper air-to-film interface ($\mu_{\text{air}} < \mu$), the reflected ray experiences a phase change of $\pi$ (optical path shift $\frac{\lambda}{2}$). Including this boundary shift, the net optical path difference between the two reflected waves is:</p>
+
+    <div class="formula-box">
+        $$\Delta = 2\mu t\cos r + \frac{\lambda}{2}$$
+    </div>
+
+    <p><strong>1. Constructive Interference (Bright Fringes in Reflected Light):</strong> Occurs when $\Delta$ is an integral multiple of $\lambda$:</p>
+
+    <div class="formula-box">
+        $$2\mu t\cos r + \frac{\lambda}{2} = n\lambda \implies 2\mu t\cos r = \left(n - \frac{1}{2}\right)\lambda \quad (n = 1, 2, 3, \dots)$$
+    </div>
+
+    <p><strong>2. Destructive Interference (Dark Fringes in Reflected Light):</strong> Occurs when $\Delta$ is an odd half-integral multiple of $\lambda$:</p>
+
+    <div class="formula-box">
+        $$2\mu t\cos r + \frac{\lambda}{2} = \left(n + \frac{1}{2}\right)\lambda \implies 2\mu t\cos r = n\lambda \quad (n = 0, 1, 2, \dots)$$
+    </div>
+
+    <h4>Proof: Wedge Angle ($\theta$) and Fringe Width ($\omega$) from Figure 7.40(b)</h4>
+
+    <p>Refer to the wedge geometry in <strong>Figure 7.40(b)</strong>, where two plates meet at apex <strong>$M$</strong> with wedge angle <strong>$\theta$</strong> and air film ($\mu = 1$, normal incidence $\cos r \approx 1$). At point <strong>$P$</strong> at horizontal distance <strong>$x_1$</strong> from <strong>$M$</strong> where the air-film thickness is <strong>$t$</strong>:</p>
+
+    <div class="formula-box">
+        $$\tan\theta = \frac{t}{x_1}$$
+    </div>
+
+    <p>For a very small wedge angle ($\theta \to 0$, in radians), $\tan\theta \approx \theta$, so the thickness at distance $x$ from apex $M$ is $t \approx \theta x$. Using the dark-fringe condition $2t = n\lambda$ for the $n\text{th}$ dark fringe at $P$ (distance $x_1$) and the $(n+k)\text{th}$ dark fringe further along the wedge at $Q$ (distance $x_2$):</p>
+
+    <div class="formula-box">
+        $$2\theta x_1 = n\lambda \quad \text{and} \quad 2\theta x_2 = (n + k)\lambda$$
+    </div>
+
+    <p>Subtracting the first equation from the second gives the separation between the $n\text{th}$ and $(n+k)\text{th}$ dark fringes:</p>
+
+    <div class="formula-box">
+        $$2\theta(x_2 - x_1) = k\lambda$$
+    </div>
+
+    <p>For two consecutive dark fringes ($k = 1$), the distance between $P$ and $Q$ equals one fringe width $\omega = x_2 - x_1$:</p>
+
+    <div class="formula-box">
+        $$2\theta\omega = \lambda \implies \theta = \frac{\lambda}{2\omega}$$
+    </div>
+
+    <div class="example-box">
+        <strong>Connecting Figure 7.40(b) to Fringe Width ($\omega$):</strong><br>
+        Moving from fringe position $x_1$ (at $P$) to $x_2$ (at $Q$) across a wedge of angle $\theta$ (with apex at $M$) changes thickness by $\Delta t = \theta(x_2 - x_1)$. For consecutive fringes ($k = 1$, $x_2 - x_1 = \omega$) in air:<br>
+        $$\theta = \frac{\lambda}{2\omega}$$<br>
+        <em>(If the wedge contains a medium of refractive index $\mu$, then $2\mu\theta\omega = \lambda$, giving $\theta = \frac{\lambda}{2\mu\omega}$.)</em>
+    </div>
+
+    <table class="matching-table">
+        <thead>
+            <tr>
+                <th>Reflected Light Condition</th>
+                <th>Optical Path Difference ($\Delta$)</th>
+                <th>Film Condition ($2\mu t\cos r$)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Constructive (Bright)</strong></td>
+                <td>$n\lambda$</td>
+                <td>$\left(n - \frac{1}{2}\right)\lambda$</td>
+            </tr>
+            <tr>
+                <td><strong>Destructive (Dark)</strong></td>
+                <td>$\left(n + \frac{1}{2}\right)\lambda$</td>
+                <td>$n\lambda$</td>
+            </tr>
+        </tbody>
+    </table>
+
+        <h4>Applications of Interference of Light</h4>
+
+    <p>The interference of light waves has several important practical, scientific, and everyday applications:</p>
+
+    <h4>1. Holography (Production of Holograms)</h4>
+    <p>One of the most spectacular applications of interference is the <strong>hologram</strong>, which produces a three-dimensional image of an object:</p>
+    <ul>
+        <li><strong>Recording:</strong> Coherent light from a laser illuminates an object and reflects in all directions onto a photographic plate, where it interferes with light coming directly from the laser (reference beam). This produces a complex pattern of interference fringes (maxima and minima) recorded on the plate.</li>
+        <li><strong>Reconstruction:</strong> When light of the same wavelength falls on the developed photographic plate, further interference occurs, reconstructing a three-dimensional image of the original object.</li>
+        <li><strong>Uses:</strong> Holograms are widely used in scientific measurement, data recording, art and design, and security features on credit cards.</li>
+    </ul>
+
+    <h4>2. Anti-Reflective Coatings on Optical Lenses (Binoculars and Cameras)</h4>
+    <p>Thin-film interference is applied to lenses for binoculars and cameras so that destructive interference eliminates unwanted reflections and certain colours, improving clarity and light transmission.</p>
+
+    <h4>3. Sunglasses</h4>
+    <p>Thin filmy coatings on sunglasses use destructive interference to filter out harmful or inconvenient glare and unwanted reflections from bright light.</p>
+
+    <h4>4. Astronauts' Visors</h4>
+    <p>Visors worn by astronauts use thin-film interference coatings to eliminate harmful solar radiation, certain colours, and intense unwanted reflections through destructive interference.</p>
+
+    <div class="law-quote">
+        In optical coatings for sunglasses, lenses (binoculars and cameras), and astronauts' visors, destructive interference at filmy surfaces eliminates certain colours and unwanted reflections that would otherwise be harmful or inconvenient to the user.
+    </div>
+
+    <table class="matching-table">
+        <thead>
+            <tr>
+                <th>Application</th>
+                <th>How Interference Is Used</th>
+                <th>Main Purpose / Benefit</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Holograms</strong></td>
+                <td>Interference between laser light reflected from an object and direct laser light on a photographic plate</td>
+                <td>Three-dimensional imaging, scientific measurement, data recording, art/design, and credit card security</td>
+            </tr>
+            <tr>
+                <td><strong>Camera &amp; Binocular Lenses</strong></td>
+                <td>Destructive interference at thin filmy lens coatings</td>
+                <td>Eliminates unwanted reflections and improves optical viewing</td>
+            </tr>
+            <tr>
+                <td><strong>Sunglasses</strong></td>
+                <td>Destructive interference at thin filmy surfaces</td>
+                <td>Filters out inconvenient glare, certain colours, and unwanted reflections</td>
+            </tr>
+            <tr>
+                <td><strong>Astronauts' Visors</strong></td>
+                <td>Destructive interference at thin-film visor coatings</td>
+                <td>Protects eyes by blocking harmful unfiltered light and intense reflections</td>
+            </tr>
+        </tbody>
+    </table>
+        <h4>Worked Examples</h4>
+    <div class="example-box">
+        <h4>Example 1</h4>
+        <p><strong>Problem:</strong> In a Young's double-slit experiment, two slits separated by $0.25\text{ mm}$ are illuminated by monochromatic light of wavelength $540\text{ nm}$. If the screen is placed $1.25\text{ m}$ away from the slits, calculate the fringe width $\beta$.</p>
+        <p><strong>Solution:</strong></p>
+        <p>Given $d = 0.25\text{ mm} = 2.5 \times 10^{-4}\text{ m}$, $\lambda = 540\text{ nm} = 5.4 \times 10^{-7}\text{ m}$, and $D = 1.25\text{ m}$:</p>
+        <div class="formula-box">
+            $$\beta = \frac{\lambda D}{d} = \frac{(5.4 \times 10^{-7}\text{ m})(1.25\text{ m})}{2.5 \times 10^{-4}\text{ m}} = 2.7 \times 10^{-3}\text{ m} = 2.7\text{ mm}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Example 2</h4>
+        <p><strong>Problem:</strong> Coherent light of wavelength $600\text{ nm}$ falls on a double slit with slit separation $0.40\text{ mm}$. Find the distance of the $6^{\text{th}}$ dark fringe from the central bright fringe on a screen $1.60\text{ m}$ away.</p>
+        <p><strong>Solution:</strong></p>
+        <p>For the $m^{\text{th}}$ dark fringe ($y_{\text{dark}, m} = \left(m - \frac{1}{2}\right)\frac{\lambda D}{d}$ with $m = 6$):</p>
+        <div class="formula-box">
+            $$y_{\text{dark}, 6} = \left(6 - \frac{1}{2}\right)\frac{(6.0 \times 10^{-7}\text{ m})(1.60\text{ m})}{4.0 \times 10^{-4}\text{ m}}$$
+            $$y_{\text{dark}, 6} = 5.5 \times 2.4 \times 10^{-3}\text{ m} = 1.32 \times 10^{-2}\text{ m} = 13.2\text{ mm}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Example 3</h4>
+        <p><strong>Problem:</strong> In an interference pattern produced by two coherent sources of wavelength $580\text{ nm}$, find the optical path difference between two waves meeting at the $4^{\text{th}}$ bright fringe.</p>
+        <p><strong>Solution:</strong></p>
+        <p>For constructive interference (bright fringes), $\Delta r = n\lambda$. For the $4^{\text{th}}$ bright fringe ($n = 4$) and $\lambda = 580\text{ nm} = 5.8 \times 10^{-7}\text{ m}$:</p>
+        <div class="formula-box">
+            $$\Delta r = 4\lambda = 4 \times 5.8 \times 10^{-7}\text{ m} = 2.32 \times 10^{-6}\text{ m}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Example 4</h4>
+        <p><strong>Problem:</strong> A thin mica sheet of refractive index $\mu = 1.60$ is introduced in the path of one beam in a double-slit experiment ($d = 0.80\text{ mm}$, $D = 1.0\text{ m}$). If the central fringe shifts by $3.0\text{ mm}$, calculate the thickness $t$ of the mica sheet.</p>
+        <p><strong>Solution:</strong></p>
+        <p>Given $\mu = 1.60$, $\Delta y = 3.0\text{ mm} = 3.0 \times 10^{-3}\text{ m}$, $d = 0.80\text{ mm} = 8.0 \times 10^{-4}\text{ m}$, and $D = 1.0\text{ m}$:</p>
+        <div class="formula-box">
+            $$\Delta y = \frac{(\mu - 1)tD}{d} \implies t = \frac{\Delta y \, d}{(\mu - 1)D}$$
+            $$t = \frac{(3.0 \times 10^{-3}\text{ m})(8.0 \times 10^{-4}\text{ m})}{(1.60 - 1)(1.0\text{ m})} = \frac{2.4 \times 10^{-6}}{0.60} = 4.0 \times 10^{-6}\text{ m}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Example 5</h4>
+        <p><strong>Problem:</strong> When a thin transparent film of thickness $t = 2.5 \times 10^{-6}\text{ m}$ is placed in front of one slit using light of wavelength $\lambda = 500\text{ nm}$, the fringe pattern shifts by $3$ fringes. Find the refractive index $\mu$ of the film.</p>
+        <p><strong>Solution:</strong></p>
+        <p>Given $N = 3$, $\lambda = 500\text{ nm} = 5.0 \times 10^{-7}\text{ m}$, and $t = 2.5 \times 10^{-6}\text{ m}$:</p>
+        <div class="formula-box">
+            $$N = \frac{(\mu - 1)t}{\lambda} \implies \mu - 1 = \frac{N\lambda}{t}$$
+            $$\mu = 1 + \frac{3 \times (5.0 \times 10^{-7}\text{ m})}{2.5 \times 10^{-6}\text{ m}} = 1 + 0.60 = 1.60$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Example 6</h4>
+        <p><strong>Problem:</strong> In a Newton's rings setup with an air film ($\mu = 1$), light of wavelength $589\text{ nm}$ is used with a plano-convex lens of radius of curvature $R = 0.90\text{ m}$. Calculate the radius $r_8$ of the $8^{\text{th}}$ dark ring.</p>
+        <p><strong>Solution:</strong></p>
+        <p>For the $n^{\text{th}}$ dark ring, $r_n = \sqrt{n\lambda R}$. Given $n = 8$, $\lambda = 589\text{ nm} = 5.89 \times 10^{-7}\text{ m}$, and $R = 0.90\text{ m}$:</p>
+        <div class="formula-box">
+            $$r_8 = \sqrt{8 \times (5.89 \times 10^{-7}\text{ m}) \times (0.90\text{ m})} = \sqrt{4.2408 \times 10^{-6}} \approx 2.06 \times 10^{-3}\text{ m} = 2.06\text{ mm}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Example 7</h4>
+        <p><strong>Problem:</strong> In a Newton's rings experiment using monochromatic light of wavelength $600\text{ nm}$, the radius of the $4^{\text{th}}$ dark ring is $1.80\text{ mm}$. Find the radius of curvature $R$ of the lens.</p>
+        <p><strong>Solution:</strong></p>
+        <p>Given $n = 4$, $\lambda = 600\text{ nm} = 6.0 \times 10^{-7}\text{ m}$, and $r_4 = 1.80\text{ mm} = 1.80 \times 10^{-3}\text{ m}$:</p>
+        <div class="formula-box">
+            $$r_n^2 = n\lambda R \implies R = \frac{r_4^2}{n\lambda}$$
+            $$R = \frac{(1.80 \times 10^{-3}\text{ m})^2}{4 \times (6.0 \times 10^{-7}\text{ m})} = \frac{3.24 \times 10^{-6}}{2.4 \times 10^{-6}} = 1.35\text{ m}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Example 8</h4>
+        <p><strong>Problem:</strong> Light of wavelength $550\text{ nm}$ forms Newton's rings in an air film. Find the thickness $t$ of the air film at the position of the $10^{\text{th}}$ dark ring.</p>
+        <p><strong>Solution:</strong></p>
+        <p>For dark rings in an air film at normal incidence, $2t = n\lambda$. For $n = 10$ and $\lambda = 550\text{ nm} = 5.5 \times 10^{-7}\text{ m}$:</p>
+        <div class="formula-box">
+            $$2t = 10\lambda \implies t = \frac{10\lambda}{2} = 5\lambda = 5 \times 5.5 \times 10^{-7}\text{ m} = 2.75 \times 10^{-6}\text{ m}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Example 9</h4>
+        <p><strong>Problem:</strong> Two glass plates meet at an apex with a small wedge angle $\theta = 2.5 \times 10^{-4}\text{ rad}$ forming an air film. When illuminated normally with light of wavelength $500\text{ nm}$, calculate the fringe width $\omega$.</p>
+        <p><strong>Solution:</strong></p>
+        <p>For a thin air wedge at normal incidence, $2\theta\omega = \lambda$. Given $\theta = 2.5 \times 10^{-4}\text{ rad}$ and $\lambda = 500\text{ nm} = 5.0 \times 10^{-7}\text{ m}$:</p>
+        <div class="formula-box">
+            $$\omega = \frac{\lambda}{2\theta} = \frac{5.0 \times 10^{-7}\text{ m}}{2 \times (2.5 \times 10^{-4}\text{ rad})} = \frac{5.0 \times 10^{-7}}{5.0 \times 10^{-4}} = 1.0 \times 10^{-3}\text{ m} = 1.0\text{ mm}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Example 10</h4>
+        <p><strong>Problem:</strong> White light with a yellow component of wavelength $\lambda = 580\text{ nm}$ falls normally on a thin oil film of refractive index $\mu = 1.45$ floating on water. Find the minimum film thickness $t$ for constructive interference in reflected light.</p>
+        <p><strong>Solution:</strong></p>
+        <p>For constructive interference in reflected light from a film in air ($\cos r = 1$), $2\mu t = \left(n - \frac{1}{2}\right)\lambda$. For the minimum thickness ($n = 1$):</p>
+        <div class="formula-box">
+            $$2\mu t = \frac{\lambda}{2} \implies t = \frac{\lambda}{4\mu}$$
+            $$t = \frac{580 \times 10^{-9}\text{ m}}{4 \times 1.45} = \frac{5.8 \times 10^{-7}}{5.8} = 1.0 \times 10^{-7}\text{ m} = 100\text{ nm}$$
+        </div>
+    </div>
+        <h4>Exercises</h4>
+    <div class="example-box">
+        <h4>Question 1</h4>
+        <p><strong>Problem:</strong> Explain the effects on the fringe spacing (width) when the following happens in Young's double slit experiment:</p>
+        <ol type="a">
+            <li>The Young's apparatus is immersed in water;</li>
+            <li>The distance between the slits is reduced;</li>
+            <li>The source of light is moved closer to slits;</li>
+            <li>The screen is brought closer to the slits; and</li>
+            <li>A thin transparent plate is placed in front of one of the slits.</li>
+        </ol>
+        <button type="button" class="solution-toggle" aria-expanded="false">Show Solution</button>
+        <div id="sol1" class="solution-content">
+            <p><strong>Solution:</strong> In air, the fringe width is $\beta = \frac{\lambda D}{d}$.</p>
+            <ol type="a">
+                <li><strong>Apparatus immersed in water:</strong> Wavelength becomes $\lambda_w = \frac{\lambda}{\mu_w}$ ($\mu_w > 1$), so fringe width <strong>decreases</strong> ($\beta_w = \frac{\beta}{\mu_w}$).</li>
+                <li><strong>Distance between slits ($d$) reduced:</strong> Since $\beta \propto \frac{1}{d}$, fringe width <strong>increases</strong>.</li>
+                <li><strong>Source moved closer to slits:</strong> Fringe width $\beta = \frac{\lambda D}{d}$ <strong>remains unchanged</strong> (assuming coherence is maintained), while fringe brightness increases.</li>
+                <li><strong>Screen brought closer to slits ($D$ decreases):</strong> Since $\beta \propto D$, fringe width <strong>decreases</strong>.</li>
+                <li><strong>Thin transparent plate placed in front of one slit:</strong> Fringe width <strong>remains unchanged</strong>, and the entire fringe pattern <strong>shifts</strong> toward the slit with the plate by $\Delta y = \frac{(\mu - 1)tD}{d}$.</li>
+            </ol>
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Question 2</h4>
+        <p><strong>Problem:</strong> A Young's double slit experiment is carried out with the light of wavelength $5000\text{ Å}$. If the distance between the slits is $0.2\text{ mm}$ and the screen is at $200\text{ cm}$ from the slits, calculate the distance of the third bright fringe and third dark fringe from the central bright fringe.</p>
+        <button type="button" class="solution-toggle" aria-expanded="false">Show Solution</button>
+        <div id="sol2" class="solution-content">
+            <p><strong>Solution:</strong> Given $\lambda = 5000\text{ Å} = 5.0 \times 10^{-7}\text{ m}$, $d = 0.2\text{ mm} = 2.0 \times 10^{-4}\text{ m}$, and $D = 200\text{ cm} = 2.0\text{ m}$:</p>
+            <div class="formula-box">
+                $$\beta = \frac{\lambda D}{d} = \frac{(5.0 \times 10^{-7}\text{ m})(2.0\text{ m})}{2.0 \times 10^{-4}\text{ m}} = 5.0 \times 10^{-3}\text{ m} = 5.0\text{ mm}$$
+                $$y_{\text{bright}, 3} = 3\beta = 3 \times 5.0\text{ mm} = 15.0\text{ mm}$$
+                $$y_{\text{dark}, 3} = \left(3 - \frac{1}{2}\right)\beta = 2.5 \times 5.0\text{ mm} = 12.5\text{ mm}$$
+            </div>
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Question 3</h4>
+        <p><strong>Problem:</strong> The distance between the two consecutive dark fringes is $8.0\text{ mm}$ when light of wavelength $630\text{ nm}$ is incident on a pair of slits. A second monochromatic light is used and the dark fringes are $7.0\text{ mm}$ apart. What is the wavelength of second light?</p>
+        <button type="button" class="solution-toggle" aria-expanded="false">Show Solution</button>
+        <div id="sol3" class="solution-content">
+            <p><strong>Solution:</strong> Since $\beta = \frac{\lambda D}{d}$ with $D$ and $d$ constant, $\beta \propto \lambda$. Given $\beta_1 = 8.0\text{ mm}$, $\lambda_1 = 630\text{ nm}$, and $\beta_2 = 7.0\text{ mm}$:</p>
+            <div class="formula-box">
+                $$\frac{\lambda_2}{\lambda_1} = \frac{\beta_2}{\beta_1} \implies \lambda_2 = 630\text{ nm} \times \frac{7.0}{8.0} = 551.25\text{ nm}$$
+            </div>
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Question 4</h4>
+        <p><strong>Problem:</strong> In Young's double slit experiment, a total of $23$ bright fringes occupying a distance of $3.9\text{ mm}$ were visible in a travelling microscope. The microscope was focused on a plane which was $3\text{ cm}$ from the double slit and the wavelength of the light being used was $5.5 \times 10^{-7}\text{ m}$. What was the separation of the double slit?</p>
+        <button type="button" class="solution-toggle" aria-expanded="false">Show Solution</button>
+        <div id="sol4" class="solution-content">
+            <p><strong>Solution:</strong> Across $23$ bright fringes there are $23 - 1 = 22$ fringe intervals spanning $3.9\text{ mm} = 3.9 \times 10^{-3}\text{ m}$, with $D = 3\text{ cm} = 0.03\text{ m}$ and $\lambda = 5.5 \times 10^{-7}\text{ m}$:</p>
+            <div class="formula-box">
+                $$\beta = \frac{3.9 \times 10^{-3}\text{ m}}{22} \approx 1.7727 \times 10^{-4}\text{ m}$$
+                $$d = \frac{\lambda D}{\beta} = \frac{(5.5 \times 10^{-7}\text{ m})(0.03\text{ m})}{1.7727 \times 10^{-4}\text{ m}} \approx 9.31 \times 10^{-5}\text{ m} = 0.0931\text{ mm}$$
+            </div>
+        </div>
+    </div>
+    <div class="example-box">
+        <h4>Question 5</h4>
+        <p><strong>Problem:</strong> Coherent light that contains two wavelengths, $660\text{ nm}$, and $470\text{ nm}$ passes through two narrow slits $0.300\text{ m}$ apart. The interference pattern is observed on a screen $5.0\text{ m}$ from the slits. What is the distance on the screen between the first order bright fringes for the two wavelengths?</p>
+        <button type="button" class="solution-toggle" aria-expanded="false">Show Solution</button>
+        <div id="sol5" class="solution-content">
+            <p><strong>Solution:</strong> For the first-order bright fringe ($n = 1$), $y_1 = \frac{\lambda D}{d}$. Given $D = 5.0\text{ m}$, $d = 0.300\text{ m}$, $\lambda_1 = 6.60 \times 10^{-7}\text{ m}$, and $\lambda_2 = 4.70 \times 10^{-7}\text{ m}$:</p>
+            <div class="formula-box">
+                $$\Delta y = \frac{(\lambda_1 - \lambda_2)D}{d} = \frac{(6.60 \times 10^{-7}\text{ m} - 4.70 \times 10^{-7}\text{ m})(5.0\text{ m})}{0.300\text{ m}}$$
+                $$\Delta y = \frac{(1.90 \times 10^{-7})(5.0)}{0.300} \approx 3.17 \times 10^{-6}\text{ m}$$
+            </div>
+        </div>
+    </div>
+     <div class="example-box">
+        <h4>Question 7</h4>
+        <p><strong>Problem:</strong> When monochromatic light is reflected from two flat glass plates with a wedge-shaped air film of small angle between them, a pattern of bright and dark lines can be seen. Explain in detail:</p>
+        <ol type="a">
+            <li>Why this pattern is produced;</li>
+            <li>How the separation of the lines depends upon the angle of the wedge; and</li>
+            <li>The effect of filling the space between the plates with a transparent liquid.</li>
+        </ol>
+        <button type="button" class="solution-toggle" aria-expanded="false">Show Solution</button>
+        <div id="sol7" class="solution-content">
+            <p><strong>Solution:</strong></p>
+            <ol type="a">
+                <li><strong>Why this pattern is produced:</strong> Light reflects from the lower surface of the upper glass plate and the upper surface of the lower glass plate. Because air-film thickness $t$ varies linearly along the wedge, the optical path difference ($2t + \frac{\lambda}{2}$ at normal incidence in air) changes smoothly with position, producing alternating bright (constructive) and dark (destructive) interference fringes.</li>
+                <li><strong>Dependence on wedge angle:</strong> Fringe spacing $\beta$ is inversely proportional to the wedge angle $\theta$ ($\beta \propto \frac{1}{\theta}$ for small angles). A larger wedge angle brings fringes closer together; a smaller wedge angle spreads them wider apart.</li>
+                <li><strong>Effect of a transparent liquid (refractive index $n$):</strong> Filling the gap with a liquid of refractive index $n$ increases the optical path difference to $2nt + \frac{\lambda}{2}$ (assuming $n$ is between the glass and air/film conditions), reducing the fringe spacing ($\beta' = \frac{\beta}{n}$).</li>
+            </ol>
+        </div>
+    </div>
+            <h4>Diffraction of Light</h4>
+        <p><strong>Diffraction of light</strong> is the bending and spreading of light waves around sharp edges of an obstacle or through a narrow slit into the region of geometrical shadow.</p>
+        <div class="law-quote">
+            According to Huygens' principle, every point on a wavefront acts as a source of secondary wavelets; interference of these wavelets produces the diffraction pattern.
+        </div>
+        <img src="diffraction_of_waves.png" alt="Plane wave passing through a single slit obstacle forming diffracted waves" class="note-image">
+        <h4>Types of Diffraction</h4>
+        <ul>
+            <li><strong>Fresnel Diffraction:</strong> The light source and/or screen are at a finite distance from the obstacle or slit, involving spherical or cylindrical wavefronts.</li>
+            <li><strong>Fraunhofer Diffraction:</strong> The source and screen are effectively at infinite distance from the slit, involving plane wavefronts (commonly formed using lenses).</li>
+        </ul>
+
+        <img src="fraunhofer_diffraction.png" alt="Fraunhofer diffraction at a single slit with plane wavefronts and converging lens" class="note-image">
+            <h4>Necessary Conditions for Diffraction of Light</h4>
+        <ol>
+            <li><strong>Comparable Size of Slit/Obstacle and Wavelength:</strong> Diffraction is prominent when the aperture width or obstacle size $a$ is comparable to the wavelength $\lambda$ of the light ($a \approx \lambda$ or $\frac{\lambda}{a}$ is not negligible).</li>
+            <li><strong>Well-Defined Wavefront / Phase Coherence:</strong> Secondary wavelets across the wavefront must have a consistent phase relationship to interfere and form distinct bright and dark fringes.</li>
+        </ol>
+
+        <h4>Condition for Minima in Single-Slit Diffraction</h4>
+        <p>Consider monochromatic light of wavelength $\lambda$ incident normally on a slit of width $a$. Dividing the slit into two halves of width $\frac{a}{2}$, each pair of corresponding points in the upper and lower halves is separated by $\frac{a}{2}$.</p>
+
+        <div class="formula-box">
+            $$\Delta x = \frac{a}{2}\sin\theta$$
+        </div>
+
+        <p>Destructive interference (first minimum) occurs when the path difference equals half a wavelength:</p>
+
+        <div class="formula-box">
+            $$\frac{a}{2}\sin\theta = \frac{\lambda}{2} \implies a\sin\theta = \lambda$$
+        </div>
+
+        <p>Generalizing to the $m\text{th}$ order dark fringe ($m = 1, 2, 3, \dots$):</p>
+
+        <div class="formula-box">
+            $$a\sin\theta = m\lambda$$
+        </div>
+
+        <div class="example-box">
+            <strong>Key Takeaway:</strong> For small angles ($\sin\theta \approx \theta$), $\theta_m \approx \frac{m\lambda}{a}$. A narrower slit (smaller $a$) or longer wavelength (larger $\lambda$) increases the angular spread of diffracted light.
+        </div>
+
+        <table class="matching-table">
+            <thead>
+                <tr>
+                    <th>Factor</th>
+                    <th>Effect on Diffraction Spread ($\theta$)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Wavelength ($\lambda$) increases</td>
+                    <td>Spread increases ($\theta$ becomes larger)</td>
+                </tr>
+                <tr>
+                    <td>Slit width ($a$) decreases</td>
+                    <td>Spread increases ($\theta$ becomes larger)</td>
+                </tr>
+            </tbody>
+        </table>
+        <h4>Determination of Wavelength Using Fraunhofer Diffraction</h4>
+        <h4>1. Experimental Setup &amp; Principle</h4>
+
+    <p>In <strong>Fraunhofer diffraction</strong>, plane wavefronts of monochromatic light of wavelength $\lambda$ fall normally on a single slit of width $a$ (or a diffraction grating of spacing $d$), and a converging lens focuses the diffracted parallel rays onto a screen.</p>
+
+    <div class="law-quote">
+        According to Huygens' principle, secondary wavelets emerging at angle $\theta$ interfere at point $P$ on the screen to form alternating bright and dark fringes based on their path difference.
+    </div>
+
+    <img src="fraunhofer_single_slit_wavelength.png" alt="Fraunhofer diffraction by single slit with converging lens focusing light at P on screen" class="note-image">
+        <h4>2.Wavelength from Single-Slit Diffraction</h4>
+
+    <p>To find the condition for the $n\text{th}$-order dark fringe (minimum, $n = 1, 2, 3, \dots$), divide a single slit of width $a$ illuminated normally by light of wavelength $\lambda$ into $2n$ equal zones of width $\frac{a}{2n}$. Pairing corresponding zones separated by $\frac{a}{2}$, the path difference for rays diffracted at angle $\theta$ is:</p>
+
+    <div class="formula-box">
+        $$\Delta x = \frac{a}{2}\sin\theta$$
+    </div>
+
+    <p>Destructive interference occurs when $\Delta x = \frac{\lambda}{2}$, giving the condition for the $n\text{th}$ minimum:</p>
+
+    <div class="formula-box">
+        $$\frac{a}{2}\sin\theta_n = \frac{\lambda}{2} \implies a\sin\theta_n = n\lambda$$
+    </div>
+
+    <p>For a screen at distance $D$ where the $n\text{th}$ dark fringe lies at distance $y_n$ from the center, small-angle approximation ($\sin\theta_n \approx \tan\theta_n = \frac{y_n}{D}$) gives:</p>
+
+    <div class="formula-box">
+        $$\lambda = \frac{a y_n}{n D}$$
+    </div>
+        <h4>3. Wavelength Using a Diffraction Grating</h4>
+    <p>For a plane transmission grating with $N$ rulings per unit length and grating spacing $d = \frac{1}{N}$, principal bright fringes (constructive interference of order $m = 1, 2, 3, \dots$) satisfy:</p>
+
+    <div class="formula-box">
+        $$d\sin\theta_m = m\lambda \implies \lambda = \frac{d\sin\theta_m}{m}$$
+    </div>
+
+    <div class="example-box">
+        <h4>Worked Example</h4>
+        <p><strong>Problem:</strong> Monochromatic light falls normally on a single slit of width $0.40\text{ mm}$. The distance from the central bright band to the second dark fringe is $2.5\text{ mm}$ on a screen placed $1.0\text{ m}$ away. Calculate the wavelength of the light.</p>
+        <p><strong>Solution:</strong> Given $a = 0.40\text{ mm} = 4.0 \times 10^{-4}\text{ m}$, $n = 2$, $y_2 = 2.5\text{ mm} = 2.5 \times 10^{-3}\text{ m}$, and $D = 1.0\text{ m}$:</p>
+        <div class="formula-box">
+            $$\lambda = \frac{a y_2}{n D} = \frac{(4.0 \times 10^{-4}\text{ m})(2.5 \times 10^{-3}\text{ m})}{2 \times 1.0\text{ m}} = 5.0 \times 10^{-7}\text{ m} = 500\text{ nm}$$
+        </div>
+    </div>
+
+    <table class="matching-table">
+        <thead>
+            <tr>
+                <th>Symbol</th>
+                <th>Physical Meaning</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>$\lambda$</td>
+                <td>Wavelength of monochromatic light</td>
+            </tr>
+            <tr>
+                <td>$a$, $d$</td>
+                <td>Single-slit width or grating element ($d = \frac{1}{N}$)</td>
+            </tr>
+            <tr>
+                <td>$y_n$, $D$</td>
+                <td>Position of $n\text{th}$ minimum and slit-to-screen distance</td>
+            </tr>
+        </tbody>
+    </table>
+        <h4>1. Principle of Diffraction Grating</h4>
+    <p>A <strong>diffraction grating</strong> is an optical element containing a large number of equally spaced parallel slits or rulings. The distance between corresponding points on adjacent slits is called the <strong>grating element</strong> $d$, given by $d = \frac{1}{N}$, where $N$ is the number of lines per unit length.</p>
+
+    <div class="law-quote">
+        When light is incident on a diffraction grating, diffracted secondary wavelets from all slits interfere; sharp principal maxima form along directions where path differences between adjacent slits equal whole wavelengths.
+    </div>
+
+    <img src="diffraction_grating_path_diff.png" alt="Monochromatic light incident on a diffraction grating showing spacing d and path difference at angle theta" class="note-image">
+
+        <h4>2. Wavelength of Monochromatic Light by Diffraction</h4>
+
+    <p>Consider monochromatic light of wavelength $\lambda$ falling normally on a grating with grating spacing $d$. For parallel rays diffracted at angle $\theta$ from corresponding points on adjacent slits, the geometric path difference between rays from adjacent slits is:</p>
+
+    <div class="formula-box">
+        $$\Delta x = d\sin\theta$$
+    </div>
+
+    <p>Constructive interference producing the $n\text{th}$-order principal maximum ($n = 0, 1, 2, 3, \dots$) occurs when this path difference equals $n\lambda$:</p>
+
+    <div class="formula-box">
+        $$d\sin\theta_n = n\lambda$$
+    </div>
+
+    <p>Solving for the wavelength $\lambda$ gives the diffraction grating equation:</p>
+
+    <div class="formula-box">
+        $$\lambda = \frac{d\sin\theta_n}{n}$$
+    </div>
+
+    <img src="diffraction_grating_orders.png" alt="Orders of images n = 0, 1, 2, 3 at angles theta_1, theta_2, theta_3 produced by a diffraction grating" class="note-image">
+
+    <p>Here, $n = 0$ gives the central maximum ($\theta = 0^\circ$), while $n = 1, 2, 3, \dots$ give higher-order bright images symmetrically on both sides. Because $\sin\theta_n \le 1$, the maximum possible order is limited by $n_{\max} \le \frac{d}{\lambda}$.</p>
+
+    <div class="example-box">
+        <h4>Worked Example</h4>
+        <p><strong>Problem:</strong> A diffraction grating has $500\text{ lines per mm}$. When monochromatic light strikes it normally, the second-order maximum is observed at an angle of $30^\circ$. Find the wavelength of the light.</p>
+        <p><strong>Solution:</strong> Given $N = 500\text{ mm}^{-1} = 5.0 \times 10^5\text{ m}^{-1}$, $n = 2$, and $\theta_2 = 30^\circ$:</p>
+        <div class="formula-box">
+            $$d = \frac{1}{N} = \frac{1}{5.0 \times 10^5\text{ m}^{-1}} = 2.0 \times 10^{-6}\text{ m}$$
+        </div>
+        <div class="formula-box">
+            $$\lambda = \frac{d\sin\theta_2}{n} = \frac{(2.0 \times 10^{-6}\text{ m})\sin 30^\circ}{2} = \frac{2.0 \times 10^{-6} \times 0.5}{2} = 5.0 \times 10^{-7}\text{ m} = 500\text{ nm}$$
+        </div>
+    </div>
+        <h4>3. Applications of Diffraction</h4>
+    <ul>
+        <li><strong>Spectroscopy &amp; Wavelength Determination:</strong> Measures wavelengths of light sources and identifies elements from characteristic spectral lines.</li>
+        <li><strong>Monochromators &amp; Optical Instruments:</strong> Separates specific wavelengths in spectrometers and optical wavelength selectors.</li>
+        <li><strong>X-Ray Diffraction (XRD):</strong> Probes crystal structures and interplanar spacing in solids using short-wavelength X-rays.</li>
+        <li><strong>Diffractive Optics &amp; Security:</strong> Used in optical grating elements, holographic security patterns, and light-dispersion displays.</li>
+    </ul>
+    <table class="matching-table">
+        <thead>
+            <tr>
+                <th>Quantity</th>
+                <th>Symbol &amp; Relation</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Grating element</td>
+                <td>$d = \frac{1}{N}$ (where $N$ is lines per unit length)</td>
+            </tr>
+            <tr>
+                <td>Grating equation</td>
+                <td>$d\sin\theta_n = n\lambda$ ($n = 0, 1, 2, \dots$)</td>
+            </tr>
+            <tr>
+                <td>Wavelength</td>
+                <td>$\lambda = \frac{d\sin\theta_n}{n}$</td>
+            </tr>
+        </tbody>
+    </table>
+        <h4>Exercise 7.7: Questions and Solutions</h4>
+    <div class="example-box">
+        <h4>Question 1</h4>
+        <p><strong>Problem:</strong> Diffraction effects for sound waves and water waves are readily observed, but not for light. Explain.</p>
+        <button type="button" class="solution-toggle" onclick="toggleSolution('sol1', this)">Show Solution</button>
+        <div id="sol1" class="solution-content">
+            <p><strong>Solution:</strong> Diffraction becomes prominent when the wavelength $\lambda$ of a wave is comparable to the size $a$ of the obstacle or aperture ($\lambda \sim a$).</p>
+            <p>Audible sound waves have wavelengths from about $1.7\text{ cm}$ to $17\text{ m}$, and water ripples have wavelengths of a few centimeters—easily matching everyday doorways, windows, and obstacles. Visible light has a very short wavelength ($\lambda \approx 400\text{ nm}$ to $700\text{ nm}$), so for ordinary obstacles and openings $\lambda \ll a$ and diffraction is imperceptible without narrow slits or precision optical instruments.</p>
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Question 2</h4>
+        <p><strong>Problem:</strong> Why is a diffraction grating better than a two-slit setup for measuring wavelengths of light?</p>
+        <button type="button" class="solution-toggle" onclick="toggleSolution('sol2', this)">Show Solution</button>
+        <div id="sol2" class="solution-content">
+            <p><strong>Solution:</strong> A diffraction grating has many closely spaced slits/rulings, giving two major advantages over a double slit:</p>
+            <ul>
+                <li><strong>Sharper, narrower principal maxima:</strong> Constructive interference among many slits produces very narrow, well-defined spectral lines, allowing precise angular measurement ($\sin\theta = \frac{n\lambda}{d}$) and high resolving power.</li>
+                <li><strong>Brighter fringes:</strong> More light energy is concentrated into the principal maxima rather than spread across broad fringes, making faint wavelengths easier to observe.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Question 3</h4>
+        <p><strong>Problem:</strong> A laser light of $\lambda = 6328\text{ \AA}$ illuminates a $0.4\text{ mm}$ wide slit. Find the width of the central maximum on a screen kept at a distance of $1.6\text{ m}$.</p>
+        <button type="button" class="solution-toggle" onclick="toggleSolution('sol3', this)">Show Solution</button>
+        <div id="sol3" class="solution-content">
+            <p><strong>Solution:</strong> Given $\lambda = 6328\text{ \AA} = 6.328 \times 10^{-7}\text{ m}$, slit width $a = 0.4\text{ mm} = 4.0 \times 10^{-4}\text{ m}$, and screen distance $D = 1.6\text{ m}$:</p>
+            <div class="formula-box">
+                $$W = \frac{2\lambda D}{a} = \frac{2 \times (6.328 \times 10^{-7}\text{ m}) \times (1.6\text{ m})}{4.0 \times 10^{-4}\text{ m}} = 5.0624 \times 10^{-3}\text{ m} \approx 5.06\text{ mm}$$
+            </div>
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Question 4</h4>
+        <p><strong>Problem:</strong> Parallel rays of light of wavelength $620\text{ nm}$ pass through a slit covering a lens with a focal length of $40.0\text{ cm}$. The diffraction pattern is observed in the focal plane of the lens, and the distance from the center of the central maximum to the first minimum is $36.5\text{ cm}$. Calculate the width of the slit. Do not use small-angle approximation.</p>
+        <button type="button" class="solution-toggle" onclick="toggleSolution('sol4', this)">Show Solution</button>
+        <div id="sol4" class="solution-content">
+            <p><strong>Solution:</strong> Given $\lambda = 620\text{ nm} = 6.20 \times 10^{-7}\text{ m}$, focal length $f = 40.0\text{ cm} = 0.400\text{ m}$, and first-minimum distance $y_1 = 36.5\text{ cm} = 0.365\text{ m}$:</p>
+            <div class="formula-box">
+                $$\tan\theta_1 = \frac{y_1}{f} = \frac{0.365\text{ m}}{0.400\text{ m}} = 0.9125 \implies \theta_1 = \arctan(0.9125) \approx 42.38^\circ$$
+                $$\sin\theta_1 = \frac{\tan\theta_1}{\sqrt{1 + \tan^2\theta_1}} = \frac{0.9125}{\sqrt{1 + 0.832656}} \approx 0.6741$$
+                $$a = \frac{\lambda}{\sin\theta_1} = \frac{6.20 \times 10^{-7}\text{ m}}{0.6741} \approx 9.20 \times 10^{-7}\text{ m} = 920\text{ nm}$$
+            </div>
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Question 5</h4>
+        <p><strong>Problem:</strong> Parallel beams of two wavelengths $5890\text{ \AA}$ and $5896\text{ \AA}$ of a sodium vapour lamp fall on a diffraction grating having $6000\text{ lines/cm}$. Estimate the angular separation (dispersion) produced by the grating between the two wavelengths in the first-order spectra.</p>
+        <button type="button" class="solution-toggle" onclick="toggleSolution('sol5', this)">Show Solution</button>
+        <div id="sol5" class="solution-content">
+            <p><strong>Solution:</strong> Given $\lambda_1 = 5890\text{ \AA} = 5.890 \times 10^{-7}\text{ m}$, $\lambda_2 = 5896\text{ \AA} = 5.896 \times 10^{-7}\text{ m}$, $n = 1$, and grating spacing $d = \frac{1\text{ cm}}{6000} = \frac{10^{-2}\text{ m}}{6000} \approx 1.6667 \times 10^{-6}\text{ m}$:</p>
+            <div class="formula-box">
+                $$\sin\theta_1 = \frac{\lambda_1}{d} = \frac{5.890 \times 10^{-7}}{1.6667 \times 10^{-6}} = 0.3534 \implies \theta_1 \approx 20.695^\circ$$
+                $$\sin\theta_2 = \frac{\lambda_2}{d} = \frac{5.896 \times 10^{-7}}{1.6667 \times 10^{-6}} = 0.35376 \implies \theta_2 \approx 20.718^\circ$$
+                $$\Delta\theta = \theta_2 - \theta_1 \approx 0.023^\circ \approx 4.0 \times 10^{-4}\text{ rad}$$
+            </div>
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Question 6</h4>
+        <p><strong>Problem:</strong> Light consisting of two wavelengths which differ by $160\text{ nm}$ passes through a diffraction grating with $2.5 \times 10^5\text{ lines per metre}$. In the diffracted light, the third order of one wavelength coincides with the fourth order of the other. What are the two wavelengths and at what angle of diffraction does this coincidence occur?</p>
+        <button type="button" class="solution-toggle" onclick="toggleSolution('sol6', this)">Show Solution</button>
+        <div id="sol6" class="solution-content">
+            <p><strong>Solution:</strong> For coincidence at angle $\theta$, $3\lambda_a = 4\lambda_b$. Since $\lambda_a > \lambda_b$ and $\lambda_a - \lambda_b = 160\text{ nm}$:</p>
+            <div class="formula-box">
+                $$\lambda_a = \frac{4}{3}\lambda_b \implies \frac{4}{3}\lambda_b - \lambda_b = 160\text{ nm} \implies \frac{1}{3}\lambda_b = 160\text{ nm}$$
+                $$\lambda_b = 480\text{ nm}, \qquad \lambda_a = \frac{4}{3}(480\text{ nm}) = 640\text{ nm}$$
+            </div>
+            <p>With $N = 2.5 \times 10^5\text{ m}^{-1}$, grating spacing is $d = \frac{1}{2.5 \times 10^5\text{ m}^{-1}} = 4.0 \times 10^{-6}\text{ m}$:</p>
+            <div class="formula-box">
+                $$\sin\theta = \frac{3\lambda_a}{d} = \frac{3 \times (6.40 \times 10^{-7}\text{ m})}{4.0 \times 10^{-6}\text{ m}} = 0.48 \implies \theta = \arcsin(0.48) \approx 28.69^\circ$$
+            </div>
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Question 7</h4>
+        <p><strong>Problem:</strong> Light of wavelength $600\text{ nm}$ is incident normally on a diffraction grating of width $20.0\text{ mm}$ on which $10.0 \times 10^3$ lines have been ruled. Calculate the angular positions of various orders.</p>
+        <button type="button" class="solution-toggle" onclick="toggleSolution('sol7', this)">Show Solution</button>
+        <div id="sol7" class="solution-content">
+            <p><strong>Solution:</strong> Given $\lambda = 600\text{ nm} = 6.0 \times 10^{-7}\text{ m}$, width $= 20.0\text{ mm} = 2.0 \times 10^{-2}\text{ m}$, and total lines $= 10.0 \times 10^3$:</p>
+            <div class="formula-box">
+                $$d = \frac{2.0 \times 10^{-2}\text{ m}}{10.0 \times 10^3} = 2.0 \times 10^{-6}\text{ m}$$
+                $$n_{\max} = \left\lfloor \frac{d}{\lambda} \right\rfloor = \left\lfloor \frac{2.0 \times 10^{-6}\text{ m}}{6.0 \times 10^{-7}\text{ m}} \right\rfloor = 3$$
+            </div>
+            <p>Using $\theta_n = \arcsin\!\left(\frac{n\lambda}{d}\right) = \arcsin(0.30n)$ for each possible order $n$:</p>
+            <div class="formula-box">
+                $$\theta_0 = 0^\circ, \qquad \theta_1 = \arcsin(0.30) \approx 17.46^\circ, \qquad \theta_2 = \arcsin(0.60) \approx 36.87^\circ, \qquad \theta_3 = \arcsin(0.90) \approx 64.16^\circ$$
+            </div>
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Question 8</h4>
+        <p><strong>Problem:</strong> A rectangular piece of glass $2\text{ cm} \times 3\text{ cm}$ has $18000$ evenly spaced lines ruled across its whole surface, parallel to the shorter side, to form a diffraction grating. Parallel rays of light of wavelength $5 \times 10^{-5}\text{ cm}$ fall normally on the grating. What is the highest order of spectrum in the transmitted light?</p>
+        <button type="button" class="solution-toggle" onclick="toggleSolution('sol8', this)">Show Solution</button>
+        <div id="sol8" class="solution-content">
+            <p><strong>Solution:</strong> Lines parallel to the shorter side ($2\text{ cm}$) are ruled across the longer side of length $3\text{ cm}$, with $\lambda = 5 \times 10^{-5}\text{ cm}$:</p>
+            <div class="formula-box">
+                $$d = \frac{3\text{ cm}}{18000} = \frac{1}{6000}\text{ cm} \approx 1.667 \times 10^{-4}\text{ cm}$$
+                $$n_{\max} = \left\lfloor \frac{d}{\lambda} \right\rfloor = \left\lfloor \frac{(1/6000)\text{ cm}}{5 \times 10^{-5}\text{ cm}} \right\rfloor = \lfloor 3.33 \rfloor = 3$$
+            </div>
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Question 9</h4>
+        <p><strong>Problem:</strong> Light of wavelength $535\text{ nm}$ falls normally on a diffraction grating. Find its grating spacing if the diffraction angle $35^\circ$ corresponds to one of the principal maxima and the highest order of spectrum is equal to $5$.</p>
+        <button type="button" class="solution-toggle" onclick="toggleSolution('sol9', this)">Show Solution</button>
+        <div id="sol9" class="solution-content">
+            <p><strong>Solution:</strong> Since the highest order is $n_{\max} = 5$, $\sin\theta = \frac{n\lambda}{d}$ must have $n \le 5$ and $\frac{6\lambda}{d} > 1 \ge \frac{5\lambda}{d}$. For $\lambda = 535\text{ nm} = 5.35 \times 10^{-7}\text{ m}$ and $\theta = 35^\circ$ ($\sin 35^\circ \approx 0.5736$), the principal maximum at $35^\circ$ corresponds to an integer order $n \in \{1, 2, 3, 4, 5\}$:</p>
+            <div class="formula-box">
+                $$d = \frac{n\lambda}{\sin 35^\circ} = \frac{n \times (5.35 \times 10^{-7}\text{ m})}{0.573576} \approx n \times 9.327 \times 10^{-7}\text{ m}$$
+            </div>
+            <p>Taking $n = 1$ (the standard first-order reading; similarly $n = 2, 3, 4, 5$ if a higher order is specified):</p>
+            <div class="formula-box">
+                $$d_1 \approx 9.33 \times 10^{-7}\text{ m} \quad (d_2 \approx 1.87 \times 10^{-6}\text{ m},\; d_3 \approx 2.80 \times 10^{-6}\text{ m},\; d_4 \approx 3.73 \times 10^{-6}\text{ m},\; d_5 \approx 4.66 \times 10^{-6}\text{ m})$$
+            </div>
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Question 10</h4>
+        <p><strong>Problem:</strong> In a diffraction grating experiment using normal incidence in the second-order spectrum ($n = 2$), the angle of diffraction for the sodium $D_1$ line is $\theta_1 = 42^\circ$ with wavelength $\lambda_1 = 5896\text{ \AA}$. Find the number of lines per centimetre of the grating and the wavelength $\lambda_2$ of the $D_2$ line for a second-order diffraction angle $\theta_2$.</p>
+        <button type="button" class="solution-toggle" onclick="toggleSolution('sol10', this)">Show Solution</button>
+        <div id="sol10" class="solution-content">
+            <p><strong>Solution:</strong> For $n = 2$, $\lambda_1 = 5896\text{ \AA} = 5.896 \times 10^{-5}\text{ cm}$, and $\theta_1 = 42^\circ$ ($\sin 42^\circ \approx 0.66913$):</p>
+            <div class="formula-box">
+                $$d = \frac{2\lambda_1}{\sin 42^\circ} = \frac{2 \times (5.896 \times 10^{-5}\text{ cm})}{0.66913} \approx 1.7624 \times 10^{-4}\text{ cm}$$
+                $$N = \frac{1}{d} \approx \frac{1}{1.7624 \times 10^{-4}\text{ cm}} \approx 5674\text{ lines/cm}$$
+            </div>
+            <p>For any second-order diffraction angle $\theta_2$ of the $D_2$ line, $\lambda_2 = \frac{d\sin\theta_2}{2}$ (note that the source image prints $D_2 = 42^\circ$ identically to $D_1$, which would yield $\lambda_2 = \lambda_1 = 5896\text{ \AA}$; substitute the measured $\theta_2$ value if different):</p>
+            <div class="formula-box">
+                $$\lambda_2 = \frac{d\sin\theta_2}{2} \quad (\text{for } \theta_2 = 42^\circ,\; \lambda_2 = 5896\text{ \AA})$$
+            </div>
+        </div>
+    </div>
+        <h4>1. Concept of Polarization of Light</h4>
+    <p><strong>Polarization of light</strong> is the restriction of the electric field vibrations of a transverse light wave to a single plane perpendicular to the direction of wave propagation. In <strong>unpolarized light</strong>, vibrations occur symmetrically in all planes perpendicular to the ray, whereas in <strong>plane-polarized light</strong>, vibrations lie in one plane.</p>
+
+    <div class="law-quote">
+        Polarization is a unique property of transverse waves; rotating an analyzer in the path of plane-polarized light varies transmitted intensity between maximum and zero, proving light is transverse.
+    </div>
+        <h4>2. Methods of Producing Plane Polarized Light</h4>
+
+    <ol>
+        <li><strong>Polarization by Polaroid (Selective Absorption):</strong> A polarizing sheet transmits vibrations parallel to its pass axis and absorbs perpendicular components.</li>
+        <li><strong>Polarization by Reflection:</strong> At a specific incidence angle on a dielectric surface, reflected light becomes plane polarized.</li>
+        <li><strong>Polarization by Double Refraction:</strong> Crystals such as calcite split unpolarized light into ordinary ($O$) and extraordinary ($E$) rays polarized in perpendicular planes.</li>
+        <li><strong>Polarization by Scattering:</strong> Light scattered by air molecules or fine particles becomes plane polarized along directions perpendicular to the incident beam.</li>
+    </ol>
+
+    <img src="polarized_light_by_polaroid.png" alt="Unpolarized light passing through a Polaroid filter to produce plane polarized light" class="note-image">
+
+    <img src="plane_polarized_wave_by_reflection.png" alt="Unpolarized incident light reflecting from a surface as plane polarized light" class="note-image">
+
+    <img src="polarization_by_double_refraction.png" alt="Polarization by double refraction through a crystal block" class="note-image">
+
+    <img src="polarization_by_scattering.png" alt="Unpolarized light scattered by an air molecule producing polarized light" class="note-image">
+        <h4>3. Brewster's Law</h4>
+
+    <div class="law-quote">
+        Brewster's Law states that the refractive index $n$ of a transparent medium equals the tangent of the polarizing (Brewster) angle $i_p$: $n = \tan i_p$.
+    </div>
+
+    <img src="polarization_by_reflection_brewster.png" alt="Unpolarized light incident at polarizing angle i_p with reflected polarized light and refracted light at angle r" class="note-image">
+
+    <h4>Proof of Brewster's Law</h4>
+    <p>When unpolarized light strikes a boundary at the polarizing angle $i_p$, the reflected ray is totally plane polarized and the angle between the reflected ray and the refracted ray (at angle $r$) is $90^\circ$. Using angles along the normal:</p>
+
+    <div class="formula-box">
+        $$i_p + 90^\circ + r = 180^\circ \implies r = 90^\circ - i_p$$
+    </div>
+
+    <p>Applying Snell's law for light entering the medium of refractive index $n$ from air:</p>
+
+    <div class="formula-box">
+        $$n = \frac{\sin i_p}{\sin r} = \frac{\sin i_p}{\sin(90^\circ - i_p)} = \frac{\sin i_p}{\cos i_p} = \tan i_p$$
+    </div>
+
+    <div class="example-box">
+        <h4>Worked Example</h4>
+        <p><strong>Problem:</strong> Light is incident on a glass plate of refractive index $1.50$. Find the polarizing angle of incidence.</p>
+        <p><strong>Solution:</strong> Using $n = \tan i_p$ with $n = 1.50$:</p>
+        <div class="formula-box">
+            $$i_p = \tan^{-1}(1.50) \approx 56.3^\circ$$
+        </div>
+    </div>
+        <h4>4. Optical Activity of Solution</h4>
+
+    <p><strong>Optical activity</strong> is the property of certain solutions (such as sugar solution) to rotate the plane of polarization of plane-polarized light passing through them. Solutions that rotate the plane clockwise (facing the source) are <strong>dextrorotatory</strong>, and those that rotate it counter-clockwise are <strong>levorotatory</strong>.</p>
+
+    <img src="saccharimeter_optical_activity.png" alt="Saccharimeter setup showing light source, Polaroid P, optically active sample tube, Analyzer A, and viewer" class="note-image">
+
+    <p>In a <strong>saccharimeter</strong>, the angle of rotation $\alpha$ of a solution of concentration $c$ in a tube of length $L$ is given by:</p>
+
+    <div class="formula-box">
+        $$\alpha = [\alpha]_\lambda^T \, L \, c$$
+    </div>
+        <h4>5. Applications of Polarization</h4>
+
+    <ul>
+        <li><strong>Glare Reduction:</strong> Polarizing sunglasses block horizontally polarized glare from wet roads, water, and glass.</li>
+        <li><strong>Photography &amp; Optics:</strong> Polarizing filters improve sky contrast and suppress unwanted reflections on non-metallic surfaces.</li>
+        <li><strong>Sugar &amp; Chemical Analysis:</strong> Saccharimeters and polarimeters determine solution concentrations.</li>
+        <li><strong>Displays &amp; 3D Systems:</strong> Liquid crystal displays and 3D viewing systems use polarization control.</li>
+    </ul>
+
+    <table class="matching-table">
+        <thead>
+            <tr>
+                <th>Concept / Law</th>
+                <th>Key Formula / Relation</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Brewster's Law</td>
+                <td>$n = \tan i_p$ (with $i_p + r = 90^\circ$)</td>
+            </tr>
+            <tr>
+                <td>Malus's Law</td>
+                <td>$I = I_0\cos^2\phi$</td>
+            </tr>
+            <tr>
+                <td>Optical rotation</td>
+                <td>$\alpha = [\alpha]_\lambda^T \, L \, c$</td>
+            </tr>
+        </tbody>
+    </table>
+        <h4>Exercise 7.8: Questions and Solutions</h4>
+
+    <!-- Question 1 -->
+    <div class="example-box">
+        <h4>Question 1</h4>
+        <p><strong>Problem:</strong> Calculate the polarizing angle of glass, water, and diamond with refractive indices; $1.53$, $1.33$, and $2.42$, respectively.</p>
+        <button type="button" class="solution-toggle" onclick="toggleSolution('sol1', this)">Show Solution</button>
+        <div id="sol1" class="solution-content">
+            <p><strong>Solution:</strong> By Brewster's Law, the polarizing angle (Brewster's angle) $\theta_p$ is related to the refractive index $\mu$ of the medium by:</p>
+            <div class="formula-box">
+                $$\tan\theta_p = \mu \implies \theta_p = \arctan(\mu)$$
+            </div>
+            <ul>
+                <li>
+                    <strong>For Glass ($\mu = 1.53$):</strong>
+                    <div class="formula-box">
+                        $$\theta_p = \arctan(1.53) \approx 56.83^\circ \quad (56^\circ 50')$$
+                    </div>
+                </li>
+                <li>
+                    <strong>For Water ($\mu = 1.33$):</strong>
+                    <div class="formula-box">
+                        $$\theta_p = \arctan(1.33) \approx 53.06^\circ \quad (53^\circ 4')$$
+                    </div>
+                </li>
+                <li>
+                    <strong>For Diamond ($\mu = 2.42$):</strong>
+                    <div class="formula-box">
+                        $$\theta_p = \arctan(2.42) \approx 67.55^\circ \quad (67^\circ 33')$$
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Question 2 -->
+    <div class="example-box">
+        <h4>Question 2</h4>
+        <p><strong>Problem:</strong></p>
+        <ol type="a">
+            <li>What is meant by polarization and angle of polarization?</li>
+            <li>Calculate the angle of polarization for water of refractive index $1.33$.</li>
+        </ol>
+        <button type="button" class="solution-toggle" onclick="toggleSolution('sol2', this)">Show Solution</button>
+        <div id="sol2" class="solution-content">
+            <p><strong>Solution:</strong></p>
+            <ol type="a">
+                <li>
+                    <strong>Definitions:</strong>
+                    <ul>
+                        <li><strong>Polarization:</strong> The phenomenon by which the transverse vibrations of light waves are restricted to a single plane perpendicular to the direction of propagation.</li>
+                        <li><strong>Angle of Polarization (Brewster's Angle, $\theta_p$):</strong> The angle of incidence at which unpolarized light incident on a transparent dielectric surface is reflected as completely plane-polarized light, with the reflected and refracted rays mutually perpendicular ($90^\circ$).</li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>Calculation for Water ($\mu = 1.33$):</strong>
+                    <div class="formula-box">
+                        $$\tan\theta_p = \mu \implies \theta_p = \arctan(1.33) \approx 53.06^\circ \quad (53^\circ 4')$$
+                    </div>
+                </li>
+            </ol>
+        </div>
+    </div>
+
+    <!-- Question 3 -->
+    <div class="example-box">
+        <h4>Question 3</h4>
+        <p><strong>Problem:</strong> Explain what is meant by double refraction. Describe how you could demonstrate experimentally that two refracted beams produced from a single beam by a piece of calcite are plain polarized at right angles to each other.</p>
+        <button type="button" class="solution-toggle" onclick="toggleSolution('sol3', this)">Show Solution</button>
+        <div id="sol3" class="solution-content">
+            <p><strong>Solution:</strong></p>
+            <p><strong>Double Refraction (Birefringence):</strong> The splitting of an unpolarized light beam entering an anisotropic crystal (such as calcite) into two refracted rays: the <em>ordinary ray</em> ($O$-ray), which obeys Snell's law, and the <em>extraordinary ray</em> ($E$-ray), which does not.</p>
+
+            <p><strong>Experimental Demonstration:</strong></p>
+            <ol>
+                <li>Pass a narrow beam of unpolarized light through a calcite crystal so that two separated refracted spots appear on a screen.</li>
+                <li>Place a Polaroid analyzer in front of the emerging beams and rotate it slowly through $360^\circ$.</li>
+                <li>Observe that when one spot reaches maximum brightness, the other is completely extinguished ($0$ intensity); rotating the analyzer by $90^\circ$ reverses this so the extinguished spot becomes brightest and the other vanishes.</li>
+                <li>Because maximum transmission of one beam coincides with total extinction of the other at a $90^\circ$ rotation, the two beams are plane-polarized perpendicular to each other.</li>
+            </ol>
+        </div>
+    </div>
+
+    <!-- Question 4 -->
+    <div class="example-box">
+        <h4>Question 4</h4>
+        <p><strong>Problem:</strong> Explain why polaroid sunglasses are effective in reducing glare.</p>
+        <button type="button" class="solution-toggle" onclick="toggleSolution('sol4', this)">Show Solution</button>
+        <div id="sol4" class="solution-content">
+            <p><strong>Solution:</strong></p>
+            <ul>
+                <li>Sunlight reflecting off horizontal surfaces (such as wet roads, water, or smooth hoods) becomes predominantly or completely horizontally polarized, causing intense glare.</li>
+                <li>Polaroid sunglasses have a vertical transmission axis.</li>
+                <li>They absorb horizontally polarized glare while transmitting vertical vibration components, reducing glare and improving visual clarity.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Question 5 -->
+    <div class="example-box">
+        <h4>Question 5</h4>
+        <p><strong>Problem:</strong></p>
+        <ol type="a">
+            <li>Use a sketch diagram to show how you would demonstrate that a beam of light is completely polarized.</li>
+            <li>A parallel beam of unpolarized light is incident at an angle of $58^\circ$ on a plane glass surface and the reflected beam is completely polarized. What is the refractive index of the glass, and the angle of refraction of the transmitted beam?</li>
+        </ol>
+        <button type="button" class="solution-toggle" onclick="toggleSolution('sol5', this)">Show Solution</button>
+        <div id="sol5" class="solution-content">
+            <p><strong>Solution:</strong></p>
+            <ol type="a">
+                <li>
+                    <strong>Demonstration of Complete Polarization:</strong>
+                    <p>Direct the beam through a rotatable Polaroid analyzer onto a screen or detector. If the transmitted intensity alternates between maximum and zero (complete extinction) twice per $360^\circ$ rotation, the beam is completely plane-polarized.</p>
+
+                    <div class="diagram-container">
+                        <svg viewBox="0 0 600 180" width="100%" height="auto" style="max-width: 500px; font-family: Arial, sans-serif;">
+                            <defs>
+                                <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                                    <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#2d3748"/>
+                                </marker>
+                            </defs>
+
+                            <line x1="30" y1="90" x2="520" y2="90" stroke="#4a5568" stroke-width="2" stroke-dasharray="4,4"/>
+
+                            <line x1="40" y1="90" x2="190" y2="90" stroke="#007bff" stroke-width="2.5" marker-end="url(#arrow)"/>
+                            <g stroke="#007bff" stroke-width="1.5">
+                                <line x1="90" y1="65" x2="90" y2="115" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+                                <line x1="140" y1="65" x2="140" y2="115" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+                            </g>
+                            <text x="60" y="50" font-size="11" fill="#2d3748" font-weight="bold">Polarized Beam</text>
+                            <text x="65" y="135" font-size="10" fill="#4a5568">(Vertical vibrations)</text>
+
+                            <g transform="translate(200, 40)">
+                                <rect x="0" y="0" width="60" height="100" rx="4" fill="#e2e8f0" stroke="#4a5568" stroke-width="2"/>
+                                <line x1="30" y1="10" x2="30" y2="90" stroke="#2d3748" stroke-width="1.5" stroke-dasharray="2,2"/>
+                                <line x1="20" y1="15" x2="40" y2="15" stroke="#2d3748" stroke-width="1"/>
+                                <line x1="20" y1="85" x2="40" y2="85" stroke="#2d3748" stroke-width="1"/>
+                                <text x="15" y="-10" font-size="11" font-weight="bold" fill="#2d3748">Analyzer</text>
+                                <text x="6" y="115" font-size="10" fill="#4a5568">Rotatable</text>
+                            </g>
+
+                            <line x1="265" y1="90" x2="400" y2="90" stroke="#007bff" stroke-width="2" marker-end="url(#arrow)"/>
+
+                            <g transform="translate(420, 30)">
+                                <rect x="0" y="0" width="100" height="120" rx="3" fill="#edf2f7" stroke="#4a5568" stroke-width="1.5"/>
+                                <text x="15" y="25" font-size="10" font-weight="bold" fill="#2d3748">Screen / Observer</text>
+                                <circle cx="50" cy="60" r="16" fill="#000" opacity="0.15"/>
+                                <text x="12" y="95" font-size="10" fill="#c53030" font-weight="bold">Full Extinction</text>
+                                <text x="14" y="110" font-size="9" fill="#4a5568">when axis is 90°</text>
+                            </g>
+                        </svg>
+                        <p style="font-size: 13px; color: #4a5568; margin-top: 5px;">
+                            <em>Rotating the analyzer to $90^\circ$ relative to the beam's polarization axis gives complete extinction.</em>
+                        </p>
+                    </div>
+                </li>
+                <li>
+                    <strong>Calculations:</strong>
+                    <p>For $\theta_p = 58^\circ$ giving a completely polarized reflected ray:</p>
+                    <ul>
+                        <li>
+                            <strong>Refractive Index ($\mu$):</strong>
+                            <div class="formula-box">
+                                $$\mu = \tan(58^\circ) \approx 1.6003 \approx 1.60$$
+                            </div>
+                        </li>
+                        <li>
+                            <strong>Angle of Refraction ($r$):</strong>
+                            <div class="formula-box">
+                                $$r = 90^\circ - 58^\circ = 32^\circ$$
+                            </div>
+                        </li>
+                    </ul>
+                </li>
+            </ol>
+        </div>
+    </div>
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="footer-credit">
+            <span>Author &amp; Designer(IT): Waziri.R.Ngonyani</span>
+            <span>Contact#: 0782469810</span>
+        </div>
+    </div>
+
+    <script src="physic_form2.js"></script>
 </body>
 </html>
