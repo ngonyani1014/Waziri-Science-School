@@ -83,7 +83,7 @@
           <h3>Protected Study Notes</h3>
           <p>Enter the access password to view Form 5 Physics Notes.</p>
           <form id="auth-form">
-              <input type="password" id="Ngonyani1004!" placeholder="Enter password..." required autocomplete="off">
+              <input type="password" id="password-input" placeholder="Enter password..." required autocomplete="off">
               <button type="submit">Unlock Notes</button>
           </form>
           <div id="auth-error">Incorrect password. Please try again.</div>
@@ -290,13 +290,17 @@
             $$t = \frac{n\lambda}{\mu - 1} = \frac{8 \times (5.89 \times 10^{-7}\text{ m})}{1.60 - 1}$$
             $$t = \frac{4.712 \times 10^{-6}}{0.60} = 7.85 \times 10^{-6}\text{ m} \quad (\text{or } 7.85\ \mu\text{m})$$</p>
         </div>
+
+        <div class="footer-credit">
+            <span>ACSEE Physics — Wave Optics</span>
+            <span>Young's Double Slit Interference</span>
+        </div>
       </div>
   </div>
 
   <script>
       (function () {
-          // SHA-256 hash of "Ngonyani1004!"
-          const TARGET_HASH = "e4804eb764f950f4389833622f71cf76963506910373c173c022e84f1f0c659d";
+          const ACCESS_KEY = "Ngonyani1004!";
           const SESSION_KEY = "physics_f5_unlocked";
 
           const overlay = document.getElementById("auth-overlay");
@@ -313,12 +317,14 @@
               }
           }
 
-          // Keep unlocked during the active browser tab session
           if (sessionStorage.getItem(SESSION_KEY) === "true") {
               unlockPage();
           }
 
           async function sha256(message) {
+              if (!window.crypto || !window.crypto.subtle) {
+                  throw new Error("Secure context (HTTPS) required for Web Crypto.");
+              }
               const msgBuffer = new TextEncoder().encode(message);
               const hashBuffer = await crypto.subtle.digest("SHA-256", msgBuffer);
               const hashArray = Array.from(new Uint8Array(hashBuffer));
@@ -327,15 +333,23 @@
 
           form.addEventListener("submit", async function (e) {
               e.preventDefault();
-              const enteredHash = await sha256(input.value);
-              if (enteredHash === TARGET_HASH) {
-                  sessionStorage.setItem(SESSION_KEY, "true");
-                  errorMsg.style.display = "none";
-                  unlockPage();
-              } else {
+              try {
+                  const expectedHash = await sha256(ACCESS_KEY);
+                  const enteredHash = await sha256(input.value);
+
+                  if (enteredHash === expectedHash) {
+                      sessionStorage.setItem(SESSION_KEY, "true");
+                      errorMsg.style.display = "none";
+                      unlockPage();
+                  } else {
+                      errorMsg.textContent = "Incorrect password. Please try again.";
+                      errorMsg.style.display = "block";
+                      input.value = "";
+                      input.focus();
+                  }
+              } catch (err) {
+                  errorMsg.textContent = "Password check requires HTTPS on a live browser page.";
                   errorMsg.style.display = "block";
-                  input.value = "";
-                  input.focus();
               }
           });
       })();
