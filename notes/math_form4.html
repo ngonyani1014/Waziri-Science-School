@@ -696,7 +696,7 @@
 
         <!-- SECTION 1: INVERSE OF A MATRIX -->
         <div class="section-header">
-            <h3>1. Inverse of a Matrix</h3>
+            <h3>7.9:Inverse of a Matrix</h3>
         </div>
         <p>
             Let $A$ be a square matrix of order $n \times n$. Matrix $A$ is said to be <strong>invertible</strong> (or <strong>non-singular</strong>) if there exists a square matrix $B$ of the same order $n \times n$ such that:
@@ -755,7 +755,7 @@
 
         <!-- SECTION 2: PROPERTIES OF INVERSE OF A MATRIX -->
         <div class="section-header">
-            <h3>2. Properties of the Inverse of a Matrix</h3>
+            <h3>8.0:Properties of the Inverse of a Matrix</h3>
         </div>
 
         <p>
@@ -837,11 +837,137 @@
         <div class="formula-box">
             $$\det(AA^{-1}) = \det(I) \implies \det(A)\det(A^{-1}) = 1 \implies \det(A^{-1}) = \frac{1}{\det(A)}$$
         </div>
+<div class="section-header">
+            <h3>8.1:Uses of Matrices in Solving Simultaneous Equations</h3>
+        </div>
+        <!-- SECTION 1: MATRIX FORMULATION -->
+            <h4>1. Representing Simultaneous Equations in Matrix Form</h4>
+
+        <p>
+            Consider a system of two linear simultaneous equations in two unknowns $x$ and $y$:
+        </p>
+
+        <div class="formula-box">
+            $$a_1 x + b_1 y = c_1$$
+            $$a_2 x + b_2 y = c_2$$
+        </div>
+
+        <p>
+            Using the definition of matrix multiplication, this system can be written compactly as a single matrix equation $AX = B$:
+        </p>
+
+        <div class="formula-box">
+            $$\begin{pmatrix} a_1 & b_1 \\ a_2 & b_2 \end{pmatrix}\begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} c_1 \\ c_2 \end{pmatrix}$$
+        </div>
+
+        <p>
+            where:
+        </p>
+        <ul>
+            <li><strong>$A = \begin{pmatrix} a_1 & b_1 \\ a_2 & b_2 \end{pmatrix}$</strong> is the <strong>coefficient matrix</strong>.</li>
+            <li><strong>$X = \begin{pmatrix} x \\ y \end{pmatrix}$</strong> is the <strong>column matrix of unknowns</strong> (variables).</li>
+            <li><strong>$B = \begin{pmatrix} c_1 \\ c_2 \end{pmatrix}$</strong> is the <strong>column matrix of constants</strong>.</li>
+        </ul>
+
+        <!-- SECTION 2: PROOF / DERIVATION OF SOLUTION -->
+            <h4>2. Solving Using the Inverse Matrix (Proof / Derivation)</h4>
+
+        <div class="law-quote">
+            If $AX = B$ and $A$ is invertible ($\det(A) \neq 0$), then the system has the unique solution $X = A^{-1}B$.
+        </div>
+
+        <p><strong>Proof (Derivation):</strong></p>
+        <ol>
+            <li>Start with the matrix equation:
+                $$AX = B$$
+            </li>
+            <li>Since $A$ is non-singular ($\det(A) \neq 0$), its inverse $A^{-1}$ exists. Multiply both sides on the <strong>left</strong> by $A^{-1}$ (order matters because matrix multiplication is not commutative in general):
+                $$A^{-1}(AX) = A^{-1}B$$
+            </li>
+            <li>By associativity of matrix multiplication:
+                $$(A^{-1}A)X = A^{-1}B$$
+            </li>
+            <li>Since $A^{-1}A = I$ (the identity matrix):
+                $$IX = A^{-1}B$$
+            </li>
+            <li>Since $IX = X$ for any conformable matrix $X$:
+                $$X = A^{-1}B$$
+            </li>
+        </ol>
+
+        <p>
+            For a $2 \times 2$ system with $A = \begin{pmatrix} a_1 & b_1 \\ a_2 & b_2 \end{pmatrix}$ and $\det(A) = a_1 b_2 - b_1 a_2 \neq 0$:
+        </p>
+
+        <div class="formula-box">
+            $$\begin{pmatrix} x \\ y \end{pmatrix} = \frac{1}{a_1 b_2 - b_1 a_2}\begin{pmatrix} b_2 & -b_1 \\ -a_2 & a_1 \end{pmatrix}\begin{pmatrix} c_1 \\ c_2 \end{pmatrix}$$
+        </div>
+
+        <!-- SECTION 3: CONDITIONS FOR SOLUTIONS -->
+            <h4>3. Conditions for Existence and Uniqueness of Solutions</h4>
+
+        <table class="matching-table">
+            <thead>
+                <tr>
+                    <th>Condition</th>
+                    <th>Nature of Solution</th>
+                    <th>Geometric Meaning (2 Lines)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>$\det(A) \neq 0$</td>
+                    <td>Unique solution: $X = A^{-1}B$</td>
+                    <td>Lines intersect at a single point</td>
+                </tr>
+                <tr>
+                    <td>$\det(A) = 0$ and consistent</td>
+                    <td>Infinitely many solutions</td>
+                    <td>Lines coincide (same line)</td>
+                </tr>
+                <tr>
+                    <td>$\det(A) = 0$ and inconsistent</td>
+                    <td>No solution</td>
+                    <td>Distinct parallel lines</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- SECTION 4: WORKED EXAMPLES -->
+            <h4>4. Worked Examples</h4>
+
+        <div class="example-box">
+            <strong>Example 1 (Unique Solution):</strong> Solve the simultaneous equations using matrices:<br>
+            $$3x + 2y = 12$$
+            $$5x + 4y = 22$$
+            <br>
+            <strong>Solution:</strong><br>
+            Write in the form $AX = B$:
+            $$\begin{pmatrix} 3 & 2 \\ 5 & 4 \end{pmatrix}\begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} 12 \\ 22 \end{pmatrix}$$
+            Find the determinant of $A$:
+            $$\det(A) = (3)(4) - (2)(5) = 12 - 10 = 2 \neq 0$$
+            Find $A^{-1}$:
+            $$A^{-1} = \frac{1}{2}\begin{pmatrix} 4 & -2 \\ -5 & 3 \end{pmatrix}$$
+            Compute $X = A^{-1}B$:
+            $$\begin{pmatrix} x \\ y \end{pmatrix} = \frac{1}{2}\begin{pmatrix} 4 & -2 \\ -5 & 3 \end{pmatrix}\begin{pmatrix} 12 \\ 22 \end{pmatrix} = \frac{1}{2}\begin{pmatrix} 4(12) + (-2)(22) \\ (-5)(12) + 3(22) \end{pmatrix} = \frac{1}{2}\begin{pmatrix} 48 - 44 \\ -60 + 66 \end{pmatrix} = \frac{1}{2}\begin{pmatrix} 4 \\ 6 \end{pmatrix} = \begin{pmatrix} 2 \\ 3 \end{pmatrix}$$
+            Therefore, $x = 2$ and $y = 3$.
+        </div>
+
+        <div class="example-box">
+            <strong>Example 2 (Singular Case):</strong> Test whether the system below has a unique inverse solution:<br>
+            $$2x + 4y = 6$$
+            $$3x + 6y = 10$$
+            <br>
+            <strong>Solution:</strong><br>
+            Here $A = \begin{pmatrix} 2 & 4 \\ 3 & 6 \end{pmatrix}$.<br>
+            $$\det(A) = (2)(6) - (4)(3) = 12 - 12 = 0$$
+            Because $\det(A) = 0$, matrix $A$ is singular and $A^{-1}$ does not exist. Furthermore, dividing the first equation by $2$ gives $x + 2y = 3$, while dividing the second by $3$ gives $x + 2y = \frac{10}{3}$ (contradiction), so the system has no solution.
+        </div>
+
+     
+
 
        
-
-
-
 
 
 
