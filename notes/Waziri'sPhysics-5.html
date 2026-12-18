@@ -695,6 +695,104 @@
     <div class="example-box">
         <h4>Problem 3: Oblique Incidence Fringe Condition</h4>
         <p>Monochromatic light of wavelength $500\text{ nm}$ is incident at an angle of $30^\circ$ on a thin film of refractive index $\mu = 1.25$ and thickness $4.0 \times 10^{-7}\text{ m}$. Determine whether the reflected light forms a bright or dark fringe.</p>
+<div class="topic-header">
+        <h2>Waves and Optics</h2>
+        <h3>Thin-Film Interference: Optical Path Difference, Fringes &amp; NECTA Problems</h3>
+    </div>
+
+    <div class="section-header">
+        <h3>1. Derivation of Optical Path Difference</h3>
+    </div>
+
+    <p>Consider a monochromatic ray incident at angle $i$ on a parallel-sided thin film of thickness $t$ and refractive index $\mu$ (surrounded by air, $n = 1$). At point $A$, part of the light reflects as <strong>Ray 1</strong>, while the refracted part travels at angle $r$ to $B$, reflects at the bottom surface to $C$, and emerges as <strong>Ray 2</strong>.</p>
+
+    <img src="thin_film_interference.png" alt="Thin-film interference ray diagram showing Ray 1, Ray 2, film thickness t, refractive index mu, and perpendicular CD" class="note-image">
+
+    <p>Drop a perpendicular $CD$ from $C$ onto Ray 1 so that $DI = CI$ beyond the wavefront $CD$:</p>
+    <ul>
+        <li>Optical path of Ray 1: $L_1 = AD + DI$.</li>
+        <li>Optical path of Ray 2: $L_2 = \mu(AB + BC) + CI$.</li>
+        <li>Geometric path difference (before phase change): $\Delta_{\text{geom}} = \mu(AB + BC) - AD$.</li>
+    </ul>
+
+    <p>From the film geometry, $AB = BC = \frac{t}{\cos r}$ and $AC = 2t\tan r$. In right-angled $\triangle ACD$, $AD = AC\sin i = 2t\tan r\sin i$. Applying Snell's law ($\sin i = \mu\sin r$):</p>
+
+    <div class="formula-box">
+        $$\Delta_{\text{geom}} = \mu\left(\frac{2t}{\cos r}\right) - 2t\left(\frac{\sin r}{\cos r}\right)(\mu\sin r) = \frac{2\mu t}{\cos r}(1 - \sin^2 r) = 2\mu t\cos r$$
+    </div>
+
+    <p>At the top air-to-film boundary ($A$), Ray 1 undergoes a $\pi$ phase change (equivalent to an extra optical path of $\frac{\lambda}{2}$), whereas reflection at the film-to-air bottom boundary ($B$) has no phase reversal. Thus, the effective optical path difference is:</p>
+
+    <div class="formula-box">
+        $$\Delta = 2\mu t\cos r + \frac{\lambda}{2}$$
+    </div>
+
+    <div class="section-header">
+        <h3>2. Conditions for Bright and Dark Fringes (Reflected Light)</h3>
+    </div>
+
+    <ul>
+        <li><strong>Constructive interference (Bright fringes):</strong> Total effective path difference equals an integer multiple of $\lambda$:
+            <div class="formula-box">
+                $$2\mu t\cos r + \frac{\lambda}{2} = m\lambda \quad \Longrightarrow \quad 2\mu t\cos r = \left(m - \frac{1}{2}\right)\lambda \qquad (m = 1, 2, 3, \dots)$$
+            </div>
+        </li>
+        <li><strong>Destructive interference (Dark fringes):</strong> Total effective path difference equals an odd half-wavelength:
+            <div class="formula-box">
+                $$2\mu t\cos r + \frac{\lambda}{2} = \left(m + \frac{1}{2}\right)\lambda \quad \Longrightarrow \quad 2\mu t\cos r = m\lambda \qquad (m = 0, 1, 2, \dots)$$
+            </div>
+        </li>
+    </ul>
+
+    <table class="matching-table">
+        <thead>
+            <tr>
+                <th>Fringe Type (Reflected)</th>
+                <th>Condition on $2\mu t\cos r$</th>
+                <th>At Normal Incidence ($\cos r = 1$)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Bright (Constructive)</td>
+                <td>$\left(m - \frac{1}{2}\right)\lambda$</td>
+                <td>$2\mu t = \left(m - \frac{1}{2}\right)\lambda$</td>
+            </tr>
+            <tr>
+                <td>Dark (Destructive)</td>
+                <td>$m\lambda$</td>
+                <td>$2\mu t = m\lambda$</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="section-header">
+        <h3>3. NECTA-Style Solved Problems</h3>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 1: Minimum Thickness for Destructive Interference</h4>
+        <p>White light with a strong component at $\lambda = 600\text{ nm}$ falls normally on a soap film ($\mu = 1.33$) in air. Find the minimum non-zero thickness of the film that appears dark in reflected light.</p>
+        <p><strong>Solution:</strong></p>
+        <ul>
+            <li>For dark reflected fringes at normal incidence: $2\mu t = m\lambda$.</li>
+            <li>Minimum non-zero thickness corresponds to $m = 1$: $t = \frac{\lambda}{2\mu} = \frac{6.0 \times 10^{-7}}{2 \times 1.33} \approx \mathbf{2.26 \times 10^{-7}\text{ m}}$ ($226\text{ nm}$).</li>
+        </ul>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 2: Minimum Thickness for Constructive Interference</h4>
+        <p>A glass coating ($\mu = 1.50$) is applied to a lens to reflect light of wavelength $540\text{ nm}$ strongly at normal incidence. Calculate the minimum thickness of the coating.</p>
+        <p><strong>Solution:</strong></p>
+        <ul>
+            <li>For bright reflected fringes: $2\mu t = \left(m - \frac{1}{2}\right)\lambda$.</li>
+            <li>For $m = 1$: $t = \frac{\lambda}{4\mu} = \frac{5.4 \times 10^{-7}}{4 \times 1.50} = \mathbf{9.0 \times 10^{-8}\text{ m}}$ ($90\text{ nm}$).</li>
+        </ul>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 3: Oblique Incidence Fringe Condition</h4>
+        <p>Monochromatic light of wavelength $500\text{ nm}$ is incident at an angle of $30^\circ$ on a thin film of refractive index $\mu = 1.25$ and thickness $4.0 \times 10^{-7}\text{ m}$. Determine whether the reflected light forms a bright or dark fringe.</p>
         <p><strong>Solution:</strong></p>
         <ul>
             <li>From Snell's law: $\sin r = \frac{\sin 30^\circ}{1.25} = 0.40 \implies \cos r = \sqrt{1 - 0.40^2} \approx 0.9165$.</li>
@@ -712,6 +810,7 @@
             <li>$\mu = \frac{7.68 \times 10^{-7}}{6.4 \times 10^{-7}} = \mathbf{1.20}$.</li>
         </ul>
     </div>
+
     <script>
         (function () {
             const ACCESS_KEY = "Ngonyani1004!";
