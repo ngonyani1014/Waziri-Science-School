@@ -1,9 +1,10 @@
-‎<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Physics Form 5 Notes - All Topics</title>
+    <meta name="description" content="Form 5 Physics notes on Young's Double-Slit Experiment and Single-Slit Diffraction, including derivations, proofs, and NECTA examination-style problems.">
+    <title>Physics Form 5 Notes - Wave Optics</title>
     <link rel="stylesheet" href="physics_form2.css">
     <script src="physics_form2.js" defer></script>
     <style>
@@ -77,1648 +78,446 @@
 </head>
 <body>
 
-  <!-- Password Lock Screen -->
-  <div id="auth-overlay">
-      <div class="auth-box">
-          <h3>Protected Study Notes</h3>
-          <p>Enter the access password to view Form 5 Physics Notes.</p>
-          <form id="auth-form">
-              <input type="password" id="password-input" placeholder="Enter password..." required autocomplete="off">
-              <button type="submit">Unlock Notes</button>
-          </form>
-          <div id="auth-error">Incorrect password. Please try again.</div>
-      </div>
-  </div>
-
-  <!-- Main Protected Content -->
-  <div id="protected-content">
-      <div class="notes-container">
-
-
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Physics notes on Young's Double-Slit Experiment and Single-Slit Diffraction, including derivations, proofs, and NECTA examination-style problems.">
-    <title>Wave Optics: Interference &amp; Diffraction - Physics Notes</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
-</head>
-<body>
-
-<div class="notes-container">
-
-    <div class="topic-header">
-        <h2>WAVE OPTICS: INTERFERENCE OF LIGHT</h2>
-        <h3>Young’s Double-Slit Experiment (YDSE)</h3>
+    <!-- Password Lock Screen -->
+    <div id="auth-overlay">
+        <div class="auth-box">
+            <h3>Protected Study Notes</h3>
+            <p>Enter the access password to view Form 5 Physics Notes.</p>
+            <form id="auth-form">
+                <input type="password" id="password-input" placeholder="Enter password..." required autocomplete="off">
+                <button type="submit">Unlock Notes</button>
+            </form>
+            <div id="auth-error">Incorrect password. Please try again.</div>
+        </div>
     </div>
 
-    <h4>Learning Objectives</h4>
-    <p>By the end of this section, a student should be able to:</p>
-    <ul>
-        <li>Explain the concept of interference of light and the importance of coherent sources.</li>
-        <li>Derive the expression for path difference and fringe position.</li>
-        <li>Prove the conditions for constructive and destructive interference.</li>
-        <li>Derive the expression for fringe width and prove equal fringe spacing.</li>
-        <li>Derive the resultant intensity equation for two coherent waves.</li>
-        <li>Solve NECTA-style numerical problems involving Young’s double-slit experiment.</li>
-    </ul>
+    <!-- Main Protected Content -->
+    <div id="protected-content">
+        <div class="notes-container">
 
-    <p>When two coherent monochromatic light waves from two narrow, closely spaced slits ($S_1$ and $S_2$) overlap on a distant screen, they superpose to produce an alternating pattern of bright and dark fringes. This phenomenon demonstrates the wave nature of light.</p>
-
-    <img src="coherent_wave_interference.png" alt="Figure: Coherent wave interfering at a point in space" class="note-image">
-
-    <h4>Important Definitions</h4>
-    <ul>
-        <li><strong>Interference of light:</strong> The phenomenon in which two or more coherent light waves overlap and redistribute the intensity of light, producing alternating bright and dark fringes.</li>
-        <li><strong>Coherent sources:</strong> Wave sources having the same frequency and a constant phase difference.</li>
-        <li><strong>Constructive interference:</strong> Occurs when two waves meet in phase (crest meets crest, trough meets trough), producing maximum resultant amplitude and intensity.</li>
-        <li><strong>Destructive interference:</strong> Occurs when two waves meet in opposite phase (crest meets trough), producing minimum resultant amplitude and intensity.</li>
-    </ul>
-
-    <!-- SECTION 1: DERIVATION -->
-    <div class="section-header">
-        <h3>1. Derivation of Fringe Position and Fringe Width</h3>
-    </div>
-
-    <h4>Setup and Geometric Parameters</h4>
-    <ul>
-        <li><strong>$S_1$ and $S_2$:</strong> Two coherent point/line sources separated by a small slit distance $d$.</li>
-        <li><strong>$D$:</strong> Perpendicular distance between the plane of the slits and the observation screen ($D \gg d$).</li>
-        <li><strong>$O$:</strong> Central point on the screen lying on the perpendicular bisector of $S_1S_2$.</li>
-        <li><strong>$P$:</strong> An arbitrary point on the screen at a linear distance $y_n$ from the central point $O$.</li>
-        <li><strong>$r_1$ and $r_2$:</strong> Optical paths travelled by light rays from $S_1$ and $S_2$ to reach point $P$, respectively.</li>
-        <li><strong>$\theta$:</strong> Angular position of point $P$ measured from the midpoint $Q$ of the slits relative to the central axis $QO$.</li>
-    </ul>
-
-    <h4>Step 1: Path Difference ($\Delta x$)</h4>
-    <p>Drop a perpendicular from slit $S_1$ onto the ray $S_2P$ meeting it at point $M$ (or $N$). Since $D \gg d$, the rays $S_1P$, $QP$, and $S_2P$ are nearly parallel, making $\angle S_2S_1M = \theta$.</p>
-    <p>From the right-angled triangle $\triangle S_1MS_2$, the geometric path difference between the two waves reaching $P$ is:</p>
-    <div class="formula-box">
-        $$\Delta x = r_2 - r_1 = S_2M = d \sin\theta$$
-    </div>
-
-    <h4>Step 2: Small-Angle Approximation</h4>
-    <p>In right-angled triangle $\triangle PQO$, the tangent of angle $\theta$ is given by:</p>
-    <div class="formula-box">
-        $$\tan\theta = \frac{y_n}{D}$$
-    </div>
-    <p>Since the fringe separation is very small compared to the screen distance ($y_n \ll D$), the angle $\theta$ is very small ($\theta \to 0$). Therefore, $\sin\theta \approx \tan\theta \approx \theta$ (in radians):</p>
-    <div class="formula-box">
-        $$\Delta x = d\left(\frac{y_n}{D}\right) = \frac{y_n d}{D}$$
-    </div>
-
-    <h4>Step 3: Positions of Bright Fringes (Constructive Interference)</h4>
-    <p>For constructive interference (maximum intensity) at point $P$, the path difference must be an integral multiple of the wavelength $\lambda$:</p>
-    <div class="formula-box">
-        $$\Delta x = n\lambda \quad \text{where } n = 0, 1, 2, 3, \dots$$
-    </div>
-    <p>Equating the two expressions for $\Delta x$ gives the distance $y_n$ of the $n^{\text{th}}$ bright fringe from the central maximum $O$:</p>
-    <div class="formula-box">
-        $$\frac{y_n d}{D} = n\lambda \implies y_n = \frac{n\lambda D}{d}$$
-    </div>
-    <p>At the central bright fringe ($n = 0$), $y_0 = 0$, so the central fringe is always bright.</p>
-
-    <h4>Step 4: Positions of Dark Fringes (Destructive Interference)</h4>
-    <p>For destructive interference (minimum intensity) at point $P$, the path difference must be an odd half-integral multiple of the wavelength $\lambda$:</p>
-    <div class="formula-box">
-        $$\Delta x = \left(n - \frac{1}{2}\right)\lambda \quad \text{where } n = 1, 2, 3, \dots$$
-    </div>
-    <p>Equating the path difference expressions gives the distance $y'_n$ of the $n^{\text{th}}$ dark fringe from $O$:</p>
-    <div class="formula-box">
-        $$\frac{y'_n d}{D} = \left(n - \frac{1}{2}\right)\lambda \implies y'_n = \left(n - \frac{1}{2}\right)\frac{\lambda D}{d}$$
-    </div>
-    <p><em>Note:</em> Using the alternative notation $\Delta = \left(m + \frac{1}{2}\right)\lambda$, the first, second, and third dark fringes correspond to $m = 0, 1,$ and $2$ respectively.</p>
-
-    <h4>Step 5: Fringe Width ($\beta$)</h4>
-    <p>Fringe width is defined as the separation between the centres of two consecutive bright fringes (or two consecutive dark fringes):</p>
-    <div class="formula-box">
-        $$\beta = y_{n+1} - y_n = \frac{(n+1)\lambda D}{d} - \frac{n\lambda D}{d} = \frac{\lambda D}{d}$$
-    </div>
-
-    <h4>Alternative Forms of the Fringe Width Equation</h4>
-    <div class="formula-box">
-        $$\lambda = \frac{\beta d}{D} \qquad d = \frac{\lambda D}{\beta} \qquad D = \frac{\beta d}{\lambda}$$
-    </div>
-
-    <!-- SECTION 2: PROOF -->
-    <div class="section-header">
-        <h3>2. Exact Algebraic Proof of Path Difference &amp; Fringe Equality</h3>
-    </div>
-
-    <h4>Part A: Exact Pythagorean Proof for Path Difference</h4>
-    <p>To rigorously prove $\Delta x \approx \frac{y_n d}{D}$ without assuming parallel rays initially, apply Pythagoras’ theorem to the geometry of the screen:</p>
-    <ol>
-        <li>The vertical distance of $P$ from $S_1$ is $\left(y_n - \frac{d}{2}\right)$, and from $S_2$ is $\left(y_n + \frac{d}{2}\right)$.</li>
-        <li>Express $r_1^2$ and $r_2^2$ in terms of $D$, $y_n$, and $d$:
-            <div class="formula-box">
-                $$r_1^2 = D^2 + \left(y_n - \frac{d}{2}\right)^2$$
-                $$r_2^2 = D^2 + \left(y_n + \frac{d}{2}\right)^2$$
+            <div class="topic-header">
+                <h2>WAVE OPTICS: INTERFERENCE OF LIGHT</h2>
+                <h3>Young’s Double-Slit Experiment (YDSE)</h3>
             </div>
-        </li>
-        <li>Subtract $r_1^2$ from $r_2^2$:
-            <div class="formula-box">
-                $$r_2^2 - r_1^2 = \left[D^2 + \left(y_n + \frac{d}{2}\right)^2\right] - \left[D^2 + \left(y_n - \frac{d}{2}\right)^2\right]$$
-                $$(r_2 - r_1)(r_2 + r_1) = \left(y_n^2 + y_n d + \frac{d^2}{4}\right) - \left(y_n^2 - y_n d + \frac{d^2}{4}\right) = 2 y_n d$$
+
+            <h4>Learning Objectives</h4>
+            <p>By the end of this section, a student should be able to:</p>
+            <ul>
+                <li>Explain the concept of interference of light and the importance of coherent sources.</li>
+                <li>Derive the expression for path difference and fringe position.</li>
+                <li>Prove the conditions for constructive and destructive interference.</li>
+                <li>Derive the expression for fringe width and prove equal fringe spacing.</li>
+                <li>Derive the resultant intensity equation for two coherent waves.</li>
+                <li>Solve NECTA-style numerical problems involving Young’s double-slit experiment.</li>
+            </ul>
+
+            <p>When two coherent monochromatic light waves from two narrow, closely spaced slits ($S_1$ and $S_2$) overlap on a distant screen, they superpose to produce an alternating pattern of bright and dark fringes. This phenomenon demonstrates the wave nature of light.</p>
+
+            <img src="coherent_wave_interference.png" alt="Figure: Coherent wave interfering at a point in space" class="note-image">
+
+            <h4>Important Definitions</h4>
+            <ul>
+                <li><strong>Interference of light:</strong> The phenomenon in which two or more coherent light waves overlap and redistribute the intensity of light, producing alternating bright and dark fringes.</li>
+                <li><strong>Coherent sources:</strong> Wave sources having the same frequency and a constant phase difference.</li>
+                <li><strong>Constructive interference:</strong> Occurs when two waves meet in phase (crest meets crest, trough meets trough), producing maximum resultant amplitude and intensity.</li>
+                <li><strong>Destructive interference:</strong> Occurs when two waves meet in opposite phase (crest meets trough), producing minimum resultant amplitude and intensity.</li>
+            </ul>
+
+            <!-- SECTION 1: DERIVATION -->
+            <div class="section-header">
+                <h3>1. Derivation of Fringe Position and Fringe Width</h3>
             </div>
-        </li>
-        <li>Since $D \gg d$ and $D \gg y_n$, both path lengths are approximately equal to the screen distance ($r_1 \approx D$ and $r_2 \approx D$), so $r_2 + r_1 \approx 2D$:
+
+            <h4>Setup and Geometric Parameters</h4>
+            <ul>
+                <li><strong>$S_1$ and $S_2$:</strong> Two coherent point/line sources separated by a small slit distance $d$.</li>
+                <li><strong>$D$:</strong> Perpendicular distance between the plane of the slits and the observation screen ($D \gg d$).</li>
+                <li><strong>$O$:</strong> Central point on the screen lying on the perpendicular bisector of $S_1S_2$.</li>
+                <li><strong>$P$:</strong> An arbitrary point on the screen at a linear distance $y_n$ from the central point $O$.</li>
+                <li><strong>$r_1$ and $r_2$:</strong> Optical paths travelled by light rays from $S_1$ and $S_2$ to reach point $P$, respectively.</li>
+                <li><strong>$\theta$:</strong> Angular position of point $P$ measured from the midpoint $Q$ of the slits relative to the central axis $QO$.</li>
+            </ul>
+
+            <h4>Step 1: Path Difference ($\Delta x$)</h4>
+            <p>Drop a perpendicular from slit $S_1$ onto the ray $S_2P$ meeting it at point $M$ (or $N$). Since $D \gg d$, the rays $S_1P$, $QP$, and $S_2P$ are nearly parallel, making $\angle S_2S_1M = \theta$.</p>
+            <p>From the right-angled triangle $\triangle S_1MS_2$, the geometric path difference between the two waves reaching $P$ is:</p>
             <div class="formula-box">
-                $$(r_2 - r_1)(2D) = 2 y_n d \implies \Delta x = r_2 - r_1 = \frac{y_n d}{D} \quad \text{(Proved)}$$
+                $$\Delta x = r_2 - r_1 = S_2M = d \sin\theta$$
             </div>
-        </li>
-    </ol>
 
-    <h4>Part B: Proof that All Bright and Dark Fringes Have Equal Width</h4>
-    <div class="law-quote">
-        Theorem: In Young's double-slit interference, the width of any bright fringe is equal to the width of any dark fringe, and both remain constant across the central region of the screen.
-    </div>
-    <p><strong>Proof:</strong></p>
-    <ul>
-        <li><strong>Width of a Bright Fringe ($\beta_{\text{bright}}$):</strong> Distance between two successive dark fringes ($n^{\text{th}}$ and $(n+1)^{\text{th}}$ dark fringes):
+            <h4>Step 2: Small-Angle Approximation</h4>
+            <p>In right-angled triangle $\triangle PQO$, the tangent of angle $\theta$ is given by:</p>
             <div class="formula-box">
-                $$\beta_{\text{bright}} = y'_{n+1} - y'_n = \left[(n+1) - \frac{1}{2}\right]\frac{\lambda D}{d} - \left(n - \frac{1}{2}\right)\frac{\lambda D}{d} = \frac{\lambda D}{d}$$
+                $$\tan\theta = \frac{y_n}{D}$$
             </div>
-        </li>
-        <li><strong>Width of a Dark Fringe ($\beta_{\text{dark}}$):</strong> Distance between two successive bright fringes ($n^{\text{th}}$ and $(n+1)^{\text{th}}$ bright fringes):
+            <p>Since the fringe separation is very small compared to the screen distance ($y_n \ll D$), the angle $\theta$ is very small ($\theta \to 0$). Therefore, $\sin\theta \approx \tan\theta \approx \theta$ (in radians):</p>
             <div class="formula-box">
-                $$\beta_{\text{dark}} = y_{n+1} - y_n = \frac{(n+1)\lambda D}{d} - \frac{n\lambda D}{d} = \frac{\lambda D}{d}$$
+                $$\Delta x = d\left(\frac{y_n}{D}\right) = \frac{y_n d}{D}$$
             </div>
-        </li>
-        <li>Since $\beta_{\text{bright}} = \beta_{\text{dark}} = \frac{\lambda D}{d}$ is independent of the fringe order $n$, all bright and dark fringes are equally spaced and have identical widths. <strong>(Proved)</strong></li>
-    </ul>
 
-    <!-- SECTION 3: INTENSITY -->
-    <div class="section-header">
-        <h3>3. Proof of the Resultant Intensity Equation</h3>
-    </div>
+            <h4>Step 3: Positions of Bright Fringes (Constructive Interference)</h4>
+            <p>For constructive interference (maximum intensity) at point $P$, the path difference must be an integral multiple of the wavelength $\lambda$:</p>
+            <div class="formula-box">
+                $$\Delta x = n\lambda \quad \text{where } n = 0, 1, 2, 3, \dots$$
+            </div>
+            <p>Equating the two expressions for $\Delta x$ gives the distance $y_n$ of the $n^{\text{th}}$ bright fringe from the central maximum $O$:</p>
+            <div class="formula-box">
+                $$\frac{y_n d}{D} = n\lambda \implies y_n = \frac{n\lambda D}{d}$$
+            </div>
+            <p>At the central bright fringe ($n = 0$), $y_0 = 0$, so the central fringe is always bright.</p>
 
-    <p>Consider two coherent waves having equal amplitudes $a$ and a phase difference $\phi$:</p>
-    <div class="formula-box">
-        $$y_1 = a \sin(\omega t) \qquad \text{and} \qquad y_2 = a \sin(\omega t + \phi)$$
-    </div>
+            <h4>Step 4: Positions of Dark Fringes (Destructive Interference)</h4>
+            <p>For destructive interference (minimum intensity) at point $P$, the path difference must be an odd half-integral multiple of the wavelength $\lambda$:</p>
+            <div class="formula-box">
+                $$\Delta x = \left(n - \frac{1}{2}\right)\lambda \quad \text{where } n = 1, 2, 3, \dots$$
+            </div>
+            <p>Equating the path difference expressions gives the distance $y'_n$ of the $n^{\text{th}}$ dark fringe from $O$:</p>
+            <div class="formula-box">
+                $$\frac{y'_n d}{D} = \left(n - \frac{1}{2}\right)\lambda \implies y'_n = \left(n - \frac{1}{2}\right)\frac{\lambda D}{d}$$
+            </div>
+            <p><em>Note:</em> Using the alternative notation $\Delta = \left(m + \frac{1}{2}\right)\lambda$, the first, second, and third dark fringes correspond to $m = 0, 1,$ and $2$ respectively.</p>
 
-    <p>According to the principle of superposition:</p>
-    <div class="formula-box">
-        $$y = y_1 + y_2 = a\left[\sin(\omega t) + \sin(\omega t + \phi)\right]$$
-    </div>
+            <h4>Step 5: Fringe Width ($\beta$)</h4>
+            <p>Fringe width is defined as the separation between the centres of two consecutive bright fringes (or two consecutive dark fringes):</p>
+            <div class="formula-box">
+                $$\beta = y_{n+1} - y_n = \frac{(n+1)\lambda D}{d} - \frac{n\lambda D}{d} = \frac{\lambda D}{d}$$
+            </div>
 
-    <p>Using the trigonometric identity $\sin A + \sin B = 2\sin\left(\frac{A+B}{2}\right)\cos\left(\frac{A-B}{2}\right)$:</p>
-    <div class="formula-box">
-        $$y = 2a\cos\left(\frac{\phi}{2}\right)\sin\left(\omega t + \frac{\phi}{2}\right)$$
-    </div>
+            <h4>Alternative Forms of the Fringe Width Equation</h4>
+            <div class="formula-box">
+                $$\lambda = \frac{\beta d}{D} \qquad d = \frac{\lambda D}{\beta} \qquad D = \frac{\beta d}{\lambda}$$
+            </div>
 
-    <p>The resultant amplitude is $A = 2a\cos\left(\frac{\phi}{2}\right)$. Since intensity is proportional to the square of the amplitude ($I \propto A^2$):</p>
-    <div class="formula-box">
-        $$I = 4I_0 \cos^2\left(\frac{\phi}{2}\right)$$
-    </div>
+            <!-- SECTION 2: PROOF -->
+            <div class="section-header">
+                <h3>2. Exact Algebraic Proof of Path Difference &amp; Fringe Equality</h3>
+            </div>
 
-    <p>Since phase difference relates to path difference by $\phi = \frac{2\pi\Delta x}{\lambda}$, substituting yields:</p>
-    <div class="formula-box">
-        $$I = 4I_0 \cos^2\left(\frac{\pi \Delta x}{\lambda}\right)$$
-    </div>
+            <h4>Part A: Exact Pythagorean Proof for Path Difference</h4>
+            <p>To rigorously prove $\Delta x \approx \frac{y_n d}{D}$ without assuming parallel rays initially, apply Pythagoras’ theorem to the geometry of the screen:</p>
+            <ol>
+                <li>The vertical distance of $P$ from $S_1$ is $\left(y_n - \frac{d}{2}\right)$, and from $S_2$ is $\left(y_n + \frac{d}{2}\right)$.</li>
+                <li>Express $r_1^2$ and $r_2^2$ in terms of $D$, $y_n$, and $d$:
+                    <div class="formula-box">
+                        $$r_1^2 = D^2 + \left(y_n - \frac{d}{2}\right)^2$$
+                        $$r_2^2 = D^2 + \left(y_n + \frac{d}{2}\right)^2$$
+                    </div>
+                </li>
+                <li>Subtract $r_1^2$ from $r_2^2$:
+                    <div class="formula-box">
+                        $$r_2^2 - r_1^2 = \left[D^2 + \left(y_n + \frac{d}{2}\right)^2\right] - \left[D^2 + \left(y_n - \frac{d}{2}\right)^2\right]$$
+                        $$(r_2 - r_1)(r_2 + r_1) = \left(y_n^2 + y_n d + \frac{d^2}{4}\right) - \left(y_n^2 - y_n d + \frac{d^2}{4}\right) = 2 y_n d$$
+                    </div>
+                </li>
+                <li>Since $D \gg d$ and $D \gg y_n$, both path lengths are approximately equal to the screen distance ($r_1 \approx D$ and $r_2 \approx D$), so $r_2 + r_1 \approx 2D$:
+                    <div class="formula-box">
+                        $$(r_2 - r_1)(2D) = 2 y_n d \implies \Delta x = r_2 - r_1 = \frac{y_n d}{D} \quad \text{(Proved)}$$
+                    </div>
+                </li>
+            </ol>
 
-    <ul>
-        <li><strong>Constructive interference ($\Delta x = n\lambda$):</strong> $I = 4I_0 \cos^2(n\pi) = 4I_0$ (maximum intensity).</li>
-        <li><strong>Destructive interference ($\Delta x = \left(n - \frac{1}{2}\right)\lambda$):</strong> $I = 4I_0 \cos^2\left[\left(n - \frac{1}{2}\right)\pi\right] = 0$ (minimum intensity for equal-amplitude waves).</li>
-    </ul>
+            <h4>Part B: Proof that All Bright and Dark Fringes Have Equal Width</h4>
+            <div class="law-quote">
+                Theorem: In Young's double-slit interference, the width of any bright fringe is equal to the width of any dark fringe, and both remain constant across the central region of the screen.
+            </div>
+            <p><strong>Proof:</strong></p>
+            <ul>
+                <li><strong>Width of a Bright Fringe ($\beta_{\text{bright}}$):</strong> Distance between two successive dark fringes ($n^{\text{th}}$ and $(n+1)^{\text{th}}$ dark fringes):
+                    <div class="formula-box">
+                        $$\beta_{\text{bright}} = y'_{n+1} - y'_n = \left[(n+1) - \frac{1}{2}\right]\frac{\lambda D}{d} - \left(n - \frac{1}{2}\right)\frac{\lambda D}{d} = \frac{\lambda D}{d}$$
+                    </div>
+                </li>
+                <li><strong>Width of a Dark Fringe ($\beta_{\text{dark}}$):</strong> Distance between two successive bright fringes ($n^{\text{th}}$ and $(n+1)^{\text{th}}$ bright fringes):
+                    <div class="formula-box">
+                        $$\beta_{\text{dark}} = y_{n+1} - y_n = \frac{(n+1)\lambda D}{d} - \frac{n\lambda D}{d} = \frac{\lambda D}{d}$$
+                    </div>
+                </li>
+                <li>Since $\beta_{\text{bright}} = \beta_{\text{dark}} = \frac{\lambda D}{d}$ is independent of the fringe order $n$, all bright and dark fringes are equally spaced and have identical widths. <strong>(Proved)</strong></li>
+            </ul>
 
-    <!-- SECTION 4: SUMMARY TABLE -->
-    <div class="section-header">
-        <h3>4. Summary of Important YDSE Equations</h3>
-    </div>
+            <!-- SECTION 3: INTENSITY -->
+            <div class="section-header">
+                <h3>3. Proof of the Resultant Intensity Equation</h3>
+            </div>
 
-    <table class="matching-table">
-        <tr>
-            <th>Quantity</th>
-            <th>Equation</th>
-        </tr>
-        <tr>
-            <td>Path difference (exact ray)</td>
-            <td>$\Delta x = d \sin\theta$</td>
-        </tr>
-        <tr>
-            <td>Approximate path difference</td>
-            <td>$\Delta x = \frac{y_n d}{D}$</td>
-        </tr>
-        <tr>
-            <td>Bright fringe condition</td>
-            <td>$\Delta x = n\lambda \quad (n = 0, 1, 2, \dots)$</td>
-        </tr>
-        <tr>
-            <td>Position of bright fringe</td>
-            <td>$y_n = \frac{n\lambda D}{d}$</td>
-        </tr>
-        <tr>
-            <td>Dark fringe condition</td>
-            <td>$\Delta x = \left(n - \frac{1}{2}\right)\lambda \quad (n = 1, 2, 3, \dots)$</td>
-        </tr>
-        <tr>
-            <td>Position of dark fringe</td>
-            <td>$y'_n = \left(n - \frac{1}{2}\right)\frac{\lambda D}{d}$</td>
-        </tr>
-        <tr>
-            <td>Fringe width</td>
-            <td>$\beta = \frac{\lambda D}{d}$</td>
-        </tr>
-        <tr>
-            <td>Resultant intensity</td>
-            <td>$I = 4I_0 \cos^2\left(\frac{\pi \Delta x}{\lambda}\right)$</td>
-        </tr>
-    </table>
+            <p>Consider two coherent waves having equal amplitudes $a$ and a phase difference $\phi$:</p>
+            <div class="formula-box">
+                $$y_1 = a \sin(\omega t) \qquad \text{and} \qquad y_2 = a \sin(\omega t + \phi)$$
+            </div>
 
-    <!-- SECTION 5: FACTORS & REMINDERS -->
-    <div class="section-header">
-        <h3>5. Factors Affecting Fringe Width &amp; Examination Reminders</h3>
-    </div>
+            <p>According to the principle of superposition:</p>
+            <div class="formula-box">
+                $$y = y_1 + y_2 = a\left[\sin(\omega t) + \sin(\omega t + \phi)\right]$$
+            </div>
 
-    <p>From $\beta = \frac{\lambda D}{d}$, the fringe width depends on:</p>
-    <ol>
-        <li><strong>Wavelength ($\lambda$):</strong> Increasing wavelength increases fringe width.</li>
-        <li><strong>Screen distance ($D$):</strong> Increasing the distance between the slits and the screen increases fringe width.</li>
-        <li><strong>Slit separation ($d$):</strong> Increasing the separation between the two slits decreases fringe width.</li>
-    </ol>
+            <p>Using the trigonometric identity $\sin A + \sin B = 2\sin\left(\frac{A+B}{2}\right)\cos\left(\frac{A-B}{2}\right)$:</p>
+            <div class="formula-box">
+                $$y = 2a\cos\left(\frac{\phi}{2}\right)\sin\left(\omega t + \frac{\phi}{2}\right)$$
+            </div>
 
-    <h4>Important Examination Reminders</h4>
-    <ul>
-        <li>Always convert millimetres ($\text{mm}$) and nanometres ($\text{nm}$) into metres ($\text{m}$) before substituting.</li>
-        <li>Do not confuse fringe width ($\beta$) with fringe position ($y_n$).</li>
-        <li>The central bright fringe has order $n = 0$.</li>
-        <li>Using $\left(m + \frac{1}{2}\right)\lambda$, the first dark fringe corresponds to $m = 0$, the second to $m = 1$, and the third to $m = 2$.</li>
-        <li>Using $\left(n - \frac{1}{2}\right)\lambda$, the first dark fringe corresponds to $n = 1$, the second to $n = 2$, and the third to $n = 3$.</li>
-        <li>The fringe width equation assumes small angles ($D \gg d$ and $D \gg y_n$).</li>
-    </ul>
+            <p>The resultant amplitude is $A = 2a\cos\left(\frac{\phi}{2}\right)$. Since intensity is proportional to the square of the amplitude ($I \propto A^2$):</p>
+            <div class="formula-box">
+                $$I = 4I_0 \cos^2\left(\frac{\phi}{2}\right)$$
+            </div>
 
-    <!-- SECTION 6: NECTA SOLVED PROBLEMS -->
-    <div class="section-header">
-        <h3>6. NECTA Examination-Style Solved Problems</h3>
-    </div>
+            <p>Since phase difference relates to path difference by $\phi = \frac{2\pi\Delta x}{\lambda}$, substituting yields:</p>
+            <div class="formula-box">
+                $$I = 4I_0 \cos^2\left(\frac{\pi \Delta x}{\lambda}\right)$$
+            </div>
 
-    <div class="example-box">
-        <h4>Problem 1: Determination of Wavelength and Fringe Separation</h4>
-        <p><strong>Question:</strong> In a Young’s double-slit experiment, two coherent slits separated by $0.40\text{ mm}$ are illuminated by monochromatic light. Interference fringes are observed on a screen placed $1.5\text{ m}$ away from the slits. If the distance between the central bright fringe and the $5^{\text{th}}$ bright fringe is $11.25\text{ mm}$, calculate:<br>
-        (a) The wavelength of the monochromatic light used.<br>
-        (b) The distance between the $2^{\text{nd}}$ dark fringe and the $4^{\text{th}}$ bright fringe on the same side of the central maximum.</p>
+            <ul>
+                <li><strong>Constructive interference ($\Delta x = n\lambda$):</strong> $I = 4I_0 \cos^2(n\pi) = 4I_0$ (maximum intensity).</li>
+                <li><strong>Destructive interference ($\Delta x = \left(n - \frac{1}{2}\right)\lambda$):</strong> $I = 4I_0 \cos^2\left[\left(n - \frac{1}{2}\right)\pi\right] = 0$ (minimum intensity for equal-amplitude waves).</li>
+            </ul>
 
-        <p><strong>Solution:</strong></p>
-        <p><strong>Data given:</strong> $d = 0.40\text{ mm} = 4.0 \times 10^{-4}\text{ m}$, $D = 1.5\text{ m}$, $y_5 = 11.25\text{ mm} = 1.125 \times 10^{-2}\text{ m}$, $n = 5$.</p>
+            <!-- SECTION 4: SUMMARY TABLE -->
+            <div class="section-header">
+                <h3>4. Summary of Important YDSE Equations</h3>
+            </div>
 
-        <p><strong>(a) Wavelength ($\lambda$):</strong></p>
-        <div class="formula-box">
-            $$\lambda = \frac{y_5 \cdot d}{5 \cdot D} = \frac{(1.125 \times 10^{-2}) \times (4.0 \times 10^{-4})}{5 \times 1.5} = \frac{4.5 \times 10^{-6}}{7.5} = 6.0 \times 10^{-7}\text{ m} \quad (600\text{ nm})$$
-        </div>
+            <table class="matching-table">
+                <tr>
+                    <th>Quantity</th>
+                    <th>Equation</th>
+                </tr>
+                <tr>
+                    <td>Path difference (exact ray)</td>
+                    <td>$\Delta x = d \sin\theta$</td>
+                </tr>
+                <tr>
+                    <td>Approximate path difference</td>
+                    <td>$\Delta x = \frac{y_n d}{D}$</td>
+                </tr>
+                <tr>
+                    <td>Bright fringe condition</td>
+                    <td>$\Delta x = n\lambda \quad (n = 0, 1, 2, \dots)$</td>
+                </tr>
+                <tr>
+                    <td>Position of bright fringe</td>
+                    <td>$y_n = \frac{n\lambda D}{d}$</td>
+                </tr>
+                <tr>
+                    <td>Dark fringe condition</td>
+                    <td>$\Delta x = \left(n - \frac{1}{2}\right)\lambda \quad (n = 1, 2, 3, \dots)$</td>
+                </tr>
+                <tr>
+                    <td>Position of dark fringe</td>
+                    <td>$y'_n = \left(n - \frac{1}{2}\right)\frac{\lambda D}{d}$</td>
+                </tr>
+                <tr>
+                    <td>Fringe width</td>
+                    <td>$\beta = \frac{\lambda D}{d}$</td>
+                </tr>
+                <tr>
+                    <td>Resultant intensity</td>
+                    <td>$I = 4I_0 \cos^2\left(\frac{\pi \Delta x}{\lambda}\right)$</td>
+                </tr>
+            </table>
 
-        <p><strong>(b) Distance between $2^{\text{nd}}$ dark fringe ($y'_2$) and $4^{\text{th}}$ bright fringe ($y_4$):</strong></p>
-        <div class="formula-box">
-            $$\beta = \frac{\lambda D}{d} = \frac{(6.0 \times 10^{-7}) \times 1.5}{4.0 \times 10^{-4}} = 2.25 \times 10^{-3}\text{ m} = 2.25\text{ mm}$$
-            $$y_4 = 4\beta = 4 \times 2.25\text{ mm} = 9.00\text{ mm}$$
-            $$y'_2 = \left(2 - \frac{1}{2}\right)\beta = 1.5 \times 2.25\text{ mm} = 3.375\text{ mm}$$
-            $$\Delta y = y_4 - y'_2 = 9.00\text{ mm} - 3.375\text{ mm} = 5.625\text{ mm}$$
-        </div>
-    </div>
+            <!-- SECTION 5: FACTORS & REMINDERS -->
+            <div class="section-header">
+                <h3>5. Factors Affecting Fringe Width &amp; Examination Reminders</h3>
+            </div>
 
-    <div class="example-box">
-        <h4>Problem 2: Coincidence of Fringes from Two Wavelengths</h4>
-        <p><strong>Question:</strong> A double slit with slit separation $0.50\text{ mm}$ is illuminated simultaneously by two wavelengths, $\lambda_1 = 650\text{ nm}$ and $\lambda_2 = 520\text{ nm}$. The screen is positioned $2.0\text{ m}$ from the slits. Find the least distance from the central bright fringe where a bright fringe due to $\lambda_1$ coincides with a bright fringe due to $\lambda_2$.</p>
+            <p>From $\beta = \frac{\lambda D}{d}$, the fringe width depends on:</p>
+            <ol>
+                <li><strong>Wavelength ($\lambda$):</strong> Increasing wavelength increases fringe width.</li>
+                <li><strong>Screen distance ($D$):</strong> Increasing the distance between the slits and the screen increases fringe width.</li>
+                <li><strong>Slit separation ($d$):</strong> Increasing the separation between the two slits decreases fringe width.</li>
+            </ol>
 
-        <p><strong>Solution:</strong></p>
-        <p><strong>Data given:</strong> $d = 5.0 \times 10^{-4}\text{ m}$, $D = 2.0\text{ m}$, $\lambda_1 = 6.5 \times 10^{-7}\text{ m}$, $\lambda_2 = 5.2 \times 10^{-7}\text{ m}$.</p>
+            <h4>Important Examination Reminders</h4>
+            <ul>
+                <li>Always convert millimetres ($\text{mm}$) and nanometres ($\text{nm}$) into metres ($\text{m}$) before substituting.</li>
+                <li>Do not confuse fringe width ($\beta$) with fringe position ($y_n$).</li>
+                <li>The central bright fringe has order $n = 0$.</li>
+                <li>Using $\left(m + \frac{1}{2}\right)\lambda$, the first dark fringe corresponds to $m = 0$, the second to $m = 1$, and the third to $m = 2$.</li>
+                <li>Using $\left(n - \frac{1}{2}\right)\lambda$, the first dark fringe corresponds to $n = 1$, the second to $n = 2$, and the third to $n = 3$.</li>
+                <li>The fringe width equation assumes small angles ($D \gg d$ and $D \gg y_n$).</li>
+            </ul>
 
-        <p>At the coincidence point $y$, $n_1 \lambda_1 = n_2 \lambda_2$:</p>
-        <div class="formula-box">
-            $$\frac{n_1}{n_2} = \frac{\lambda_2}{\lambda_1} = \frac{520}{650} = \frac{4}{5}$$
-        </div>
-        <p>For the least distance of coincidence, take the smallest integers: $n_1 = 4$ and $n_2 = 5$.</p>
-        <div class="formula-box">
-            $$y_{\min} = \frac{n_1 \lambda_1 D}{d} = \frac{4 \times (6.5 \times 10^{-7}) \times 2.0}{5.0 \times 10^{-4}} = 1.04 \times 10^{-2}\text{ m} = 10.4\text{ mm}$$
-        </div>
-    </div>
+            <!-- SECTION 6: NECTA SOLVED PROBLEMS -->
+            <div class="section-header">
+                <h3>6. NECTA Examination-Style Solved Problems</h3>
+            </div>
 
-    <div class="example-box">
-        <h4>Problem 3: Immersion of Apparatus in a Liquid Medium</h4>
-        <p><strong>Question:</strong> In a Young’s double-slit experiment performed in air ($n_{\text{air}} = 1.00$), the angular width of a fringe formed on a distant screen is $0.20^\circ$. What will be the angular width of the fringe if the entire experimental apparatus is immersed in water of refractive index $n_w = 1.33$?</p>
+            <div class="example-box">
+                <h4>Problem 1: Determination of Wavelength and Fringe Separation</h4>
+                <p><strong>Question:</strong> In a Young’s double-slit experiment, two coherent slits separated by $0.40\text{ mm}$ are illuminated by monochromatic light. Interference fringes are observed on a screen placed $1.5\text{ m}$ away from the slits. If the distance between the central bright fringe and the $5^{\text{th}}$ bright fringe is $11.25\text{ mm}$, calculate:<br>
+                (a) The wavelength of the monochromatic light used.<br>
+                (b) The distance between the $2^{\text{nd}}$ dark fringe and the $4^{\text{th}}$ bright fringe on the same side of the central maximum.</p>
 
-        <p><strong>Solution:</strong></p>
-        <p><strong>Data given:</strong> $\theta_{\text{air}} = 0.20^\circ$, $n_w = 1.33$.</p>
-        <p>When immersed in water, the wavelength decreases to $\lambda_w = \frac{\lambda_{\text{air}}}{n_w}$ while $d$ remains constant:</p>
-        <div class="formula-box">
-            $$\theta_w = \frac{\lambda_w}{d} = \frac{\lambda_{\text{air}}}{n_w d} = \frac{\theta_{\text{air}}}{n_w} = \frac{0.20^\circ}{1.33} \approx 0.15^\circ$$
-        </div>
-    </div>
+                <p><strong>Solution:</strong></p>
+                <p><strong>Data given:</strong> $d = 0.40\text{ mm} = 4.0 \times 10^{-4}\text{ m}$, $D = 1.5\text{ m}$, $y_5 = 11.25\text{ mm} = 1.125 \times 10^{-2}\text{ m}$, $n = 5$.</p>
 
-    <div class="example-box">
-        <h4>Problem 4: Introduction of a Thin Transparent Plate (Fringe Shift)</h4>
-        <p><strong>Question:</strong> Monochromatic light of wavelength $589\text{ nm}$ is used in a Young’s double-slit setup where the slit separation is $0.25\text{ mm}$ and the screen is $1.2\text{ m}$ away. When a thin transparent mica sheet of refractive index $1.60$ is placed in the path of one of the interfering beams, the central bright fringe shifts to the position originally occupied by the $8^{\text{th}}$ bright fringe. Calculate the thickness of the mica sheet.</p>
-
-        <p><strong>Solution:</strong></p>
-        <p><strong>Data given:</strong> $\lambda = 5.89 \times 10^{-7}\text{ m}$, $\mu = 1.60$, $n = 8$.</p>
-        <p>The extra optical path difference introduced by the plate is $\Delta x_{\text{extra}} = (\mu - 1)t = n\lambda$:</p>
-        <div class="formula-box">
-            $$t = \frac{n\lambda}{\mu - 1} = \frac{8 \times (5.89 \times 10^{-7})}{1.60 - 1} = \frac{4.712 \times 10^{-6}}{0.60} = 7.85 \times 10^{-6}\text{ m} \quad (7.85\ \mu\text{m})$$
-        </div>
-    </div>
-
-    <!-- SINGLE-SLIT DIFFRACTION -->
-    <div class="section-header">
-        <h3>7. Single-Slit Diffraction (Fraunhofer Diffraction)</h3>
-    </div>
-
-    <p>When a plane wavefront of monochromatic light of wavelength $\lambda$ is incident normally on a narrow slit $AB$ of width $a$, the light spreads out (diffracts). A converging lens placed after the slit focuses parallel diffracted rays leaving at an angle $\theta$ onto a point $P_1$ on the screen.</p>
-
-    <img src="single-slit-diffraction.png" alt="Single-slit diffraction ray diagram showing slit width a, lens focal length f, screen distance D, and angle theta" class="note-image">
-
-    <h4>1. Derivation of Path Difference</h4>
-    <p>Drop a perpendicular $BN$ from $B$ onto the ray leaving $A$ ($\angle ANB = 90^\circ$). Because the rays are parallel before entering the lens, the optical path difference between the edge rays from $A$ and $B$ reaching $P_1$ is $\Delta = AN$. From the right-angled triangle $\triangle ANB$:</p>
-    <div class="formula-box">
-        $$\sin\theta = \frac{AN}{AB} = \frac{\Delta}{a} \implies \Delta = a\sin\theta$$
-    </div>
-    <p>For a small angle $\theta$ (when $D \gg a$), $\sin\theta \approx \tan\theta \approx \frac{x}{D}$, so:</p>
-    <div class="formula-box">
-        $$\Delta \approx \frac{ax}{D}$$
-    </div>
-
-    <h4>2. Condition for Dark Fringes (Minima)</h4>
-    <p>Complete destructive interference occurs when the slit is divided into an <strong>even</strong> number of equal strips ($2n$), each of width $w = \frac{a}{2n}$, such that adjacent strips are $\frac{\lambda}{2}$ out of phase and cancel in pairs:</p>
-    <div class="formula-box">
-        $$\frac{a}{2n}\sin\theta = \frac{\lambda}{2} \implies a\sin\theta = n\lambda \qquad (n = 1, 2, 3, \dots)$$
-    </div>
-    <p><em>Note:</em> $n = 0$ is excluded because $\theta = 0$ produces the central bright maximum, not a dark fringe.</p>
-
-    <h4>3. Condition for Bright Fringes (Maxima)</h4>
-    <ul>
-        <li><strong>Central Maximum ($O$):</strong> At $\theta = 0$, all wavelets travel equal optical paths ($\Delta = 0$) and arrive in phase, producing the brightest and widest band.</li>
-        <li><strong>Secondary Maxima:</strong> Occur between consecutive dark fringes when the slit is divided into an <strong>odd</strong> number of half-wavelength zones, leaving one unpaired zone to produce a dimmer bright band:</li>
-    </ul>
-    <div class="formula-box">
-        $$a\sin\theta = \left(n + \frac{1}{2}\right)\lambda \qquad (n = 1, 2, 3, \dots)$$
-    </div>
-
-    <div class="example-box">
-        <h4>Worked Example: Single-Slit Diffraction</h4>
-        <p><strong>Question:</strong> Light of wavelength $600\text{ nm}$ passes through a single slit of width $0.2\text{ mm}$. A converging lens of focal length $1.0\text{ m}$ focuses the diffraction pattern onto a screen. Calculate the distance of the first dark fringe from the central maximum.</p>
-
-        <p><strong>Solution:</strong></p>
-        <p><strong>Given:</strong> $\lambda = 600\text{ nm} = 6.0 \times 10^{-7}\text{ m}$, $a = 0.2\text{ mm} = 2.0 \times 10^{-4}\text{ m}$, $D \approx f = 1.0\text{ m}$, $n = 1$.</p>
-        <p>Using the minima condition $a\sin\theta = n\lambda \implies \frac{ax}{D} = n\lambda$:</p>
-        <div class="formula-box">
-            $$x = \frac{n\lambda D}{a} = \frac{1 \times 6.0 \times 10^{-7} \times 1.0}{2.0 \times 10^{-4}} = 3.0 \times 10^{-3}\text{ m} = 3.0\text{ mm}$$
-        </div>
-        <p><strong>Answer:</strong> The first dark fringe is located $3.0\text{ mm}$ from the central maximum.</p>
-    </div>
-        <div class="topic-header">
-            <h2>WAVE OPTICS: INTERFERENCE OF LIGHT</h2>
-            <h3>Young’s Double Slit Experiment</h3>
-        </div>
-        <p>When two coherent monochromatic light waves from two narrow, closely spaced slits ($S_1$ and $S_2$) overlap on a distant screen, they superpose to produce an alternating pattern of bright and dark fringes. This phenomenon demonstrates the wave nature of light.</p>
-
-        <img src="coherent_wave_interference.png" alt="Figure 7.32: Coherent wave interfering at a point in space" class="note-image">
-
-        <!-- SECTION 1: DERIVATION -->
-        <div class="section-header">
-            <h3>1. Derivation of Fringe Position and Fringe Width</h3>
-        </div>
-
-        <h4>Setup and Geometric Parameters</h4>
-        <ul>
-            <li><strong>$S_1$ and $S_2$:</strong> Two coherent point/line sources separated by a small slit distance $d$.</li>
-            <li><strong>$D$:</strong> Perpendicular distance between the plane of the slits and the observation screen ($D \gg d$).</li>
-            <li><strong>$O$:</strong> Central point on the screen lying on the perpendicular bisector of $S_1S_2$.</li>
-            <li><strong>$P$:</strong> An arbitrary point on the screen at a linear distance $y_n$ from the central point $O$.</li>
-            <li><strong>$r_1$ and $r_2$:</strong> Optical paths travelled by light rays from $S_1$ and $S_2$ to reach point $P$, respectively.</li>
-            <li><strong>$\theta$:</strong> Angular position of point $P$ measured from the midpoint $Q$ of the slits relative to the central axis $QO$.</li>
-        </ul>
-
-        <h4>Step 1: Path Difference ($\Delta x$)</h4>
-        <p>Drop a perpendicular from slit $S_1$ onto the ray $S_2P$ meeting it at point $M$ (near $N$ in the diagram). Since $D \gg d$, the rays $S_1P$, $QP$, and $S_2P$ are nearly parallel, making $\angle S_2S_1M = \theta$.</p>
-        <p>From the right-angled triangle $\triangle S_1MS_2$, the geometric path difference between the two waves reaching $P$ is:</p>
-        <div class="formula-box">
-            $$\Delta x = r_2 - r_1 = S_2M = d \sin\theta$$
-        </div>
-
-        <h4>Step 2: Small-Angle Approximation</h4>
-        <p>In right-angled triangle $\triangle PQO$, the tangent of angle $\theta$ is given by:</p>
-        <div class="formula-box">
-            $$\tan\theta = \frac{y_n}{D}$$
-        </div>
-        <p>Since the fringe separation is very small compared to the screen distance ($y_n \ll D$), the angle $\theta$ is very small ($\theta \to 0$). Therefore, $\sin\theta \approx \tan\theta \approx \theta$ (in radians):</p>
-        <div class="formula-box">
-            $$\Delta x = d \left(\frac{y_n}{D}\right) = \frac{y_n d}{D}$$
-        </div>
-
-        <h4>Step 3: Positions of Bright Fringes (Constructive Interference)</h4>
-        <p>For constructive interference (maximum intensity) at point $P$, the path difference must be an integral multiple of the wavelength $\lambda$:</p>
-        <div class="formula-box">
-            $$\Delta x = n\lambda \quad \text{where } n = 0, 1, 2, 3, \dots$$
-        </div>
-        <p>Equating the two expressions for $\Delta x$ gives the distance $y_n$ of the $n^{\text{th}}$ bright fringe from the central maximum $O$:</p>
-        <div class="formula-box">
-            $$\frac{y_n d}{D} = n\lambda \implies y_n = \frac{n\lambda D}{d}$$
-        </div>
-
-        <h4>Step 4: Positions of Dark Fringes (Destructive Interference)</h4>
-        <p>For destructive interference (minimum intensity) at point $P$, the path difference must be an odd half-integral multiple of the wavelength $\lambda$:</p>
-        <div class="formula-box">
-            $$\Delta x = \left(n - \frac{1}{2}\right)\lambda \quad \text{where } n = 1, 2, 3, \dots$$
-        </div>
-        <p>Equating the path difference expressions gives the distance $y'_n$ of the $n^{\text{th}}$ dark fringe from $O$:</p>
-        <div class="formula-box">
-            $$\frac{y'_n d}{D} = \left(n - \frac{1}{2}\right)\lambda \implies y'_n = \left(n - \frac{1}{2}\right)\frac{\lambda D}{d}$$
-        </div>
-
-        <h4>Step 5: Fringe Width ($\beta$ or $\Delta y$)</h4>
-        <p>Fringe width is defined as the separation between two consecutive bright fringes (or two consecutive dark fringes):</p>
-        <div class="formula-box">
-            $$\beta = y_{n+1} - y_n = \frac{(n+1)\lambda D}{d} - \frac{n\lambda D}{d} = \frac{\lambda D}{d}$$
-        </div>
-
-        <!-- SECTION 2: PROOF -->
-        <div class="section-header">
-            <h3>2. Exact Algebraic Proof of Path Difference &amp; Fringe Equality</h3>
-        </div>
-
-        <h4>Part A: Exact Pythagorean Proof for Path Difference</h4>
-        <p>To rigorously prove $\Delta x \approx \frac{y_n d}{D}$ without assuming parallel rays initially, apply Pythagoras’ theorem to the geometry of the screen:</p>
-        <ol>
-            <li>The vertical distance of $P$ from $S_1$ is $\left(y_n - \frac{d}{2}\right)$, and from $S_2$ is $\left(y_n + \frac{d}{2}\right)$.</li>
-            <li>Express $r_1^2$ and $r_2^2$ in terms of $D$, $y_n$, and $d$:
+                <p><strong>(a) Wavelength ($\lambda$):</strong></p>
                 <div class="formula-box">
-                    $$r_1^2 = D^2 + \left(y_n - \frac{d}{2}\right)^2$$
-                    $$r_2^2 = D^2 + \left(y_n + \frac{d}{2}\right)^2$$
+                    $$\lambda = \frac{y_5 \cdot d}{5 \cdot D} = \frac{(1.125 \times 10^{-2}) \times (4.0 \times 10^{-4})}{5 \times 1.5} = \frac{4.5 \times 10^{-6}}{7.5} = 6.0 \times 10^{-7}\text{ m} \quad (600\text{ nm})$$
                 </div>
-            </li>
-            <li>Subtract $r_1^2$ from $r_2^2$:
+
+                <p><strong>(b) Distance between $2^{\text{nd}}$ dark fringe ($y'_2$) and $4^{\text{th}}$ bright fringe ($y_4$):</strong></p>
                 <div class="formula-box">
-                    $$r_2^2 - r_1^2 = \left[D^2 + \left(y_n + \frac{d}{2}\right)^2\right] - \left[D^2 + \left(y_n - \frac{d}{2}\right)^2\right]$$
-                    $$(r_2 - r_1)(r_2 + r_1) = \left(y_n^2 + y_n d + \frac{d^2}{4}\right) - \left(y_n^2 - y_n d + \frac{d^2}{4}\right) = 2 y_n d$$
+                    $$\beta = \frac{\lambda D}{d} = \frac{(6.0 \times 10^{-7}) \times 1.5}{4.0 \times 10^{-4}} = 2.25 \times 10^{-3}\text{ m} = 2.25\text{ mm}$$
+                    $$y_4 = 4\beta = 4 \times 2.25\text{ mm} = 9.00\text{ mm}$$
+                    $$y'_2 = \left(2 - \frac{1}{2}\right)\beta = 1.5 \times 2.25\text{ mm} = 3.375\text{ mm}$$
+                    $$\Delta y = y_4 - y'_2 = 9.00\text{ mm} - 3.375\text{ mm} = 5.625\text{ mm}$$
                 </div>
-            </li>
-            <li>Since $D \gg d$ and $D \gg y_n$, both path lengths are approximately equal to the screen distance ($r_1 \approx D$ and $r_2 \approx D$), so $r_2 + r_1 \approx 2D$:
+            </div>
+
+            <div class="example-box">
+                <h4>Problem 2: Coincidence of Fringes from Two Wavelengths</h4>
+                <p><strong>Question:</strong> A double slit with slit separation $0.50\text{ mm}$ is illuminated simultaneously by two wavelengths, $\lambda_1 = 650\text{ nm}$ and $\lambda_2 = 520\text{ nm}$. The screen is positioned $2.0\text{ m}$ from the slits. Find the least distance from the central bright fringe where a bright fringe due to $\lambda_1$ coincides with a bright fringe due to $\lambda_2$.</p>
+
+                <p><strong>Solution:</strong></p>
+                <p><strong>Data given:</strong> $d = 5.0 \times 10^{-4}\text{ m}$, $D = 2.0\text{ m}$, $\lambda_1 = 6.5 \times 10^{-7}\text{ m}$, $\lambda_2 = 5.2 \times 10^{-7}\text{ m}$.</p>
+
+                <p>At the coincidence point $y$, $n_1 \lambda_1 = n_2 \lambda_2$:</p>
                 <div class="formula-box">
-                    $$(r_2 - r_1)(2D) = 2 y_n d \implies \Delta x = r_2 - r_1 = \frac{y_n d}{D} \quad \text{(Proved)}$$
+                    $$\frac{n_1}{n_2} = \frac{\lambda_2}{\lambda_1} = \frac{520}{650} = \frac{4}{5}$$
                 </div>
-            </li>
-        </ol>
-
-        <h4>Part B: Proof that All Bright and Dark Fringes Have Equal Width</h4>
-        <div class="law-quote">
-            Theorem: In Young's double slit interference, the width of any bright fringe is equal to the width of any dark fringe, and both remain constant across the central region of the screen.
-        </div>
-        <p><strong>Proof:</strong></p>
-        <ul>
-            <li><strong>Width of a Bright Fringe ($\beta_{\text{bright}}$):</strong> It is the distance between two successive dark fringes ($n^{\text{th}}$ and $(n+1)^{\text{th}}$ dark fringes):
+                <p>For the least distance of coincidence, take the smallest integers: $n_1 = 4$ and $n_2 = 5$.</p>
                 <div class="formula-box">
-                    $$\beta_{\text{bright}} = y'_{n+1} - y'_n = \left[(n+1) - \frac{1}{2}\right]\frac{\lambda D}{d} - \left(n - \frac{1}{2}\right)\frac{\lambda D}{d} = \frac{\lambda D}{d}$$
+                    $$y_{\min} = \frac{n_1 \lambda_1 D}{d} = \frac{4 \times (6.5 \times 10^{-7}) \times 2.0}{5.0 \times 10^{-4}} = 1.04 \times 10^{-2}\text{ m} = 10.4\text{ mm}$$
                 </div>
-            </li>
-            <li><strong>Width of a Dark Fringe ($\beta_{\text{dark}}$):</strong> It is the distance between two successive bright fringes ($n^{\text{th}}$ and $(n+1)^{\text{th}}$ bright fringes):
+            </div>
+
+            <div class="example-box">
+                <h4>Problem 3: Immersion of Apparatus in a Liquid Medium</h4>
+                <p><strong>Question:</strong> In a Young’s double-slit experiment performed in air ($n_{\text{air}} = 1.00$), the angular width of a fringe formed on a distant screen is $0.20^\circ$. What will be the angular width of the fringe if the entire experimental apparatus is immersed in water of refractive index $n_w = 1.33$?</p>
+
+                <p><strong>Solution:</strong></p>
+                <p><strong>Data given:</strong> $\theta_{\text{air}} = 0.20^\circ$, $n_w = 1.33$.</p>
+                <p>When immersed in water, the wavelength decreases to $\lambda_w = \frac{\lambda_{\text{air}}}{n_w}$ while $d$ remains constant:</p>
                 <div class="formula-box">
-                    $$\beta_{\text{dark}} = y_{n+1} - y_n = \frac{(n+1)\lambda D}{d} - \frac{n\lambda D}{d} = \frac{\lambda D}{d}$$
+                    $$\theta_w = \frac{\lambda_w}{d} = \frac{\lambda_{\text{air}}}{n_w d} = \frac{\theta_{\text{air}}}{n_w} = \frac{0.20^\circ}{1.33} \approx 0.15^\circ$$
                 </div>
-            </li>
-            <li>Since $\beta_{\text{bright}} = \beta_{\text{dark}} = \frac{\lambda D}{d}$ is independent of the fringe order $n$, all bright and dark fringes are equally spaced and have identical widths. <strong>(Proved)</strong></li>
-        </ul>
+            </div>
 
-        <!-- SECTION 3: FOUR NECTA EXAMINATION STYLE SOLVED PROBLEMS -->
-        <div class="section-header">
-            <h3>3. Four NECTA Examination-Style Solved Problems</h3>
+            <div class="example-box">
+                <h4>Problem 4: Introduction of a Thin Transparent Plate (Fringe Shift)</h4>
+                <p><strong>Question:</strong> Monochromatic light of wavelength $589\text{ nm}$ is used in a Young’s double-slit setup where the slit separation is $0.25\text{ mm}$ and the screen is $1.2\text{ m}$ away. When a thin transparent mica sheet of refractive index $1.60$ is placed in the path of one of the interfering beams, the central bright fringe shifts to the position originally occupied by the $8^{\text{th}}$ bright fringe. Calculate the thickness of the mica sheet.</p>
+
+                <p><strong>Solution:</strong></p>
+                <p><strong>Data given:</strong> $\lambda = 5.89 \times 10^{-7}\text{ m}$, $\mu = 1.60$, $n = 8$.</p>
+                <p>The extra optical path difference introduced by the plate is $\Delta x_{\text{extra}} = (\mu - 1)t = n\lambda$:</p>
+                <div class="formula-box">
+                    $$t = \frac{n\lambda}{\mu - 1} = \frac{8 \times (5.89 \times 10^{-7})}{1.60 - 1} = \frac{4.712 \times 10^{-6}}{0.60} = 7.85 \times 10^{-6}\text{ m} \quad (7.85\ \mu\text{m})$$
+                </div>
+            </div>
+
+            <!-- SECTION 7: SINGLE-SLIT DIFFRACTION -->
+            <div class="section-header">
+                <h3>7. Single-Slit Diffraction (Fraunhofer Diffraction)</h3>
+            </div>
+
+            <p>When a plane wavefront of monochromatic light of wavelength $\lambda$ is incident normally on a narrow slit $AB$ of width $a$, the light spreads out (diffracts). A converging lens placed after the slit focuses parallel diffracted rays leaving at an angle $\theta$ onto a point $P_1$ on the screen.</p>
+
+            <img src="single-slit-diffraction.png" alt="Single-slit diffraction ray diagram showing slit width a, lens focal length f, screen distance D, and angle theta" class="note-image">
+
+            <h4>1. Derivation of Path Difference</h4>
+            <p>Drop a perpendicular $BN$ from $B$ onto the ray leaving $A$ ($\angle ANB = 90^\circ$). Because the rays are parallel before entering the lens, the optical path difference between the edge rays from $A$ and $B$ reaching $P_1$ is $\Delta = AN$. From the right-angled triangle $\triangle ANB$:</p>
+            <div class="formula-box">
+                $$\sin\theta = \frac{AN}{AB} = \frac{\Delta}{a} \implies \Delta = a\sin\theta$$
+            </div>
+            <p>For a small angle $\theta$ (when $D \gg a$), $\sin\theta \approx \tan\theta \approx \frac{x}{D}$, so:</p>
+            <div class="formula-box">
+                $$\Delta \approx \frac{ax}{D}$$
+            </div>
+
+            <h4>2. Condition for Dark Fringes (Minima)</h4>
+            <p>Complete destructive interference occurs when the slit is divided into an <strong>even</strong> number of equal strips ($2n$), each of width $w = \frac{a}{2n}$, such that adjacent strips are $\frac{\lambda}{2}$ out of phase and cancel in pairs:</p>
+            <div class="formula-box">
+                $$\frac{a}{2n}\sin\theta = \frac{\lambda}{2} \implies a\sin\theta = n\lambda \qquad (n = 1, 2, 3, \dots)$$
+            </div>
+            <p><em>Note:</em> $n = 0$ is excluded because $\theta = 0$ produces the central bright maximum, not a dark fringe.</p>
+
+            <h4>3. Condition for Bright Fringes (Maxima)</h4>
+            <ul>
+                <li><strong>Central Maximum ($O$):</strong> At $\theta = 0$, all wavelets travel equal optical paths ($\Delta = 0$) and arrive in phase, producing the brightest and widest band.</li>
+                <li><strong>Secondary Maxima:</strong> Occur between consecutive dark fringes when the slit is divided into an <strong>odd</strong> number of half-wavelength zones, leaving one unpaired zone to produce a dimmer bright band:</li>
+            </ul>
+            <div class="formula-box">
+                $$a\sin\theta = \left(n + \frac{1}{2}\right)\lambda \qquad (n = 1, 2, 3, \dots)$$
+            </div>
+
+            <div class="example-box">
+                <h4>Worked Example: Single-Slit Diffraction</h4>
+                <p><strong>Question:</strong> Light of wavelength $600\text{ nm}$ passes through a single slit of width $0.2\text{ mm}$. A converging lens of focal length $1.0\text{ m}$ focuses the diffraction pattern onto a screen. Calculate the distance of the first dark fringe from the central maximum.</p>
+
+                <p><strong>Solution:</strong></p>
+                <p><strong>Given:</strong> $\lambda = 600\text{ nm} = 6.0 \times 10^{-7}\text{ m}$, $a = 0.2\text{ mm} = 2.0 \times 10^{-4}\text{ m}$, $D \approx f = 1.0\text{ m}$, $n = 1$.</p>
+                <p>Using the minima condition $a\sin\theta = n\lambda \implies \frac{ax}{D} = n\lambda$:</p>
+                <div class="formula-box">
+                    $$x = \frac{n\lambda D}{a} = \frac{1 \times 6.0 \times 10^{-7} \times 1.0}{2.0 \times 10^{-4}} = 3.0 \times 10^{-3}\text{ m} = 3.0\text{ mm}$$
+                </div>
+                <p><strong>Answer:</strong> The first dark fringe is located $3.0\text{ mm}$ from the central maximum.</p>
+            </div>
+
+            <div class="footer-credit">
+                <span>ACSEE Physics — Wave Optics</span>
+                <span>Young's Double-Slit Interference &amp; Single-Slit Diffraction</span>
+            </div>
+
         </div>
-
-        <div class="example-box">
-            <h4>Problem 1 (Determination of Wavelength and Fringe Separation)</h4>
-            <p><strong>Question:</strong> In a Young’s double slit experiment, two coherent slits separated by $0.40\text{ mm}$ are illuminated by monochromatic light. Interference fringes are observed on a screen placed $1.5\text{ m}$ away from the slits. If the distance between the central bright fringe and the $5^{\text{th}}$ bright fringe is $11.25\text{ mm}$, calculate:<br>
-            (a) The wavelength of the monochromatic light used.<br>
-            (b) The distance between the $2^{\text{nd}}$ dark fringe and the $4^{\text{th}}$ bright fringe on the same side of the central maximum.</p>
-            
-            <p><strong>Solution:</strong></p>
-            <p><strong>Data given:</strong><br>
-            Slit separation, $d = 0.40\text{ mm} = 4.0 \times 10^{-4}\text{ m}$<br>
-            Screen distance, $D = 1.5\text{ m}$<br>
-            Position of $5^{\text{th}}$ bright fringe ($n = 5$), $y_5 = 11.25\text{ mm} = 1.125 \times 10^{-2}\text{ m}$</p>
-            
-            <p><strong>(a) Wavelength ($\lambda$):</strong><br>
-            Using the bright fringe position formula $y_n = \frac{n\lambda D}{d}$:
-            $$\lambda = \frac{y_5 \cdot d}{5 \cdot D} = \frac{(1.125 \times 10^{-2}\text{ m}) \times (4.0 \times 10^{-4}\text{ m})}{5 \times 1.5\text{ m}}$$
-            $$\lambda = \frac{4.5 \times 10^{-6}}{7.5} = 6.0 \times 10^{-7}\text{ m} \quad (\text{or } 600\text{ nm})$$</p>
-            
-            <p><strong>(b) Distance between $2^{\text{nd}}$ dark fringe ($y'_2$) and $4^{\text{th}}$ bright fringe ($y_4$):</strong><br>
-            First, find the fringe width $\beta$:
-            $$\beta = \frac{\lambda D}{d} = \frac{(6.0 \times 10^{-7}\text{ m}) \times 1.5\text{ m}}{4.0 \times 10^{-4}\text{ m}} = 2.25 \times 10^{-3}\text{ m} = 2.25\text{ mm}$$
-            Position of $4^{\text{th}}$ bright fringe: $y_4 = 4\beta = 4 \times 2.25\text{ mm} = 9.00\text{ mm}$<br>
-            Position of $2^{\text{nd}}$ dark fringe: $y'_2 = \left(2 - \frac{1}{2}\right)\beta = 1.5 \times 2.25\text{ mm} = 3.375\text{ mm}$<br>
-            Required separation:
-            $$\Delta y = y_4 - y'_2 = 9.00\text{ mm} - 3.375\text{ mm} = 5.625\text{ mm}$$</p>
-        </div>
-
-        <div class="example-box">
-            <h4>Problem 2 (Coincidence of Fringes from Two Wavelengths)</h4>
-            <p><strong>Question:</strong> A double slit with slit separation $0.50\text{ mm}$ is illuminated simultaneously by two wavelengths, $\lambda_1 = 650\text{ nm}$ and $\lambda_2 = 520\text{ nm}$. The screen is positioned $2.0\text{ m}$ from the slits. Find the least distance from the central bright fringe where a bright fringe due to $\lambda_1$ coincides with a bright fringe due to $\lambda_2$.</p>
-            
-            <p><strong>Solution:</strong></p>
-            <p><strong>Data given:</strong><br>
-            $d = 0.50\text{ mm} = 5.0 \times 10^{-4}\text{ m}$, $\quad D = 2.0\text{ m}$<br>
-            $\lambda_1 = 650\text{ nm} = 6.5 \times 10^{-7}\text{ m}$, $\quad \lambda_2 = 520\text{ nm} = 5.2 \times 10^{-7}\text{ m}$</p>
-            
-            <p>Let the $n_1^{\text{th}}$ bright fringe of $\lambda_1$ coincide with the $n_2^{\text{th}}$ bright fringe of $\lambda_2$ at a distance $y$ from the center:
-            $$y = \frac{n_1 \lambda_1 D}{d} = \frac{n_2 \lambda_2 D}{d}$$
-            $$n_1 \lambda_1 = n_2 \lambda_2 \implies \frac{n_1}{n_2} = \frac{\lambda_2}{\lambda_1} = \frac{520}{650} = \frac{4}{5}$$
-            For the <strong>least distance</strong> of coincidence, take the smallest integers: $n_1 = 4$ and $n_2 = 5$.<br>
-            Substitute $n_1 = 4$ into the position equation:
-            $$y_{\min} = \frac{4 \times (6.5 \times 10^{-7}\text{ m}) \times 2.0\text{ m}}{5.0 \times 10^{-4}\text{ m}}$$
-            $$y_{\min} = \frac{5.2 \times 10^{-6}}{5.0 \times 10^{-4}} = 1.04 \times 10^{-2}\text{ m} = 10.4\text{ mm}$$</p>
-        </div>
-
-        <div class="example-box">
-            <h4>Problem 3 (Immersion of Apparatus in a Liquid Medium)</h4>
-            <p><strong>Question:</strong> In a Young’s double slit experiment performed in air ($n_{\text{air}} = 1.00$), the angular width of a fringe formed on a distant screen is $0.20^\circ$. What will be the angular width of the fringe if the entire experimental apparatus is immersed in water of refractive index $n_w = 1.33$?</p>
-            
-            <p><strong>Solution:</strong></p>
-            <p><strong>Data given:</strong><br>
-            Angular fringe width in air, $\theta_{\text{air}} = 0.20^\circ$<br>
-            Refractive index of water, $n_w = 1.33$</p>
-            
-            <p>The angular fringe width in air is given by:
-            $$\theta_{\text{air}} = \frac{\beta_{\text{air}}}{D} = \frac{\lambda_{\text{air}}}{d}$$
-            When the apparatus is immersed in water, the wavelength of light decreases according to $\lambda_w = \frac{\lambda_{\text{air}}}{n_w}$, while the slit separation $d$ remains unchanged.<br>
-            Hence, the new angular fringe width $\theta_w$ is:
-            $$\theta_w = \frac{\lambda_w}{d} = \frac{\lambda_{\text{air}}}{n_w d} = \frac{\theta_{\text{air}}}{n_w}$$
-            $$\theta_w = \frac{0.20^\circ}{1.33} \approx 0.15^\circ$$</p>
-        </div>
-
-        <div class="example-box">
-            <h4>Problem 4 (Introduction of a Thin Transparent Plate / Fringe Shift)</h4>
-            <p><strong>Question:</strong> Monochromatic light of wavelength $589\text{ nm}$ is used in a Young’s double slit setup where the slit separation is $0.25\text{ mm}$ and the screen is $1.2\text{ m}$ away. When a thin transparent mica sheet of refractive index $1.60$ is placed in the path of one of the interfering beams, the central bright fringe shifts to the position originally occupied by the $8^{\text{th}}$ bright fringe. Calculate the thickness of the mica sheet.</p>
-            
-            <p><strong>Solution:</strong></p>
-            <p><strong>Data given:</strong><br>
-            Wavelength, $\lambda = 589\text{ nm} = 5.89 \times 10^{-7}\text{ m}$<br>
-            Refractive index of mica, $\mu = 1.60$<br>
-            Order of shift, $n = 8$</p>
-            
-            <p>Introducing a transparent sheet of thickness $t$ and refractive index $\mu$ introduces an extra optical path difference given by:
-            $$\Delta x_{\text{extra}} = (\mu - 1)t$$
-            Since the central fringe shifts to the $8^{\text{th}}$ bright fringe position, this extra path difference must equal $8\lambda$:
-            $$(\mu - 1)t = n\lambda$$
-            Solving for the thickness $t$:
-            $$t = \frac{n\lambda}{\mu - 1} = \frac{8 \times (5.89 \times 10^{-7}\text{ m})}{1.60 - 1}$$
-            $$t = \frac{4.712 \times 10^{-6}}{0.60} = 7.85 \times 10^{-6}\text{ m} \quad (\text{or } 7.85\ \mu\text{m})$$</p>
-        </div>
-
-HTML
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Form Four Physics notes on Young's Double-Slit Experiment, derivations, proofs and NECTA examination problems.">
-
-    <title>Young's Double-Slit Experiment - Physics</title>
-
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
-</head>
-
-<body>
-
-<main class="notes-container">
-
-    <header class="topic-header">
-        <h2>FORM FOUR PHYSICS</h2>
-        <h3>Young's Double-Slit Experiment (YDSE)</h3>
-    </header>
-
-    <h4>Learning Objectives</h4>
-
-    <p>By the end of this section, a student should be able to:</p>
-
-    <ul>
-        <li>Explain the concept of interference of light.</li>
-        <li>Explain the importance of coherent sources.</li>
-        <li>Derive the expression for path difference.</li>
-        <li>Prove the conditions for constructive and destructive interference.</li>
-        <li>Derive the expression for fringe width.</li>
-        <li>Solve numerical problems involving Young's double-slit experiment.</li>
-    </ul>
-
-
-    <!-- SECTION 1 -->
-
-    <div class="section-header">
-        <h3>1. Introduction to Young's Double-Slit Experiment</h3>
-    </div>
-
-    <p>
-        Young's double-slit experiment demonstrates the wave nature
-        of light through the phenomenon of interference.
-    </p>
-
-    <p>
-        When monochromatic light passes through two narrow, closely
-        spaced slits, the slits act as two coherent sources of light.
-        The waves from these sources overlap on a screen and produce
-        alternate bright and dark fringes.
-    </p>
-
-    <h4>Important Definitions</h4>
-
-    <p><strong>Interference of light:</strong></p>
-
-    <p>
-        This is the phenomenon in which two or more coherent light
-        waves overlap and redistribute the intensity of light,
-        producing bright and dark fringes.
-    </p>
-
-    <p><strong>Coherent sources:</strong></p>
-
-    <p>
-        These are sources of waves having the same frequency
-        and a constant phase difference.
-    </p>
-
-    <p><strong>Constructive interference:</strong></p>
-
-    <p>
-        This occurs when two waves meet in phase, producing
-        maximum resultant amplitude and intensity.
-    </p>
-
-    <p><strong>Destructive interference:</strong></p>
-
-    <p>
-        This occurs when two waves meet in opposite phase,
-        producing minimum resultant amplitude and intensity.
-    </p>
-
-    <h4>Experimental Arrangement</h4>
-
-    <img
-        src="Screenshot_20261216-185701.png"
-        alt="Young's double-slit experiment showing coherent waves interfering at point P"
-        class="note-image"
-    >
-
-    <p><strong>Explanation of the diagram:</strong></p>
-
-    <ul>
-        <li>S<sub>1</sub> and S<sub>2</sub> represent the two coherent slits.</li>
-        <li>d represents the separation between the two slits.</li>
-        <li>D represents the distance between the slits and the screen.</li>
-        <li>O represents the central point on the screen.</li>
-        <li>P represents an observation point on the screen.</li>
-        <li>y represents the vertical distance OP.</li>
-        <li>r<sub>1</sub> and r<sub>2</sub> represent distances travelled by the waves.</li>
-        <li>θ represents the angle of observation.</li>
-    </ul>
-
-
-    <!-- SECTION 2 -->
-
-    <div class="section-header">
-        <h3>2. Derivation of the Path Difference Equation</h3>
-    </div>
-
-    <p>
-        Path difference is the difference between the distances
-        travelled by two waves from their respective sources
-        to the same observation point.
-    </p>
-
-    <div class="formula-box">
-        Path difference = r<sub>2</sub> − r<sub>1</sub>
-    </div>
-
-    <p>
-        Consider the two waves travelling from S<sub>1</sub>
-        and S<sub>2</sub> towards point P.
-    </p>
-
-    <p>
-        Draw a perpendicular from S<sub>1</sub> to the ray
-        S<sub>2</sub>P, meeting it at N.
-    </p>
-
-    <p>
-        Since the screen is very far from the two slits compared
-        with their separation, the two rays are approximately parallel.
-    </p>
-
-    <p>From the right-angled triangle S<sub>1</sub>S<sub>2</sub>N:</p>
-
-    <div class="formula-box">
-        sin θ = S<sub>1</sub>N / S<sub>1</sub>S<sub>2</sub>
-    </div>
-
-    <p>But:</p>
-
-    <div class="formula-box">
-        S<sub>1</sub>S<sub>2</sub> = d
-    </div>
-
-    <p>Therefore:</p>
-
-    <div class="formula-box">
-        sin θ = S<sub>1</sub>N / d
-    </div>
-
-    <p>Making S<sub>1</sub>N the subject:</p>
-
-    <div class="formula-box">
-        S<sub>1</sub>N = d sin θ
-    </div>
-
-    <p>
-        From the geometry, S<sub>1</sub>N represents the extra
-        distance travelled by the wave from S<sub>2</sub>.
-    </p>
-
-    <p>Hence, the path difference is:</p>
-
-    <div class="formula-box">
-        Δ = r<sub>2</sub> − r<sub>1</sub>
-    </div>
-
-    <div class="formula-box">
-        <strong>Δ = d sin θ</strong>
-    </div>
-
-    <p>
-        This is the general expression for path difference
-        in Young's double-slit experiment.
-    </p>
-
-
-    <h4>Derivation of Path Difference in Terms of y and D</h4>
-
-    <p>
-        For a screen placed far away from the slits, the angle θ
-        is very small.
-    </p>
-
-    <p>Using the small-angle approximation:</p>
-
-    <div class="formula-box">
-        sin θ ≈ tan θ
-    </div>
-
-    <p>From the geometry of the arrangement:</p>
-
-    <div class="formula-box">
-        tan θ = y / D
-    </div>
-
-    <p>Therefore:</p>
-
-    <div class="formula-box">
-        sin θ ≈ y / D
-    </div>
-
-    <p>But we have already established that:</p>
-
-    <div class="formula-box">
-        Δ = d sin θ
-    </div>
-
-    <p>Substituting:</p>
-
-    <div class="formula-box">
-        Δ = d × y / D
-    </div>
-
-    <div class="formula-box">
-        <strong>Δ = dy / D</strong>
-    </div>
-
-    <p>
-        This is the approximate path difference equation
-        for small angles.
-    </p>
-
-
-    <!-- SECTION 3 -->
-
-    <div class="section-header">
-        <h3>3. Proof of the Condition for Constructive Interference</h3>
-    </div>
-
-    <p>
-        Constructive interference occurs when two coherent waves
-        meet in phase.
-    </p>
-
-    <p>
-        In this condition, a crest meets a crest and a trough
-        meets a trough, producing maximum intensity.
-    </p>
-
-    <p>
-        The path difference must be an integral multiple
-        of the wavelength.
-    </p>
-
-    <div class="formula-box">
-        Δ = mλ
-    </div>
-
-    <p>Where:</p>
-
-    <ul>
-        <li>m = 0, 1, 2, 3, ... represents the fringe order.</li>
-        <li>λ represents the wavelength of light.</li>
-    </ul>
-
-    <p>But:</p>
-
-    <div class="formula-box">
-        Δ = dy / D
-    </div>
-
-    <p>Equating the two expressions:</p>
-
-    <div class="formula-box">
-        dy / D = mλ
-    </div>
-
-    <p>Multiplying both sides by D:</p>
-
-    <div class="formula-box">
-        dy = mλD
-    </div>
-
-    <p>Dividing both sides by d:</p>
-
-    <div class="formula-box">
-        <strong>y<sub>m</sub> = mλD / d</strong>
-    </div>
-
-    <p>
-        This is the expression for the position of the m-th
-        bright fringe measured from the central bright fringe.
-    </p>
-
-    <p><strong>At the central bright fringe:</strong></p>
-
-    <p>When m = 0:</p>
-
-    <div class="formula-box">
-        y<sub>0</sub> = 0
-    </div>
-
-    <p>
-        Therefore, the central fringe is always bright.
-    </p>
-
-
-    <!-- SECTION 4 -->
-
-    <div class="section-header">
-        <h3>4. Proof of the Condition for Destructive Interference</h3>
-    </div>
-
-    <p>
-        Destructive interference occurs when two coherent waves
-        meet in opposite phase.
-    </p>
-
-    <p>
-        In this condition, a crest meets a trough, producing
-        minimum intensity.
-    </p>
-
-    <p>
-        The path difference must be an odd multiple
-        of half a wavelength.
-    </p>
-
-    <div class="formula-box">
-        Δ = (m + 1/2)λ
-    </div>
-
-    <p>But:</p>
-
-    <div class="formula-box">
-        Δ = dy / D
-    </div>
-
-    <p>Equating the expressions:</p>
-
-    <div class="formula-box">
-        dy / D = (m + 1/2)λ
-    </div>
-
-    <p>Multiplying both sides by D:</p>
-
-    <div class="formula-box">
-        dy = (m + 1/2)λD
-    </div>
-
-    <p>Dividing by d:</p>
-
-    <div class="formula-box">
-        <strong>
-            y = (m + 1/2)λD / d
-        </strong>
-    </div>
-
-    <p>
-        This is the expression for the position of a dark fringe
-        measured from the central bright fringe.
-    </p>
-
-    <p>
-        The first, second and third dark fringes correspond
-        to m = 0, 1 and 2 respectively.
-    </p>
-
-
-    <!-- SECTION 5 -->
-
-    <div class="section-header">
-        <h3>5. Derivation of the Fringe Width Equation</h3>
-    </div>
-
-    <p>
-        Fringe width is the distance between the centres
-        of two successive bright fringes or two successive
-        dark fringes.
-    </p>
-
-    <p>Let the position of the m-th bright fringe be:</p>
-
-    <div class="formula-box">
-        y<sub>m</sub> = mλD / d
-    </div>
-
-    <p>The position of the next bright fringe is:</p>
-
-    <div class="formula-box">
-        y<sub>m+1</sub> = (m + 1)λD / d
-    </div>
-
-    <p>Fringe width is given by:</p>
-
-    <div class="formula-box">
-        β = y<sub>m+1</sub> − y<sub>m</sub>
-    </div>
-
-    <p>Substituting:</p>
-
-    <div class="formula-box">
-        β = (m + 1)λD/d − mλD/d
-    </div>
-
-    <p>Taking λD/d as the common factor:</p>
-
-    <div class="formula-box">
-        β = [(m + 1) − m]λD/d
-    </div>
-
-    <p>Simplifying:</p>
-
-    <div class="formula-box">
-        <strong>β = λD / d</strong>
-    </div>
-
-    <p>
-        This is the required fringe width equation.
-    </p>
-
-    <h4>Alternative Forms of the Equation</h4>
-
-    <div class="formula-box">
-        λ = βd / D
-    </div>
-
-    <div class="formula-box">
-        d = λD / β
-    </div>
-
-    <div class="formula-box">
-        D = βd / λ
-    </div>
-
-
-    <!-- SECTION 6 -->
-
-    <div class="section-header">
-        <h3>6. Proof of the Resultant Intensity Equation</h3>
-    </div>
-
-    <p>
-        Consider two coherent waves having equal amplitudes a
-        and a phase difference φ.
-    </p>
-
-    <p>The displacement of the first wave is:</p>
-
-    <div class="formula-box">
-        y<sub>1</sub> = a sin ωt
-    </div>
-
-    <p>The displacement of the second wave is:</p>
-
-    <div class="formula-box">
-        y<sub>2</sub> = a sin(ωt + φ)
-    </div>
-
-    <p>According to the principle of superposition:</p>
-
-    <div class="formula-box">
-        y = y<sub>1</sub> + y<sub>2</sub>
-    </div>
-
-    <p>Substituting:</p>
-
-    <div class="formula-box">
-        y = a sin ωt + a sin(ωt + φ)
-    </div>
-
-    <p>Taking a as the common factor:</p>
-
-    <div class="formula-box">
-        y = a[sin ωt + sin(ωt + φ)]
-    </div>
-
-    <p>Using the trigonometric identity:</p>
-
-    <div class="formula-box">
-        sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2]
-    </div>
-
-    <p>We obtain:</p>
-
-    <div class="formula-box">
-        y = 2a cos(φ/2) sin(ωt + φ/2)
-    </div>
-
-    <p>Comparing with the general wave equation:</p>
-
-    <div class="formula-box">
-        y = A sin(ωt + φ/2)
-    </div>
-
-    <p>The resultant amplitude is:</p>
-
-    <div class="formula-box">
-        A = 2a cos(φ/2)
-    </div>
-
-    <p>
-        Since intensity is proportional to the square
-        of the amplitude:
-    </p>
-
-    <div class="formula-box">
-        I ∝ A²
-    </div>
-
-    <p>Therefore:</p>
-
-    <div class="formula-box">
-        I = 4I<sub>0</sub> cos²(φ/2)
-    </div>
-
-    <p>But the phase difference is related to path difference by:</p>
-
-    <div class="formula-box">
-        φ = 2πΔ / λ
-    </div>
-
-    <p>Substituting:</p>
-
-    <div class="formula-box">
-        <strong>
-            I = 4I<sub>0</sub> cos²(πΔ/λ)
-        </strong>
-    </div>
-
-    <p>
-        This is the resultant intensity equation for two
-        coherent waves of equal intensity.
-    </p>
-
-    <h4>Verification of Maximum and Minimum Intensity</h4>
-
-    <p><strong>For constructive interference:</strong></p>
-
-    <p>When Δ = mλ:</p>
-
-    <div class="formula-box">
-        I = 4I<sub>0</sub> cos²(mπ)
-    </div>
-
-    <div class="formula-box">
-        <strong>I = 4I<sub>0</sub></strong>
-    </div>
-
-    <p>This is maximum intensity.</p>
-
-    <p><strong>For destructive interference:</strong></p>
-
-    <p>When Δ = (m + 1/2)λ:</p>
-
-    <div class="formula-box">
-        I = 4I<sub>0</sub> cos²[(m + 1/2)π]
-    </div>
-
-    <div class="formula-box">
-        <strong>I = 0</strong>
-    </div>
-
-    <p>This is minimum intensity for equal-amplitude waves.</p>
-
-
-    <!-- SECTION 7 -->
-
-    <div class="section-header">
-        <h3>7. Summary of Important Equations</h3>
-    </div>
-
-    <table class="matching-table">
-        <tr>
-            <th>Quantity</th>
-            <th>Equation</th>
-        </tr>
-
-        <tr>
-            <td>Path difference</td>
-            <td>Δ = d sin θ</td>
-        </tr>
-
-        <tr>
-            <td>Approximate path difference</td>
-            <td>Δ = dy/D</td>
-        </tr>
-
-        <tr>
-            <td>Bright fringe condition</td>
-            <td>Δ = mλ</td>
-        </tr>
-
-        <tr>
-            <td>Position of bright fringe</td>
-            <td>y = mλD/d</td>
-        </tr>
-
-        <tr>
-            <td>Dark fringe condition</td>
-            <td>Δ = (m + 1/2)λ</td>
-        </tr>
-
-        <tr>
-            <td>Position of dark fringe</td>
-            <td>y = (m + 1/2)λD/d</td>
-        </tr>
-
-        <tr>
-            <td>Fringe width</td>
-            <td>β = λD/d</td>
-        </tr>
-
-        <tr>
-            <td>Wavelength</td>
-            <td>λ = βd/D</td>
-        </tr>
-
-        <tr>
-            <td>Slit separation</td>
-            <td>d = λD/β</td>
-        </tr>
-
-        <tr>
-            <td>Screen distance</td>
-            <td>D = βd/λ</td>
-        </tr>
-
-    </table>
-
-
-    <!-- SECTION 8 -->
-
-    <div class="section-header">
-        <h3>8. Four NECTA-Style Solved Problems</h3>
-    </div>
-
-
-    <!-- PROBLEM 1 -->
-
-    <div class="example-box">
-
-        <h4>Problem 1: Calculation of Fringe Width</h4>
-
-        <p>
-            In Young's double-slit experiment, two slits are
-            separated by 0.50 mm. The screen is placed 2.0 m
-            from the slits. Monochromatic light of wavelength
-            600 nm is used.
-        </p>
-
-        <p>Calculate the fringe width.</p>
-
-        <p><strong>Solution</strong></p>
-
-        <p><strong>Given:</strong></p>
-
-        <ul>
-            <li>d = 0.50 mm = 5.0 × 10⁻⁴ m</li>
-            <li>D = 2.0 m</li>
-            <li>λ = 600 nm = 6.0 × 10⁻⁷ m</li>
-        </ul>
-
-        <p><strong>Required:</strong> Fringe width β.</p>
-
-        <p><strong>Formula:</strong></p>
-
-        <div class="formula-box">
-            β = λD/d
-        </div>
-
-        <p><strong>Substitution:</strong></p>
-
-        <div class="formula-box">
-            β = (6.0 × 10⁻⁷ × 2.0)/(5.0 × 10⁻⁴)
-        </div>
-
-        <div class="formula-box">
-            β = 12 × 10⁻⁷ / 5.0 × 10⁻⁴
-        </div>
-
-        <p><strong>Answer:</strong></p>
-
-        <div class="formula-box">
-            β = 2.4 × 10⁻³ m
-        </div>
-
-        <p>
-            <strong>Final answer: β = 2.4 mm.</strong>
-        </p>
-
-    </div>
-
-
-    <!-- PROBLEM 2 -->
-
-    <div class="example-box">
-
-        <h4>Problem 2: Position of a Bright Fringe</h4>
-
-        <p>
-            Light of wavelength 500 nm passes through two slits
-            separated by 0.25 mm. The screen is 1.5 m away.
-            Calculate the distance of the fourth bright fringe
-            from the central bright fringe.
-        </p>
-
-        <p><strong>Solution</strong></p>
-
-        <p><strong>Given:</strong></p>
-
-        <ul>
-            <li>λ = 500 nm = 5.0 × 10⁻⁷ m</li>
-            <li>d = 0.25 mm = 2.5 × 10⁻⁴ m</li>
-            <li>D = 1.5 m</li>
-            <li>m = 4</li>
-        </ul>
-
-        <p><strong>Formula:</strong></p>
-
-        <div class="formula-box">
-            y = mλD/d
-        </div>
-
-        <p><strong>Substitution:</strong></p>
-
-        <div class="formula-box">
-            y = (4 × 5.0 × 10⁻⁷ × 1.5)/(2.5 × 10⁻⁴)
-        </div>
-
-        <div class="formula-box">
-            y = 3.0 × 10⁻⁶ / 2.5 × 10⁻⁴
-        </div>
-
-        <p><strong>Answer:</strong></p>
-
-        <div class="formula-box">
-            y = 1.2 × 10⁻² m
-        </div>
-
-        <p>
-            <strong>Final answer: y = 12 mm.</strong>
-        </p>
-
-    </div>
-
-
-    <!-- PROBLEM 3 -->
-
-    <div class="example-box">
-
-        <h4>Problem 3: Determination of Wavelength</h4>
-
-        <p>
-            In a double-slit experiment, the distance between
-            the slits is 0.30 mm and the screen is 1.8 m away.
-            The measured fringe width is 3.6 mm.
-        </p>
-
-        <p>Determine the wavelength of the light used.</p>
-
-        <p><strong>Solution</strong></p>
-
-        <p><strong>Given:</strong></p>
-
-        <ul>
-            <li>d = 0.30 mm = 3.0 × 10⁻⁴ m</li>
-            <li>D = 1.8 m</li>
-            <li>β = 3.6 mm = 3.6 × 10⁻³ m</li>
-        </ul>
-
-        <p><strong>Formula:</strong></p>
-
-        <div class="formula-box">
-            λ = βd/D
-        </div>
-
-        <p><strong>Substitution:</strong></p>
-
-        <div class="formula-box">
-            λ = (3.6 × 10⁻³ × 3.0 × 10⁻⁴)/1.8
-        </div>
-
-        <div class="formula-box">
-            λ = 10.8 × 10⁻⁷ / 1.8
-        </div>
-
-        <p><strong>Answer:</strong></p>
-
-        <div class="formula-box">
-            λ = 6.0 × 10⁻⁷ m
-        </div>
-
-        <p>
-            <strong>Final answer: λ = 600 nm.</strong>
-        </p>
-
-    </div>
-
-
-    <!-- PROBLEM 4 -->
-
-    <div class="example-box">
-
-        <h4>Problem 4: Position of a Dark Fringe</h4>
-
-        <p>
-            Two coherent slits are separated by 0.40 mm.
-            They are illuminated by light of wavelength 500 nm.
-            The screen is placed 2.0 m away.
-        </p>
-
-        <p>
-            Calculate the distance of the third dark fringe
-            from the central bright fringe.
-        </p>
-
-        <p><strong>Solution</strong></p>
-
-        <p><strong>Given:</strong></p>
-
-        <ul>
-            <li>d = 0.40 mm = 4.0 × 10⁻⁴ m</li>
-            <li>λ = 500 nm = 5.0 × 10⁻⁷ m</li>
-            <li>D = 2.0 m</li>
-            <li>m = 2 (third dark fringe)</li>
-        </ul>
-
-        <p><strong>Formula:</strong></p>
-
-        <div class="formula-box">
-            y = (m + 1/2)λD/d
-        </div>
-
-        <p><strong>Substitution:</strong></p>
-
-        <div class="formula-box">
-            y = (2 + 1/2)(5.0 × 10⁻⁷ × 2.0)/(4.0 × 10⁻⁴)
-        </div>
-
-        <div class="formula-box">
-            y = 2.5 × 10⁻⁶ / 4.0 × 10⁻⁴ × 2.0
-        </div>
-
-        <div class="formula-box">
-            y = 6.25 × 10⁻³ m
-        </div>
-
-        <p>
-            <strong>Final answer: y = 6.25 mm.</strong>
-        </p>
-
-    </div>
-
-
-    <!-- SECTION 9 -->
-
-    <div class="section-header">
-        <h3>9. Factors Affecting Fringe Width</h3>
-    </div>
-
-    <p>From the equation:</p>
-
-    <div class="formula-box">
-        β = λD/d
-    </div>
-
-    <p>The fringe width depends on the following factors:</p>
-
-    <ol>
-        <li>
-            <strong>Wavelength:</strong>
-            Increasing wavelength increases fringe width.
-        </li>
-
-        <li>
-            <strong>Screen distance:</strong>
-            Increasing the distance between the slits and
-            the screen increases fringe width.
-        </li>
-
-        <li>
-            <strong>Slit separation:</strong>
-            Increasing the distance between the two slits
-            decreases fringe width.
-        </li>
-    </ol>
-
-
-    <!-- SECTION 10 -->
-
-    <div class="section-header">
-        <h3>10. Important Examination Reminders</h3>
-    </div>
-
-    <ul>
-        <li>Always convert millimetres into metres.</li>
-        <li>Convert nanometres into metres before substitution.</li>
-        <li>Do not confuse fringe width with fringe position.</li>
-        <li>The central bright fringe has order m = 0.</li>
-        <li>The first dark fringe corresponds to m = 0.</li>
-        <li>The second dark fringe corresponds to m = 1.</li>
-        <li>The third dark fringe corresponds to m = 2.</li>
-        <li>Bright and dark fringes alternate on the screen.</li>
-        <li>The fringe width equation assumes small angles.</li>
-    </ul>
-
-
-
-<div class="notes-container">
-  <h2>Single-Slit Diffraction (Fraunhofer Diffraction)</h2>
-
-  <p>
-    When a plane wavefront of monochromatic light of wavelength $\lambda$ is incident normally on a narrow slit $AB$ of width $a$, the light spreads out (diffracts). A converging lens placed after the slit focuses parallel diffracted rays leaving at an angle $\theta$ onto a point $P_1$ on the screen.
-  </p>
-
-  <div class="diagram-container" style="text-align: center; margin: 16px 0;">
-    <img src="single-slit-diffraction.png" alt="Single-slit diffraction ray diagram showing slit width a, lens focal length f, screen distance D, and angles theta" style="max-width: 100%; height: auto;">
-    <p><em>Figure: Single-slit diffraction pattern formed on a screen by a converging lens.</em></p>
-  </div>
-  <h3>1. Derivation of Path Difference</h3>
-  <p>
-    Drop a perpendicular $BN$ from $B$ onto the ray leaving $A$ (so $\angle ANB = 90^\circ$). Because the rays are parallel before entering the lens, the optical path difference between the edge rays from $A$ and $B$ reaching $P_1$ is $\Delta = AN$.
-  </p>
-  <p>From the right-angled triangle $\triangle ANB$, where $\angle ABN = \angle BAN$? Note that the angle between the normal to the wavefront and the slit plane is $\theta$:</p>
-
-  <div class="formula-box">
-    $$\sin\theta = \frac{AN}{AB} = \frac{\Delta}{a}$$
-    $$\Delta = a\sin\theta$$
-  </div>
-
-  <p>For a small angle $\theta$ (when the screen distance $D \gg a$), $\sin\theta \approx \tan\theta \approx \dfrac{x}{D}$, so:</p>
-
-  <div class="formula-box">
-    $$\Delta \approx \frac{ax}{D}$$
-  </div>
-
-  <h3>2. Condition for Dark Fringes (Minima)</h3>
-  <p>
-    Complete destructive interference occurs when the slit can be divided into an <strong>even</strong> number of equal strips ($2n$), each of width $w = \dfrac{a}{2n}$, such that adjacent strips are $\dfrac{\lambda}{2}$ out of phase and cancel in pairs:
-  </p>
-
-  <div class="formula-box">
-    $$\frac{a}{2n}\sin\theta = \frac{\lambda}{2}$$
-    $$a\sin\theta = n\lambda \qquad (n = 1, 2, 3, \dots)$$
-  </div>
-
-  <p>
-    <em>Note:</em> $n = 0$ is excluded because $\theta = 0$ gives the central bright maximum, not a dark fringe.
-  </p>
-
-  <h3>3. Condition for Bright Fringes (Maxima)</h3>
-  <ul>
-    <li><strong>Central Maximum ($O$):</strong> At $\theta = 0$, all wavelets travel equal optical paths ($\Delta = 0$) and arrive in phase, producing the brightest and widest band.</li>
-    <li><strong>Secondary Maxima:</strong> Occur between consecutive dark fringes when the slit is divided into an <strong>odd</strong> number of half-wavelength zones, leaving one unpaired zone to produce a dimmer bright band:</li>
-  </ul>
-
-  <div class="formula-box">
-    $$a\sin\theta = \left(n + \frac{1}{2}\right)\lambda \qquad (n = 1, 2, 3, \dots)$$
-  </div>
-
-  <div class="example-box">
-    <h4>Worked Example</h4>
-    <p>
-      Light of wavelength $600\,\text{nm}$ passes through a single slit of width $0.2\,\text{mm}$. A converging lens of focal length $1.0\,\text{m}$ focuses the diffraction pattern onto a screen. Calculate the distance of the first dark fringe from the central maximum.
-    </p>
-
-    <button class="solution-toggle" onclick="toggleSolution(this)">Show Solution</button>
-    <div class="solution-content" style="display: none;">
-      <p><strong>Given:</strong></p>
-      <ul>
-        <li>$\lambda = 600\,\text{nm} = 6.0 \times 10^{-7}\,\text{m}$</li>
-        <li>$a = 0.2\,\text{mm} = 2.0 \times 10^{-4}\,\text{m}$</li>
-        <li>$D \approx f = 1.0\,\text{m}$</li>
-        <li>$n = 1$ (first dark fringe)</li>
-      </ul>
-      <p><strong>Using the minima condition:</strong></p>
-      $$a\sin\theta = n\lambda \implies \frac{ax}{D} = n\lambda$$
-      $$x = \frac{n\lambda D}{a} = \frac{1 \times 6.0 \times 10^{-7} \times 1.0}{2.0 \times 10^{-4}}$$
-      $$x = 3.0 \times 10^{-3}\,\text{m} = 3.0\,\text{mm}$$
-      <p><strong>Answer:</strong> The first dark fringe is located $3.0\,\text{mm}$ from the central maximum.</p>
     </div>
-  </div>
-</div>
-
-
-
-
-
-    
-          
-        <div class="footer-credit">
-            <span>ACSEE Physics — Wave Optics</span>
-            <span>Young's Double Slit Interference</span>
-        </div>
-      </div>
-  </div>
-
-  <script>
-      (function () {
-          const ACCESS_KEY = "Ngonyani1004!";
-          const SESSION_KEY = "physics_f5_unlocked";
-
-          const overlay = document.getElementById("auth-overlay");
-          const content = document.getElementById("protected-content");
-          const form = document.getElementById("auth-form");
-          const input = document.getElementById("password-input");
-          const errorMsg = document.getElementById("auth-error");
-
-          function unlockPage() {
-              overlay.style.display = "none";
-              content.style.display = "block";
-              if (window.reRenderMath) {
-                  window.reRenderMath();
-              }
-          }
-
-          if (sessionStorage.getItem(SESSION_KEY) === "true") {
-              unlockPage();
-          }
-
-          async function sha256(message) {
-              if (!window.crypto || !window.crypto.subtle) {
-                  throw new Error("Secure context (HTTPS) required for Web Crypto.");
-              }
-              const msgBuffer = new TextEncoder().encode(message);
-              const hashBuffer = await crypto.subtle.digest("SHA-256", msgBuffer);
-              const hashArray = Array.from(new Uint8Array(hashBuffer));
-              return hashArray.map(b => b.toString(16).padStart(2, "0")).join("");
-          }
-
-          form.addEventListener("submit", async function (e) {
-              e.preventDefault();
-              try {
-                  const expectedHash = await sha256(ACCESS_KEY);
-                  const enteredHash = await sha256(input.value);
 
-                  if (enteredHash === expectedHash) {
-                      sessionStorage.setItem(SESSION_KEY, "true");
-                      errorMsg.style.display = "none";
-                      unlockPage();
-                  } else {
-                      errorMsg.textContent = "Incorrect password. Please try again.";
-                      errorMsg.style.display = "block";
-                      input.value = "";
-                      input.focus();
-                  }
-              } catch (err) {
-                  errorMsg.textContent = "Password check requires HTTPS on a live browser page.";
-                  errorMsg.style.display = "block";
-              }
-          });
-      })();
-  </script>
+    <script>
+        (function () {
+            const ACCESS_KEY = "Ngonyani1004!";
+            const SESSION_KEY = "physics_f5_unlocked";
+
+            const overlay = document.getElementById("auth-overlay");
+            const content = document.getElementById("protected-content");
+            const form = document.getElementById("auth-form");
+            const input = document.getElementById("password-input");
+            const errorMsg = document.getElementById("auth-error");
+
+            function unlockPage() {
+                overlay.style.display = "none";
+                content.style.display = "block";
+                if (window.reRenderMath) {
+                    window.reRenderMath();
+                }
+            }
+
+            if (sessionStorage.getItem(SESSION_KEY) === "true") {
+                unlockPage();
+            }
+
+            async function sha256(message) {
+                if (!window.crypto || !window.crypto.subtle) {
+                    throw new Error("Secure context (HTTPS) required for Web Crypto.");
+                }
+                const msgBuffer = new TextEncoder().encode(message);
+                const hashBuffer = await crypto.subtle.digest("SHA-256", msgBuffer);
+                const hashArray = Array.from(new Uint8Array(hashBuffer));
+                return hashArray.map(b => b.toString(16).padStart(2, "0")).join("");
+            }
+
+            form.addEventListener("submit", async function (e) {
+                e.preventDefault();
+                try {
+                    const expectedHash = await sha256(ACCESS_KEY);
+                    const enteredHash = await sha256(input.value);
+
+                    if (enteredHash === expectedHash) {
+                        sessionStorage.setItem(SESSION_KEY, "true");
+                        errorMsg.style.display = "none";
+                        unlockPage();
+                    } else {
+                        errorMsg.textContent = "Incorrect password. Please try again.";
+                        errorMsg.style.display = "block";
+                        input.value = "";
+                        input.focus();
+                    }
+                } catch (err) {
+                    errorMsg.textContent = "Password check requires HTTPS on a live browser page.";
+                    errorMsg.style.display = "block";
+                }
+            });
+        })();
+    </script>
 </body>
 </html>
+
 
