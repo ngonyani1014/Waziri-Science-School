@@ -1199,6 +1199,87 @@ HTML
     </ul>
 
 
+
+<div class="notes-container">
+  <h2>Single-Slit Diffraction (Fraunhofer Diffraction)</h2>
+
+  <p>
+    When a plane wavefront of monochromatic light of wavelength $\lambda$ is incident normally on a narrow slit $AB$ of width $a$, the light spreads out (diffracts). A converging lens placed after the slit focuses parallel diffracted rays leaving at an angle $\theta$ onto a point $P_1$ on the screen.
+  </p>
+
+  <div class="diagram-container" style="text-align: center; margin: 16px 0;">
+    <img src="single-slit-diffraction.png" alt="Single-slit diffraction ray diagram showing slit width a, lens focal length f, screen distance D, and angles theta" style="max-width: 100%; height: auto;">
+    <p><em>Figure: Single-slit diffraction pattern formed on a screen by a converging lens.</em></p>
+  </div>
+  <h3>1. Derivation of Path Difference</h3>
+  <p>
+    Drop a perpendicular $BN$ from $B$ onto the ray leaving $A$ (so $\angle ANB = 90^\circ$). Because the rays are parallel before entering the lens, the optical path difference between the edge rays from $A$ and $B$ reaching $P_1$ is $\Delta = AN$.
+  </p>
+  <p>From the right-angled triangle $\triangle ANB$, where $\angle ABN = \angle BAN$? Note that the angle between the normal to the wavefront and the slit plane is $\theta$:</p>
+
+  <div class="formula-box">
+    $$\sin\theta = \frac{AN}{AB} = \frac{\Delta}{a}$$
+    $$\Delta = a\sin\theta$$
+  </div>
+
+  <p>For a small angle $\theta$ (when the screen distance $D \gg a$), $\sin\theta \approx \tan\theta \approx \dfrac{x}{D}$, so:</p>
+
+  <div class="formula-box">
+    $$\Delta \approx \frac{ax}{D}$$
+  </div>
+
+  <h3>2. Condition for Dark Fringes (Minima)</h3>
+  <p>
+    Complete destructive interference occurs when the slit can be divided into an <strong>even</strong> number of equal strips ($2n$), each of width $w = \dfrac{a}{2n}$, such that adjacent strips are $\dfrac{\lambda}{2}$ out of phase and cancel in pairs:
+  </p>
+
+  <div class="formula-box">
+    $$\frac{a}{2n}\sin\theta = \frac{\lambda}{2}$$
+    $$a\sin\theta = n\lambda \qquad (n = 1, 2, 3, \dots)$$
+  </div>
+
+  <p>
+    <em>Note:</em> $n = 0$ is excluded because $\theta = 0$ gives the central bright maximum, not a dark fringe.
+  </p>
+
+  <h3>3. Condition for Bright Fringes (Maxima)</h3>
+  <ul>
+    <li><strong>Central Maximum ($O$):</strong> At $\theta = 0$, all wavelets travel equal optical paths ($\Delta = 0$) and arrive in phase, producing the brightest and widest band.</li>
+    <li><strong>Secondary Maxima:</strong> Occur between consecutive dark fringes when the slit is divided into an <strong>odd</strong> number of half-wavelength zones, leaving one unpaired zone to produce a dimmer bright band:</li>
+  </ul>
+
+  <div class="formula-box">
+    $$a\sin\theta = \left(n + \frac{1}{2}\right)\lambda \qquad (n = 1, 2, 3, \dots)$$
+  </div>
+
+  <div class="example-box">
+    <h4>Worked Example</h4>
+    <p>
+      Light of wavelength $600\,\text{nm}$ passes through a single slit of width $0.2\,\text{mm}$. A converging lens of focal length $1.0\,\text{m}$ focuses the diffraction pattern onto a screen. Calculate the distance of the first dark fringe from the central maximum.
+    </p>
+
+    <button class="solution-toggle" onclick="toggleSolution(this)">Show Solution</button>
+    <div class="solution-content" style="display: none;">
+      <p><strong>Given:</strong></p>
+      <ul>
+        <li>$\lambda = 600\,\text{nm} = 6.0 \times 10^{-7}\,\text{m}$</li>
+        <li>$a = 0.2\,\text{mm} = 2.0 \times 10^{-4}\,\text{m}$</li>
+        <li>$D \approx f = 1.0\,\text{m}$</li>
+        <li>$n = 1$ (first dark fringe)</li>
+      </ul>
+      <p><strong>Using the minima condition:</strong></p>
+      $$a\sin\theta = n\lambda \implies \frac{ax}{D} = n\lambda$$
+      $$x = \frac{n\lambda D}{a} = \frac{1 \times 6.0 \times 10^{-7} \times 1.0}{2.0 \times 10^{-4}}$$
+      $$x = 3.0 \times 10^{-3}\,\text{m} = 3.0\,\text{mm}$$
+      <p><strong>Answer:</strong> The first dark fringe is located $3.0\,\text{mm}$ from the central maximum.</p>
+    </div>
+  </div>
+</div>
+
+
+
+
+
     
           
         <div class="footer-credit">
