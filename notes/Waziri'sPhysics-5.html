@@ -406,61 +406,141 @@
             </div>
 
             <!-- SECTION 7: SINGLE-SLIT DIFFRACTION -->
-            <div class="section-header">
-                <h3>7. Single-Slit Diffraction (Fraunhofer Diffraction)</h3>
-            </div>
+     <div class="topic-header">
+        <h2>Waves and Optics</h2>
+        <h3>Single-Slit Diffraction: Path Difference, Fringes &amp; NECTA Problems</h3>
+    </div>
 
-            <p>When a plane wavefront of monochromatic light of wavelength $\lambda$ is incident normally on a narrow slit $AB$ of width $a$, the light spreads out (diffracts). A converging lens placed after the slit focuses parallel diffracted rays leaving at an angle $\theta$ onto a point $P_1$ on the screen.</p>
+    <div class="section-header">
+        <h3>1. Derivation of Path Difference</h3>
+    </div>
 
-            <img src="single-slit-diffraction.png" alt="Single-slit diffraction ray diagram showing slit width a, lens focal length f, screen distance D, and angle theta" class="note-image">
+    <p>When monochromatic plane waves of wavelength $\lambda$ pass through a narrow slit of width $a$, each point on the wavefront acts as a secondary source (Huygens' principle). Consider two edge rays leaving points $A$ and $B$ of the slit at an angle $\theta$ toward a focusing lens and screen at distance $D$.</p>
 
-            <h4>1. Derivation of Path Difference</h4>
-            <p>Drop a perpendicular $BN$ from $B$ onto the ray leaving $A$ ($\angle ANB = 90^\circ$). Because the rays are parallel before entering the lens, the optical path difference between the edge rays from $A$ and $B$ reaching $P_1$ is $\Delta = AN$. From the right-angled triangle $\triangle ANB$:</p>
+    <img src="single-slit-diffraction.png" alt="Single-slit diffraction diagram showing slit width a, lens, screen, central maxima O, fringes P1, P2, and path difference BN" class="note-image">
+
+    <p>Drop a perpendicular $BN$ from $B$ onto ray $AP_1$. The extra distance traveled by ray $BP_1$ compared to ray $AP_1$ is the <strong>path difference</strong> $\Delta = BN$.</p>
+
+    <p>In the right-angled triangle $\triangle ABN$:</p>
+    <ul>
+        <li>The hypotenuse is $AB = a$ (the slit width).</li>
+        <li>The angle $\angle BAN = \theta$ (by geometry, equal to the diffraction angle $\theta$).</li>
+    </ul>
+
+    <div class="formula-box">
+        $$\sin\theta = \frac{BN}{AB} = \frac{\Delta}{a} \implies \Delta = a\sin\theta$$
+    </div>
+
+    <p>For small diffraction angles ($\theta$ in radians), using the screen distance $D$ and fringe position $y$ from the central maximum $O$:</p>
+
+    <div class="formula-box">
+        $$\sin\theta \approx \tan\theta = \frac{y}{D} \implies \Delta \approx \frac{ay}{D}$$
+    </div>
+
+    <div class="section-header">
+        <h3>2. Conditions for Dark and Bright Fringes</h3>
+    </div>
+
+    <h4>Dark Fringes (Minima — Destructive Interference)</h4>
+    <p>Divide the slit of width $a$ into $2n$ equal zones (where $n = 1, 2, 3, \dots$), each of width $\frac{a}{2n}$. Pairing corresponding points separated by $\frac{a}{2n}$ gives a path difference of $\frac{\lambda}{2}$ between paired rays, causing destructive interference:</p>
+
+    <div class="formula-box">
+        $$a\sin\theta = n\lambda \qquad (n = 1, 2, 3, \dots)$$
+    </div>
+
+    <ul>
+        <li><strong>First dark fringe ($n = 1$):</strong> $a\sin\theta_1 = \lambda$</li>
+        <li><strong>Second dark fringe ($n = 2$):</strong> $a\sin\theta_2 = 2\lambda$</li>
+    </ul>
+
+    <h4>Bright Fringes (Maxima — Constructive Interference)</h4>
+    <ul>
+        <li><strong>Central bright maximum ($O$):</strong> All rays travel equal optical paths ($\Delta = 0$, $\theta = 0$), producing the brightest and widest fringe. Its total angular width between the first dark fringes is $2\theta_1$, and its linear width on the screen is:
             <div class="formula-box">
-                $$\sin\theta = \frac{AN}{AB} = \frac{\Delta}{a} \implies \Delta = a\sin\theta$$
+                $$W_0 = 2y_1 = \frac{2\lambda D}{a}$$
             </div>
-            <p>For a small angle $\theta$ (when $D \gg a$), $\sin\theta \approx \tan\theta \approx \frac{x}{D}$, so:</p>
-            <div class="formula-box">
-                $$\Delta \approx \frac{ax}{D}$$
-            </div>
-
-            <h4>2. Condition for Dark Fringes (Minima)</h4>
-            <p>Complete destructive interference occurs when the slit is divided into an <strong>even</strong> number of equal strips ($2n$), each of width $w = \frac{a}{2n}$, such that adjacent strips are $\frac{\lambda}{2}$ out of phase and cancel in pairs:</p>
-            <div class="formula-box">
-                $$\frac{a}{2n}\sin\theta = \frac{\lambda}{2} \implies a\sin\theta = n\lambda \qquad (n = 1, 2, 3, \dots)$$
-            </div>
-            <p><em>Note:</em> $n = 0$ is excluded because $\theta = 0$ produces the central bright maximum, not a dark fringe.</p>
-
-            <h4>3. Condition for Bright Fringes (Maxima)</h4>
-            <ul>
-                <li><strong>Central Maximum ($O$):</strong> At $\theta = 0$, all wavelets travel equal optical paths ($\Delta = 0$) and arrive in phase, producing the brightest and widest band.</li>
-                <li><strong>Secondary Maxima:</strong> Occur between consecutive dark fringes when the slit is divided into an <strong>odd</strong> number of half-wavelength zones, leaving one unpaired zone to produce a dimmer bright band:</li>
-            </ul>
+        </li>
+        <li><strong>Secondary bright fringes (maxima):</strong> Occur approximately halfway between consecutive dark fringes, where the path difference is an odd half-wavelength:
             <div class="formula-box">
                 $$a\sin\theta = \left(n + \frac{1}{2}\right)\lambda \qquad (n = 1, 2, 3, \dots)$$
             </div>
+        </li>
+    </ul>
 
-            <div class="example-box">
-                <h4>Worked Example: Single-Slit Diffraction</h4>
-                <p><strong>Question:</strong> Light of wavelength $600\text{ nm}$ passes through a single slit of width $0.2\text{ mm}$. A converging lens of focal length $1.0\text{ m}$ focuses the diffraction pattern onto a screen. Calculate the distance of the first dark fringe from the central maximum.</p>
+    <table class="matching-table">
+        <thead>
+            <tr>
+                <th>Fringe Feature</th>
+                <th>Path Difference ($\Delta$)</th>
+                <th>Condition / Formula</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Central Maximum</td>
+                <td>$0$</td>
+                <td>$\theta = 0$, maximum intensity</td>
+            </tr>
+            <tr>
+                <td>Dark Fringes (Minima)</td>
+                <td>$n\lambda$</td>
+                <td>$a\sin\theta = n\lambda$ ($n = 1, 2, 3, \dots$)</td>
+            </tr>
+            <tr>
+                <td>Secondary Maxima</td>
+                <td>$\left(n + \frac{1}{2}\right)\lambda$</td>
+                <td>$a\sin\theta = \left(n + \frac{1}{2}\right)\lambda$ ($n = 1, 2, 3, \dots$)</td>
+            </tr>
+        </tbody>
+    </table>
 
-                <p><strong>Solution:</strong></p>
-                <p><strong>Given:</strong> $\lambda = 600\text{ nm} = 6.0 \times 10^{-7}\text{ m}$, $a = 0.2\text{ mm} = 2.0 \times 10^{-4}\text{ m}$, $D \approx f = 1.0\text{ m}$, $n = 1$.</p>
-                <p>Using the minima condition $a\sin\theta = n\lambda \implies \frac{ax}{D} = n\lambda$:</p>
-                <div class="formula-box">
-                    $$x = \frac{n\lambda D}{a} = \frac{1 \times 6.0 \times 10^{-7} \times 1.0}{2.0 \times 10^{-4}} = 3.0 \times 10^{-3}\text{ m} = 3.0\text{ mm}$$
-                </div>
-                <p><strong>Answer:</strong> The first dark fringe is located $3.0\text{ mm}$ from the central maximum.</p>
-            </div>
-
-            <div class="footer-credit">
-                <span>ACSEE Physics — Wave Optics</span>
-                <span>Young's Double-Slit Interference &amp; Single-Slit Diffraction</span>
-            </div>
-
-        </div>
+    <div class="section-header">
+        <h3>3. NECTA-Style Solved Problems</h3>
     </div>
 
+    <div class="example-box">
+        <h4>Problem 1: Position of the First Dark Fringe</h4>
+        <p>Monochromatic light of wavelength $600\text{ nm}$ falls normally on a single slit of width $0.20\text{ mm}$. Calculate the distance of the first dark fringe from the central maximum on a screen placed $2.0\text{ m}$ away.</p>
+        <p><strong>Solution:</strong></p>
+        <ul>
+            <li>Given: $\lambda = 600\text{ nm} = 6.0 \times 10^{-7}\text{ m}$, $a = 0.20\text{ mm} = 2.0 \times 10^{-4}\text{ m}$, $D = 2.0\text{ m}$, $n = 1$.</li>
+            <li>For the first minimum: $\sin\theta_1 = \frac{\lambda}{a} = \frac{6.0 \times 10^{-7}}{2.0 \times 10^{-4}} = 3.0 \times 10^{-3}$.</li>
+            <li>$y_1 \approx D\sin\theta_1 = 2.0 \times 3.0 \times 10^{-3} = 6.0 \times 10^{-3}\text{ m} = \mathbf{6.0\text{ mm}}$.</li>
+        </ul>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 2: Width of the Central Bright Maximum</h4>
+        <p>Light of wavelength $5.0 \times 10^{-7}\text{ m}$ illuminates a slit of width $0.10\text{ mm}$. If the diffraction pattern is observed on a screen $1.5\text{ m}$ from the slit, find the linear width of the central bright fringe.</p>
+        <p><strong>Solution:</strong></p>
+        <ul>
+            <li>Given: $\lambda = 5.0 \times 10^{-7}\text{ m}$, $a = 1.0 \times 10^{-4}\text{ m}$, $D = 1.5\text{ m}$.</li>
+            <li>$W_0 = \frac{2\lambda D}{a} = \frac{2 \times 5.0 \times 10^{-7} \times 1.5}{1.0 \times 10^{-4}} = 1.5 \times 10^{-2}\text{ m} = \mathbf{15.0\text{ mm}}$ (or $1.5\text{ cm}$).</li>
+        </ul>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 3: Determining Wavelength from a Dark Fringe</h4>
+        <p>In a single-slit diffraction experiment, the slit width is $4.0 \times 10^{-4}\text{ m}$ and the screen is $3.0\text{ m}$ away. The second dark fringe is located $9.0\text{ mm}$ from the center of the pattern. Determine the wavelength of the light used.</p>
+        <p><strong>Solution:</strong></p>
+        <ul>
+            <li>Given: $a = 4.0 \times 10^{-4}\text{ m}$, $D = 3.0\text{ m}$, $y_2 = 9.0 \times 10^{-3}\text{ m}$, $n = 2$.</li>
+            <li>$\sin\theta_2 \approx \frac{y_2}{D} = \frac{9.0 \times 10^{-3}}{3.0} = 3.0 \times 10^{-3}$.</li>
+            <li>Using $a\sin\theta_2 = 2\lambda$: $\lambda = \frac{a\sin\theta_2}{2} = \frac{4.0 \times 10^{-4} \times 3.0 \times 10^{-3}}{2} = 6.0 \times 10^{-7}\text{ m} = \mathbf{600\text{ nm}}$.</li>
+        </ul>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 4: Secondary Bright Fringe Position</h4>
+        <p>A beam of light of wavelength $540\text{ nm}$ passes through a slit of width $0.30\text{ mm}$ onto a screen $2.5\text{ m}$ away. Find the distance of the first secondary bright fringe ($n = 1$) from the central maximum.</p>
+        <p><strong>Solution:</strong></p>
+        <ul>
+            <li>Given: $\lambda = 5.4 \times 10^{-7}\text{ m}$, $a = 3.0 \times 10^{-4}\text{ m}$, $D = 2.5\text{ m}$, $n = 1$.</li>
+            <li>For secondary maxima: $a\sin\theta = \left(1 + \frac{1}{2}\right)\lambda = 1.5\lambda$.</li>
+            <li>$\sin\theta = \frac{1.5 \times 5.4 \times 10^{-7}}{3.0 \times 10^{-4}} = 2.7 \times 10^{-3}$.</li>
+            <li>$y \approx D\sin\theta = 2.5 \times 2.7 \times 10^{-3} = 6.75 \times 10^{-3}\text{ m} = \mathbf{6.75\text{ mm}}$.</li>
+        </ul>
+    </div> 
     <script>
         (function () {
             const ACCESS_KEY = "Ngonyani1004!";
