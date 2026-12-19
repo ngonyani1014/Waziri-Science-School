@@ -878,11 +878,74 @@
         </ul>
     </div>
 
-    <div class="footer-credit">
-        <span>Physics Notes — Thin-Film Interference</span>
-        <span>NECTA Revision</span>
+<div class="topic-header">
+        <h2>Waves and Optics</h2>
+        <h3>Doppler Effect for Light &amp; Practical Applications</h3>
     </div>
-</div>
+
+    <div class="section-header">
+        <h3>1. Concept of the Doppler Effect for Light</h3>
+    </div>
+
+    <p>The <strong>Doppler effect for light</strong> is the apparent change in the frequency (and wavelength) of electromagnetic waves observed when there is relative motion between a light source and an observer. Unlike sound, light requires no medium, so the shift depends only on their relative radial velocity $v$ along the line of sight.</p>
+
+    <div class="formula-box">
+        $$f' = f \sqrt{\frac{1 - \beta}{1 + \beta}} \quad (\text{approaching}), \qquad f' = f \sqrt{\frac{1 + \beta}{1 - \beta}} \quad (\text{receding}), \qquad \beta = \frac{v}{c}$$
+    </div>
+
+    <ul>
+        <li><strong>Blueshift (Approaching):</strong> When the source and observer move toward each other, observed frequency increases ($f' &gt; f$) and wavelength shortens ($\lambda' &lt; \lambda$).</li>
+        <li><strong>Redshift (Receding):</strong> When the source and observer move apart, observed frequency decreases ($f' &lt; f$) and wavelength lengthens ($\lambda' &gt; \lambda$).</li>
+        <li><strong>Non-relativistic approximation ($v \ll c$):</strong> $\frac{\Delta \lambda}{\lambda} \approx \frac{\Delta f}{f} \approx \pm \frac{v}{c}$.</li>
+    </ul>
+
+    <div class="section-header">
+        <h3>2. Applications of the Doppler Effect</h3>
+    </div>
+
+    <img src="doppler_blood_flow.png" alt="Ultrasonic Doppler blood flow measurement showing transducer, coupling medium, blood vessel, and shifted frequency" class="note-image">
+
+    <ol>
+        <li><strong>Doppler Ultrasound &amp; Blood Flow Measurement:</strong> High-frequency ultrasound reflects off moving red blood cells. The frequency shift ($f' = f \pm \Delta f$) determines blood velocity and direction, detecting blockages, stenosis, or fetal heartbeats.</li>
+        <li><strong>Astronomy &amp; Cosmology (Redshift / Blueshift):</strong> Spectral lines from stars and galaxies reveal radial motion. Cosmological redshift supports the expansion of the universe and helps estimate recession speeds.</li>
+        <li><strong>Radar &amp; Traffic Speed Guns:</strong> Microwave or laser pulses bounce off moving vehicles; the Doppler shift calculates vehicle speed for law enforcement and aviation air-traffic control.</li>
+        <li><strong>Weather Radar (Meteorology):</strong> Doppler weather radar tracks the radial velocity of rain, hail, and wind gusts, enabling early detection of severe storms, squall lines, and tornadoes.</li>
+        <li><strong>Sonar &amp; Satellite Tracking:</strong> Acoustic Doppler shifts measure underwater currents and vessel speeds, while radio shifts help calibrate orbiting spacecraft telemetry.</li>
+    </ol>
+
+    <table class="matching-table">
+        <thead>
+            <tr>
+                <th>Application</th>
+                <th>Wave Type Used</th>
+                <th>Physical Information Extracted</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Blood flow imaging</td>
+                <td>Ultrasound</td>
+                <td>Speed and direction of blood cells</td>
+            </tr>
+            <tr>
+                <td>Stellar spectroscopy</td>
+                <td>Visible / EM light</td>
+                <td>Radial motion and expansion redshift</td>
+            </tr>
+            <tr>
+                <td>Speed radar</td>
+                <td>Microwaves / Laser</td>
+                <td>Vehicle or aircraft ground speed</td>
+            </tr>
+            <tr>
+                <td>Weather radar</td>
+                <td>Microwaves</td>
+                <td>Wind shear and storm rotation</td>
+            </tr>
+        </tbody>
+    </table>
+
+                
 
     <script>
         (function () {
