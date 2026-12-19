@@ -5412,7 +5412,7 @@
     </div>
 
     <!-- Question 4 -->
-    <div class="example-box">
+    <div class="example-box">""
         <h4>Question 4</h4>
         <p><strong>Problem:</strong> Explain why polaroid sunglasses are effective in reducing glare.</p>
         <button type="button" class="solution-toggle" onclick="toggleSolution('sol4', this)">Show Solution</button>
@@ -5505,8 +5505,659 @@
             </ol>
         </div>
     </div>
+    <div class="topic-header">
+            <h3>7.6:Doppler Effect for Sound</h3>
+        </div>
+        <p>
+            The <strong>Doppler effect</strong> is the apparent change in the frequency (pitch) and wavelength of a sound wave perceived by an observer due to relative motion between the sound source and the observer.
+        </p>
+        <div class="law-quote">
+            "When a sound source moves relative to an observer, the observed frequency increases during approach and decreases during recession compared to the true frequency emitted by the source."
+        </div>
 
-  
+        <h4>Symbols and Quantities</h4>
+        <ul>
+            <li><strong>Actual frequency ($f$):</strong> The true frequency of sound waves emitted by the source.</li>
+            <li><strong>Apparent frequency ($f'$):</strong> The frequency of sound waves heard by the observer.</li>
+            <li><strong>Speed of sound ($v$):</strong> The velocity of sound waves in air.</li>
+            <li><strong>Speed of source ($u_s$):</strong> The velocity at which the sound source moves away from the observer.</li>
+            <li><strong>Speed of observer ($u_o$):</strong> The velocity of the observer ($u_o = 0$ since the observer is stationary).</li>
+        </ul>
+            <h4>1) Source Moving Towards a Stationary Observer</h4>
+        <p>
+            Consider a sound source $S$ emitting sound waves of actual frequency $f$ and traveling with a velocity $u_s$ directly towards a stationary observer $O$ ($u_o = 0$). Let the speed of sound in air be $v$.
+        </p>
+
+        <img src="Screenshot_20261216-145129.png" alt="Figure 7.53: Source moving towards stationary observer" class="note-image">
+
+        <h4>Step-by-Step Proof of Apparent Frequency ($f'$)</h4>
+        <ol>
+            <li>
+                <strong>Normal Wave Emission (Stationary Source):</strong> If the source were stationary, $f$ waves emitted in $1\text{ second}$ would spread over a distance equal to the speed of sound $v$. The normal wavelength $\lambda$ would be:
+                <div class="formula-box">
+                    $$\lambda = \frac{v}{f}$$
+                </div>
+            </li>
+            <li>
+                <strong>Compression of Wavefronts:</strong> Because the source moves towards the stationary observer at speed $u_s$, in $1\text{ second}$ the source advances a distance $u_s$ in the same direction as the emitted waves. Consequently, all $f$ waves emitted in $1\text{ second}$ are compressed into a shorter distance of $(v - u_s)$.
+            </li>
+            <li>
+                <strong>Apparent Wavelength ($\lambda'$):</strong> The reduced distance between successive wavefronts (apparent wavelength) is given by:
+                <div class="formula-box">
+                    $$\lambda' = \frac{v - u_s}{f}$$
+                </div>
+            </li>
+            <li>
+                <strong>Apparent Frequency ($f'$):</strong> Since the observer is stationary, the sound waves pass the observer at the normal speed of sound $v$. Using the wave equation $v = f'\lambda'$:
+                <div class="formula-box">
+                    $$f' = \frac{v}{\lambda'}$$
+                </div>
+                Substitute $\lambda' = \frac{v - u_s}{f}$ into the equation:
+                <div class="formula-box">
+                    $$f' = \frac{v}{\left(\frac{v - u_s}{f}\right)} = \left(\frac{v}{v - u_s}\right)f$$
+                </div>
+            </li>
+        </ol>
+
+        <h4>Key Observations</h4>
+        <ul>
+            <li>Since $(v - u_s) &lt; v$, the ratio $\frac{v}{v - u_s} &gt; 1$, meaning <strong>$f' &gt; f$</strong>.</li>
+            <li>The apparent wavelength decreases ($\lambda' &lt; \lambda$), causing the observer to hear a <strong>higher pitch</strong> than the actual sound emitted by the source.</li>
+        </ul>
+
+        <div class="example-box">
+            <strong>Worked Example:</strong><br>
+            An ambulance siren emits a sound of frequency $600\text{ Hz}$ while moving at $25\text{ m/s}$ towards a stationary pedestrian. Calculate the apparent frequency heard by the pedestrian if the speed of sound in air is $340\text{ m/s}$.<br><br>
+            <strong>Solution:</strong><br>
+            Given: $f = 600\text{ Hz}$, $u_s = 25\text{ m/s}$, $v = 340\text{ m/s}$
+            <div class="formula-box">
+                $$f' = \left(\frac{v}{v - u_s}\right)f = \left(\frac{340}{340 - 25}\right) \times 600 = \frac{340}{315} \times 600 \approx 647.6\text{ Hz}$$
+            </div>
+            The pedestrian hears a higher apparent frequency of <strong>$647.6\text{ Hz}$</strong>.
+        </div>
+            <h4>1) Source Moving Away from a Stationary Observer</h4>
+
+        <p>
+            Consider a sound source $S$ emitting sound waves of actual frequency $f$ and moving directly away from a stationary observer $O$ ($u_o = 0$) with a constant velocity $u_s$. Let the speed of sound in the medium be $v$.
+        </p>
+
+        <img src="Screenshot_20261216-150113.png" alt="Figure 7.54: Source moving away from a stationary observer" class="note-image">
+
+        <h4>Step-by-Step Proof of Apparent Frequency ($f'$)</h4>
+        <ol>
+            <li>
+                <strong>Normal Wave Emission (Stationary Source):</strong> If the source were at rest, $f$ waves emitted in $1\text{ second}$ would occupy a distance equal to the speed of sound $v$. The normal wavelength $\lambda$ would be:
+                <div class="formula-box">
+                    $$\lambda = \frac{v}{f}$$
+                </div>
+            </li>
+            <li>
+                <strong>Stretching of Wavefronts:</strong> Because the source moves away from the stationary observer at speed $u_s$, in $1\text{ second}$ the source travels a distance $u_s$ in the opposite direction to the waves heading towards $O$. Consequently, the $f$ waves emitted in $1\text{ second}$ are stretched out over a shorter or longer distance; specifically, they spread over a longer distance of $(v + u_s)$.
+            </li>
+            <li>
+                <strong>Apparent Wavelength ($\lambda'$):</strong> The increased distance between successive wavefronts (apparent wavelength) reaching the observer is given by:
+                <div class="formula-box">
+                    $$\lambda' = \frac{v + u_s}{f}$$
+                </div>
+            </li>
+            <li>
+                <strong>Apparent Frequency ($f'$):</strong> Since the observer is stationary, the sound waves travel past the observer at the normal speed of sound $v$. Applying the wave equation $v = f'\lambda'$:
+                <div class="formula-box">
+                    $$f' = \frac{v}{\lambda'}$$
+                </div>
+                Substitute $\lambda' = \frac{v + u_s}{f}$ into the expression:
+                <div class="formula-box">
+                    $$f' = \frac{v}{\left(\frac{v + u_s}{f}\right)} = \left(\frac{v}{v + u_s}\right)f$$
+                </div>
+            </li>
+        </ol>
+
+        <h4>Key Observations</h4>
+        <ul>
+            <li>Since $(v + u_s) &gt; v$, the fraction $\frac{v}{v + u_s} &lt; 1$, which means <strong>$f' &lt; f$</strong>.</li>
+            <li>The apparent wavelength increases ($\lambda' &gt; \lambda$), so the stationary observer hears a <strong>lower pitch</strong> than the actual sound emitted by the source.</li>
+        </ul>
+
+        <div class="example-box">
+            <strong>Worked Example:</strong><br>
+            A train blowing its whistle at a frequency of $500\text{ Hz}$ moves away from a stationary observer at a speed of $20\text{ m/s}$. Calculate the apparent frequency heard by the observer if the speed of sound in air is $340\text{ m/s}$.<br><br>
+            <strong>Solution:</strong><br>
+            Given: $f = 500\text{ Hz}$, $u_s = 20\text{ m/s}$, $v = 340\text{ m/s}$
+            <div class="formula-box">
+                $$f' = \left(\frac{v}{v + u_s}\right)f = \left(\frac{340}{340 + 20}\right) \times 500 = \frac{340}{360} \times 500 \approx 472.2\text{ Hz}$$
+            </div>
+            The stationary observer hears a higher or lower apparent frequency; specifically, a lower apparent frequency of <strong>$472.2\text{ Hz}$</strong>.
+        </div>
+        <h4>Observer Moving Towards Stationary Source</h4>
+        <p>
+            When an observer moves towards a stationary sound source, the observer encounters more wave crests (or compressions) per second than when standing still, resulting in a higher apparent frequency (higher pitch).
+        </p>
+
+        <h4>Symbols Used</h4>
+        <ul>
+            <li><strong>Actual frequency ($f$):</strong> Frequency of sound waves emitted by the stationary source $S$.</li>
+            <li><strong>Apparent frequency ($f'$):</strong> Frequency of sound waves heard by the moving observer $O$.</li>
+            <li><strong>Speed of sound ($v$):</strong> Speed of sound waves in air.</li>
+            <li><strong>Speed of observer ($u_o$):</strong> Speed at which the observer moves towards the source.</li>
+            <li><strong>Speed of source ($u_s$):</strong> Speed of the source ($u_s = 0$ since the source is stationary).</li>
+        </ul>
+            <h4>1) An Observer Moving Towards a Stationary Source</h4>
+        <p>
+            Consider a stationary sound source $S$ ($u_s = 0$) emitting sound waves of frequency $f$ and wavelength $\lambda$ in a medium where the speed of sound is $v$. An observer $O$ moves directly towards $S$ with a constant speed $u_o$.
+        </p>
+
+        <img src="Screenshot_20261216-151808.png" alt="Figure 7.55: Observer moving toward stationary source" class="note-image">
+
+        <h4>Step-by-Step Proof of Apparent Frequency ($f'$)</h4>
+        <ol>
+            <li>
+                <strong>Unchanged Wavelength ($\lambda$):</strong> Because the source $S$ is stationary, the waves emitted in $1\text{ second}$ spread over a distance $v$. Thus, the wavelength of the sound waves in the medium remains unchanged:
+                <div class="formula-box">
+                    $$\lambda = \frac{v}{f}$$
+                </div>
+            </li>
+            <li>
+                <strong>Relative Speed of Wave Towards Observer:</strong> Since the observer moves towards the approaching wavefronts at speed $u_o$ (opposite to wave propagation), the relative velocity of the sound waves with respect to the moving observer is:
+                <div class="formula-box">
+                    $$v_{\text{rel}} = v + u_o$$
+                </div>
+            </li>
+            <li>
+                <strong>Apparent Frequency ($f'$):</strong> Using the wave relation $v_{\text{rel}} = f'\lambda$ (since wavelength $\lambda$ is unchanged):
+                <div class="formula-box">
+                    $$f' = \frac{v + u_o}{\lambda}$$
+                </div>
+                Substitute $\lambda = \frac{v}{f}$ into the expression:
+                <div class="formula-box">
+                    $$f' = \frac{v + u_o}{\left(\frac{v}{f}\right)} = \left(\frac{v + u_o}{v}\right)f$$
+                </div>
+            </li>
+        </ol>
+
+        <h4>Key Takeaways</h4>
+        <ul>
+            <li>Since $(v + u_o) &gt; v$, the fraction $\frac{v + u_o}{v} &gt; 1$, so <strong>$f' &gt; f$</strong>.</li>
+            <li>The wavelength in air does not change ($\lambda' = \lambda$), but the observer intercepts waves at a higher rate, perceiving a <strong>higher pitch</strong>.</li>
+        </ul>
+
+        <div class="example-box">
+            <strong>Worked Example:</strong><br>
+            A stationary siren emits a sound of frequency $800\text{ Hz}$. An observer moves towards the siren at a speed of $30\text{ m/s}$. Find the apparent frequency heard by the observer if the speed of sound in air is $340\text{ m/s}$.<br><br>
+            <strong>Solution:</strong><br>
+            Given: $f = 800\text{ Hz}$, $u_o = 30\text{ m/s}$, $v = 340\text{ m/s}$
+            <div class="formula-box">
+                $$f' = \left(\frac{v + u_o}{v}\right)f = \left(\frac{340 + 30}{340}\right) \times 800 = \frac{370}{340} \times 800 \approx 870.6\text{ Hz}$$
+            </div>
+            The observer hears a higher apparent frequency of <strong>$870.6\text{ Hz}$</strong>.
+        </div>
+        <h4>Observer Moving Away from Stationary Source </h4>
+        <p>
+            When an observer moves away from a stationary sound source, the observer intercepts fewer wave crests (or compressions) per second than when at rest, leading to a lower apparent frequency (lower pitch).
+        </p>
+
+        <h4>Symbols Used</h4>
+        <ul>
+            <li><strong>Actual frequency ($f$):</strong> True frequency of sound waves emitted by the stationary source $S$.</li>
+            <li><strong>Apparent frequency ($f'$):</strong> Frequency of sound waves heard by the moving observer $O$.</li>
+            <li><strong>Speed of sound ($v$):</strong> Speed of sound waves in air.</li>
+            <li><strong>Speed of observer ($u_o$):</strong> Speed at which the observer moves away from the source.</li>
+            <li><strong>Speed of source ($u_s$):</strong> Speed of the source ($u_s = 0$ since the source is stationary).</li>
+        </ul>
+
+        <div class="section-header">
+            <h3>1) An Observer Moving Away from a Stationary Source</h3>
+        </div>
+
+        <p>
+            Consider a stationary sound source $S$ ($u_s = 0$) emitting sound waves of actual frequency $f$ and wavelength $\lambda$ in a medium where the speed of sound is $v$. An observer $O$ moves directly away from $S$ with a constant speed $u_o$.
+        </p>
+
+        <img src="Screenshot_20261216-152631.png" alt="Figure 7.56: Observer moving away from stationary source" class="note-image">
+
+        <h4>Step-by-Step Proof of Apparent Frequency ($f'$)</h4>
+        <ol>
+            <li>
+                <strong>Unchanged Wavelength ($\lambda$):</strong> Since the source $S$ is stationary, the waves emitted in $1\text{ second}$ spread over a distance $v$. Hence, the wavelength of the sound waves in air remains unchanged:
+                <div class="formula-box">
+                    $$\lambda = \frac{v}{f}$$
+                </div>
+            </li>
+            <li>
+                <strong>Relative Speed of Wave Towards Observer:</strong> Because the observer moves away from the source in the same direction as the sound waves at speed $u_o$, the relative velocity of the sound waves with respect to the receding observer is reduced to:
+                <div class="formula-box">
+                    $$v_{\text{rel}} = v - u_o$$
+                </div>
+            </li>
+            <li>
+                <strong>Apparent Frequency ($f'$):</strong> Using the wave equation $v_{\text{rel}} = f'\lambda$ (with unchanged wavelength $\lambda$):
+                <div class="formula-box">
+                    $$f' = \frac{v - u_o}{\lambda}$$
+                </div>
+                Substitute $\lambda = \frac{v}{f}$ into the expression:
+                <div class="formula-box">
+                    $$f' = \frac{v - u_o}{\left(\frac{v}{f}\right)} = \left(\frac{v - u_o}{v}\right)f$$
+                </div>
+            </li>
+        </ol>
+
+        <h4>Key Observations</h4>
+        <ul>
+            <li>Since $(v - u_o) &lt; v$, the ratio $\frac{v - u_o}{v} &lt; 1$, which means <strong>$f' &lt; f$</strong>.</li>
+            <li>The actual wavelength in air remains unchanged ($\lambda' = \lambda$), but fewer waves reach the observer each second, resulting in a <strong>lower pitch</strong>.</li>
+        </ul>
+
+        <div class="example-box">
+            <strong>Worked Example:</strong><br>
+            A stationary alarm bell rings at a frequency of $750\text{ Hz}$. A cyclist rides away from the bell at a speed of $15\text{ m/s}$. Calculate the apparent frequency heard by the cyclist if the speed of sound in air is $340\text{ m/s}$.<br><br>
+            <strong>Solution:</strong><br>
+            Given: $f = 750\text{ Hz}$, $u_o = 15\text{ m/s}$, $v = 340\text{ m/s}$
+            <div class="formula-box">
+                $$f' = \left(\frac{v - u_o}{v}\right)f = \left(\frac{340 - 15}{340}\right) \times 750 = \frac{325}{340} \times 750 \approx 716.9\text{ Hz}$$
+            </div>
+            The cyclist hears a lower apparent frequency of <strong>$716.9\text{ Hz}$</strong>.
+        </div>
+        <h4>Both Source and Observer Moving</h4>
+        <p>
+            When both the sound source and the observer move simultaneously, the apparent wavelength changes due to the motion of the source relative to the medium, and the relative wave speed past the observer changes due to the motion of the observer.
+        </p>
+
+        <h4>Key Quantities</h4>
+        <ul>
+            <li><strong>Actual frequency ($f$):</strong> True frequency of sound waves emitted by the source $S$.</li>
+            <li><strong>Apparent frequency ($f'$):</strong> Apparent frequency of sound waves heard by the observer $O$.</li>
+            <li><strong>Speed of sound ($v$):</strong> Velocity of sound waves in air.</li>
+            <li><strong>Speed of source ($u_s$):</strong> Velocity of the sound source $S$.</li>
+            <li><strong>Speed of observer ($u_o$):</strong> Velocity of the observer $O$.</li>
+        </ul>
+            <h4>1) Both Source and Observer Are Moving</h4>
+        <p>
+            Let a sound source $S$ emit waves of actual frequency $f$ in a medium where sound travels at speed $v$, while both $S$ and observer $O$ move along the same line.
+        </p>
+
+        <h4>Case A: Source and Observer Moving Towards Each Other</h4>
+        <ol>
+            <li>
+                <strong>Apparent Wavelength ($\lambda'$):</strong> Since the source moves towards the observer at speed $u_s$, the $f$ waves emitted in $1\text{ second}$ are compressed into a distance $(v - u_s)$:
+                <div class="formula-box">
+                    $$\lambda' = \frac{v - u_s}{f}$$
+                </div>
+            </li>
+            <li>
+                <strong>Relative Speed of Wave Towards Observer:</strong> Since the observer moves towards the approaching wavefronts at speed $u_o$, the waves approach the observer at relative speed $(v + u_o)$.
+            </li>
+            <li>
+                <strong>Proof for Apparent Frequency ($f'$):</strong> Using $v_{\text{rel}} = f'\lambda'$:
+                <div class="formula-box">
+                    $$f' = \frac{v + u_o}{\lambda'} = \frac{v + u_o}{\left(\frac{v - u_s}{f}\right)} = \left(\frac{v + u_o}{v - u_s}\right)f$$
+                </div>
+            </li>
+        </ol>
+
+        <h4>Case B: Source and Observer Moving Away from Each Other</h4>
+        <ol>
+            <li>
+                <strong>Apparent Wavelength ($\lambda'$):</strong> Since the source moves away from the observer at speed $u_s$, the $f$ waves emitted in $1\text{ second}$ are stretched over a distance $(v + u_s)$:
+                <div class="formula-box">
+                    $$\lambda' = \frac{v + u_s}{f}$$
+                </div>
+            </li>
+            <li>
+                <strong>Relative Speed of Wave Towards Observer:</strong> Since the observer moves away from the waves at speed $u_o$, the relative velocity of the sound waves with respect to the observer is $(v - u_o)$.
+            </li>
+            <li>
+                <strong>Proof for Apparent Frequency ($f'$):</strong> Using $v_{\text{rel}} = f'\lambda'$:
+                <div class="formula-box">
+                    $$f' = \frac{v - u_o}{\lambda'} = \frac{v - u_o}{\left(\frac{v + u_s}{f}\right)} = \left(\frac{v - u_o}{v + u_s}\right)f$$
+                </div>
+            </li>
+        </ol>
+
+        <h4>Case C: Moving in the Same Direction (Source Chasing Observer)</h4>
+        <p>
+            If both move in the same direction (from left to right) at speeds $u_s$ and $u_o$:
+        </p>
+        <ul>
+            <li>Source moves towards the observer's direction: apparent wavelength is $\lambda' = \frac{v - u_s}{f}$.</li>
+            <li>Observer moves away from the approaching wave: relative speed of wave towards observer is $(v - u_o)$.</li>
+            <li>Therefore, apparent frequency is:
+                <div class="formula-box">
+                    $$f' = \left(\frac{v - u_o}{v - u_s}\right)f$$
+                </div>
+            </li>
+        </ul>
+
+        <h4>Summary of Relative Motion Cases</h4>
+        <table class="matching-table">
+            <thead>
+                <tr>
+                    <th>Motion Configuration</th>
+                    <th>Apparent Frequency Formula ($f'$)</th>
+                    <th>Frequency Change</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Towards each other</td>
+                    <td>$$f' = \left(\frac{v + u_o}{v - u_s}\right)f$$</td>
+                    <td>Increases ($f' &gt; f$)</td>
+                </tr>
+                <tr>
+                    <td>Away from each other</td>
+                    <td>$$f' = \left(\frac{v - u_o}{v + u_s}\right)f$$</td>
+                    <td>Decreases ($f' &lt; f$)</td>
+                </tr>
+                <tr>
+                    <td>Same direction (source chasing observer)</td>
+                    <td>$$f' = \left(\frac{v - u_o}{v - u_s}\right)f$$</td>
+                    <td>$f' &gt; f$ if $u_s &gt; u_o$; $f' &lt; f$ if $u_o &gt; u_s$</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="example-box">
+            <strong>Worked Example:</strong><br>
+            A car sounding a horn of frequency $440\text{ Hz}$ moves at $20\text{ m/s}$ towards a cyclist riding at $10\text{ m/s}$ towards the car. Calculate the apparent frequency heard by the cyclist. Take the speed of sound in air as $340\text{ m/s}$.<br><br>
+            <strong>Solution:</strong><br>
+            Given: $f = 440\text{ Hz}$, $u_s = 20\text{ m/s}$, $u_o = 10\text{ m/s}$, $v = 340\text{ m/s}$ (moving towards each other)
+            <div class="formula-box">
+                $$f' = \left(\frac{v + u_o}{v - u_s}\right)f = \left(\frac{340 + 10}{340 - 20}\right) \times 440 = \frac{350}{320} \times 440 = 481.25\text{ Hz}$$
+            </div>
+            The cyclist hears an apparent frequency of <strong>$481.25\text{ Hz}$</strong>.
+        </div>
+        <h4>Source Moving at an Angle</h4>
+        <p>
+            When a sound source moves along a straight path at an angle to the line connecting the source and a stationary observer, only the component of the source's velocity along the line of sight shifts the apparent wavelength and frequency heard by the observer.
+        </p>
+
+        <h4>Symbols from Figure 7.57</h4>
+        <ul>
+            <li><strong>Actual frequency ($f$):</strong> True frequency of sound waves emitted by the moving source.</li>
+            <li><strong>Apparent frequency ($f'$):</strong> Apparent frequency of sound waves heard by the stationary observer at $O$.</li>
+            <li><strong>Speed of sound ($v$):</strong> Velocity of sound waves in air.</li>
+            <li><strong>Source speed ($u_s$):</strong> Speed of the source moving along path $AB$ (with velocity component $u_s \cos\theta$ along line $SO$, or $u_s \cos\alpha$ away from $O$ along line $PO$).</li>
+            <li><strong>Angles ($\theta$, $\alpha$):</strong> Angles made by the source path $AB$ with the line joining the source and observer $O$ (approaching at angle $\theta$ from $S$, passing $N$, and receding at angle $\alpha$ from $P$).</li>
+        </ul>
+            <h4>1) Source Moving at an Angle to the Line Joining the Source and Observer</h4>
+        <p>
+            Consider a sound source moving along a straight line $AB$ with speed $u_s$ while emitting sound waves of actual frequency $f$ in air where sound travels at speed $v$. A stationary observer is located at point $O$, with $ON$ perpendicular to $AB$.
+        </p>
+        <img src="Screenshot_20261216-154014.png" alt="Figure 7.57: Oblique Doppler effect" class="note-image">
+        <h4>Step-by-Step Proof of Apparent Frequency ($f'$)</h4>
+        <ol>
+            <li>
+                <strong>Approaching Phase (at position $S$, angle $\theta$ to line $SO$):</strong> The component of the source velocity directed along line $SO$ towards observer $O$ is $u_s \cos\theta$. In $1\text{ second}$, the $f$ emitted waves are compressed into a distance $(v - u_s \cos\theta)$, giving apparent wavelength:
+                <div class="formula-box">
+                    $$\lambda' = \frac{v - u_s \cos\theta}{f}$$
+                </div>
+                Since the observer at $O$ is stationary, the waves reach $O$ at speed $v$. Using $v = f'\lambda'$:
+                <div class="formula-box">
+                    $$f' = \frac{v}{\lambda'} = \left(\frac{v}{v - u_s \cos\theta}\right)f$$
+                </div>
+            </li>
+            <li>
+                <strong>Receding Phase (at position $P$, angle $\alpha$ to line $PO$):</strong> After passing the perpendicular point $N$, the component of source velocity along line $PO$ away from observer $O$ is $u_s \cos\alpha$. In $1\text{ second}$, the $f$ waves are stretched over a distance $(v + u_s \cos\alpha)$:
+                <div class="formula-box">
+                    $$\lambda' = \frac{v + u_s \cos\alpha}{f}$$
+                </div>
+                Therefore, the apparent frequency heard at $O$ is:
+                <div class="formula-box">
+                    $$f' = \left(\frac{v}{v + u_s \cos\alpha}\right)f$$
+                </div>
+            </li>
+            <li>
+                <strong>At the Perpendicular Point ($N$, angle $90^\circ$):</strong> Since $\cos 90^\circ = 0$, there is zero velocity component along line $NO$ at that instant, giving $f' = f$.
+            </li>
+        </ol>
+
+        <div class="example-box">
+            <strong>Worked Example:</strong><br>
+            A sound source of actual frequency $660\text{ Hz}$ moves at $25\text{ m/s}$ along a straight path approaching a stationary observer at an angle $\theta = 37^\circ$ ($\cos 37^\circ \approx 0.80$) to the line joining them. Calculate the apparent frequency heard by the observer if the speed of sound in air is $340\text{ m/s}$.<br><br>
+            <strong>Solution:</strong><br>
+            Given: $f = 660\text{ Hz}$, $u_s = 25\text{ m/s}$, $\cos\theta = 0.80$, $v = 340\text{ m/s}$
+            <div class="formula-box">
+                $$f' = \left(\frac{v}{v - u_s \cos\theta}\right)f = \left(\frac{340}{340 - 25 \times 0.80}\right) \times 660 = \frac{340}{320} \times 660 = 701.25\text{ Hz}$$
+            </div>
+            The stationary observer hears an apparent frequency of <strong>$701.25\text{ Hz}$</strong>.
+        </div>
+    <!-- SECTION 1: CONCEPT OF DOPPLER EFFECT FOR LIGHT -->
+    <h4>Doppler Effect for Light</h4>
+    <p>
+        The <strong>Doppler effect for light</strong> is the apparent change in the frequency (and wavelength) of light waves emitted by a luminous source due to the relative motion between the source and the observer. Unlike sound waves, light waves do not require a material medium to propagate; therefore, the shift depends solely on the relative velocity $v$ between the source and the observer along the line of sight.
+    </p>
+    <div class="law-quote">
+        When a light source moves away from an observer, the light shifts toward longer wavelengths (red shift). When it moves toward the observer, the light shifts toward shorter wavelengths (blue shift).
+    </div>
+
+    <img src="doppler_light_redshift_blueshift.png" alt="Diagram showing red shift when a star moves away from Earth and blue shift when moving towards Earth" class="note-image">
+
+    <h4>Determining Apparent Wavelength</h4>
+    <p>
+        Consider an observer on Earth in line with a star's motion. Let $\lambda_0$ be the true (rest) wavelength of light emitted by the star, $\lambda'$ be the apparent (observed) wavelength, $c$ be the speed of light in a vacuum ($3.0 \times 10^8\text{ m/s}$), and $v$ be the relative velocity of the star along the line of sight.
+    </p>
+
+    <p><strong>Case A: Star Moving Away from the Earth (Red Shift)</strong></p>
+    <p>
+        As the star recedes from the Earth with velocity $v$, the wave crests are stretched out, increasing the apparent wavelength ($\lambda' &gt; \lambda_0$) and decreasing the apparent frequency.
+    </p>
+    <div class="formula-box">
+        $$\lambda' = \lambda_0 \sqrt{\frac{1 + \frac{v}{c}}{1 - \frac{v}{c}}}$$
+    </div>
+    <p>
+        For non-relativistic speeds where $v \ll c$, this simplifies to the classical approximation:
+    </p>
+    <div class="formula-box">
+        $$\lambda' = \lambda_0 \left(1 + \frac{v}{c}\right) \quad \text{or} \quad \Delta\lambda = \lambda' - \lambda_0 = \frac{v}{c}\lambda_0$$
+    </div>
+
+    <p><strong>Case B: Star Moving Towards the Earth (Blue Shift)</strong></p>
+    <p>
+        As the star approaches the Earth with velocity $v$, the wave crests are compressed together, decreasing the apparent wavelength ($\lambda' &lt; \lambda_0$) and increasing the apparent frequency.
+    </p>
+    <div class="formula-box">
+        $$\lambda' = \lambda_0 \sqrt{\frac{1 - \frac{v}{c}}{1 + \frac{v}{c}}}$$
+    </div>
+    <p>
+        For non-relativistic speeds where $v \ll c$, this simplifies to:
+    </p>
+    <div class="formula-box">
+        $$\lambda' = \lambda_0 \left(1 - \frac{v}{c}\right) \quad \text{or} \quad \Delta\lambda = \lambda_0 - \lambda' = \frac{v}{c}\lambda_0$$
+    </div>
+
+    <table class="matching-table">
+        <thead>
+            <tr>
+                <th>Motion of Star Relative to Earth</th>
+                <th>Wavelength Change</th>
+                <th>Frequency Change</th>
+                <th>Name of Shift</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Moving away from Earth ($+v$)</td>
+                <td>Increases ($\lambda' &gt; \lambda_0$)</td>
+                <td>Decreases ($f' &lt; f_0$)</td>
+                <td>Red shift</td>
+            </tr>
+            <tr>
+                <td>Moving towards Earth ($-v$)</td>
+                <td>Decreases ($\lambda' &lt; \lambda_0$)</td>
+                <td>Increases ($f' &gt; f_0$)</td>
+                <td>Blue shift</td>
+            </tr>
+        </tbody>
+    </table>
+    <!-- SECTION 2: APPLICATIONS OF DOPPLER EFFECT -->
+        <h4>Applications of the Doppler Effect</h4>
+    <h4>(i) Determining Location and Velocity of Distant Moving Objects (RADAR)</h4>
+    <p>
+        <strong>Range (Location):</strong> A radar pulse travels from the transmitter to the target and reflects back over a total round-trip time $t$.
+    </p>
+    <div class="example-box">
+        $$2d = ct \implies d = \frac{ct}{2}$$
+    </div>
+    <p>
+        <strong>Radial Velocity (Two-Way Shift):</strong> For a target approaching at speed $v \ll c$, the Doppler shift occurs twice—first as the moving target intercepts the wave, and again as it re-radiates the echo back to the stationary receiver:
+    </p>
+    <div class="example-box">
+        $$f_{\text{target}} = f_0\left(1 + \frac{v}{c}\right), \qquad f_{\text{echo}} = f_{\text{target}}\left(1 + \frac{v}{c}\right) = f_0\left(1 + \frac{v}{c}\right)^2$$
+        $$\text{Expanding for } \frac{v}{c} \ll 1: \quad f_{\text{echo}} \approx f_0\left(1 + \frac{2v}{c}\right)$$
+        $$\Delta f = f_{\text{echo}} - f_0 = \frac{2v}{c}f_0 \implies v = \frac{c\,\Delta f}{2f_0}$$
+    </div>
+
+    <h4>(ii) Calculating the Speed of Moving Cars (Police Speed Guns)</h4>
+    <p>
+        If the radar gun is angled at $\theta$ relative to the vehicle's velocity vector $\mathbf{v}$, only the radial (line-of-sight) component $v_{\text{los}} = v\cos\theta$ produces a Doppler shift. Substituting $v \to v\cos\theta$ into the two-way radar result gives:
+    </p>
+    <div class="example-box">
+        $$\Delta f = \frac{2(v\cos\theta)}{c}f_0$$
+        $$v = \frac{c\,\Delta f}{2f_0\cos\theta}$$
+    </div>
+
+    <h4>(iii) Measuring Blood Flow Rate and Direction (Doppler Ultrasound)</h4>
+    <p>
+        The derivation mirrors angled radar, except the propagation speed in vacuum $c$ is replaced by the speed of ultrasound in soft tissue $v_s \approx 1540\text{ m/s}$. Red blood cells act as moving scatterers at angle $\theta$ to the probe axis:
+    </p>
+    <div class="example-box">
+        $$\Delta f = \frac{2v\cos\theta}{v_s}f_0 \implies v = \frac{v_s\,\Delta f}{2f_0\cos\theta}$$
+    </div>
+    <p>
+        Sign convention: $\Delta f &gt; 0$ indicates flow toward the transducer; $\Delta f &lt; 0$ indicates flow away from the transducer.
+    </p>
+
+    <img src="doppler_ultrasound_bloodflow.png" alt="Diagram illustrating ultrasound transducer measuring red blood cell velocity and direction" class="note-image">
+
+    <h4>(iv) Speed of Distant Stars and Extrasolar Planets</h4>
+    <p>
+        For non-relativistic radial motion ($v \ll c$), the observed wavelength $\lambda'$ shifts from the rest wavelength $\lambda_0$ by $\Delta\lambda$:
+    </p>
+    <div class="example-box">
+        $$\lambda' = \lambda_0\left(1 \pm \frac{v}{c}\right) \implies \lambda' - \lambda_0 = \pm\frac{v}{c}\lambda_0$$
+        $$|\Delta\lambda| = \frac{v}{c}\lambda_0 \implies v = c\frac{|\Delta\lambda|}{\lambda_0}$$
+    </div>
+    <p>
+        For an exoplanet host star, the periodic oscillation of $|\Delta\lambda|$ gives the amplitude of the star's reflex radial velocity $K$, which constrains the planet's orbital speed and minimum mass.
+    </p>
+
+    <h4>(v) Measuring the Speed of Rotation of the Sun</h4>
+    <p>
+        At the solar equator, one limb recedes ($+$ sign) and the opposite limb approaches ($-$ sign) with equal tangential speed $v$:
+    </p>
+    <div class="example-box">
+        $$\lambda_{\text{red}} = \lambda_0 + \frac{v}{c}\lambda_0, \qquad \lambda_{\text{blue}} = \lambda_0 - \frac{v}{c}\lambda_0$$
+        $$\text{Subtracting: } \quad \lambda_{\text{red}} - \lambda_{\text{blue}} = \frac{2v}{c}\lambda_0$$
+        $$v = \frac{c(\lambda_{\text{red}} - \lambda_{\text{blue}})}{2\lambda_0}$$
+    </div>
+
+    <h4>(vi) Measuring Plasma Temperature (Doppler Broadening)</h4>
+    <p>
+        In thermal equilibrium at temperature $T$, the one-dimensional velocity component $v_x$ along the line of sight follows the Maxwell–Boltzmann distribution:
+    </p>
+    <div class="example-box">
+        $$P(v_x) \propto \exp\!\left(-\frac{m v_x^2}{2k_B T}\right), \qquad \text{with } v_x = c\frac{\lambda - \lambda_0}{\lambda_0}$$
+        $$I(\lambda) \propto \exp\!\left(-\frac{m c^2 (\lambda - \lambda_0)^2}{2 k_B T \lambda_0^2}\right)$$
+    </div>
+    <p>
+        At half-maximum intensity, let $\lambda - \lambda_0 = \frac{1}{2}\Delta\lambda_{\text{FWHM}}$ so that $I(\lambda) / I(\lambda_0) = \frac{1}{2}$:
+    </p>
+    <div class="example-box">
+        $$\exp\!\left(-\frac{m c^2 (\Delta\lambda_{\text{FWHM}})^2}{8 k_B T \lambda_0^2}\right) = \frac{1}{2} \implies \frac{m c^2 (\Delta\lambda_{\text{FWHM}})^2}{8 k_B T \lambda_0^2} = \ln 2$$
+        $$\Delta\lambda_{\text{FWHM}} = \lambda_0\sqrt{\frac{8 k_B T \ln 2}{m c^2}}, \qquad T = \frac{m c^2}{8 k_B \ln 2}\left(\frac{\Delta\lambda_{\text{FWHM}}}{\lambda_0}\right)^2$$
+    </div>
+    <!-- SECTION 3: NECTA-STYLE EXAMINATION PROBLEMS -->
+        <h4>NECTA-Style Examination Problems</h4>
+    <div class="example-box">
+        <p><strong>Problem 1:</strong></p>
+        <p>
+            (a) Distinguish between <em>red shift</em> and <em>blue shift</em> as applied to the Doppler effect for light.<br>
+            (b) A hydrogen spectral line emitted by a distant galaxy has a wavelength of $689\text{ nm}$ when observed on Earth. If the same line measured in a stationary laboratory has a wavelength of $656\text{ nm}$, determine:
+        </p>
+        <ol type="i">
+            <li>Whether the galaxy is moving towards or away from the Earth.</li>
+            <li>The speed of the galaxy relative to the Earth (take $c = 3.0 \times 10^8\text{ m/s}$).</li>
+        </ol>
+        <p><strong>Solution:</strong></p>
+        <p>
+            (a) Red shift occurs when a light source moves away from the observer, shifting observed light to longer wavelengths. Blue shift occurs when a light source moves toward the observer, shifting observed light to shorter wavelengths.
+        </p>
+        <p>
+            (b)(i) Since $\lambda' (689\text{ nm}) &gt; \lambda_0 (656\text{ nm})$, the wavelength has increased (red shift). Therefore, the galaxy is <strong>moving away from the Earth</strong>.
+        </p>
+        <p>
+            (b)(ii) Change in wavelength: $\Delta\lambda = 689 - 656 = 33\text{ nm}$.
+        </p>
+        <div class="formula-box">
+            $$v = c\frac{\Delta\lambda}{\lambda_0} = (3.0 \times 10^8) \times \frac{33}{656} \approx 1.51 \times 10^7\text{ m/s}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <p><strong>Problem 2:</strong></p>
+        <p>
+            A police radar speed gun operates at a frequency of $10.5\text{ GHz}$ and is pointed directly at an approaching vehicle ($\theta = 0^\circ$). The frequency shift observed in the reflected wave is $2.1\text{ kHz}$.
+        </p>
+        <ol type="a">
+            <li>Calculate the speed of the vehicle in $\text{m/s}$ and $\text{km/h}$.</li>
+            <li>Explain why the factor of $2$ appears in the radar Doppler shift equation.</li>
+        </ol>
+        <p><strong>Solution:</strong></p>
+        <p>
+            (a) Given $f_0 = 10.5 \times 10^9\text{ Hz}$, $\Delta f = 2.1 \times 10^3\text{ Hz}$, $c = 3.0 \times 10^8\text{ m/s}$:
+        </p>
+        <div class="formula-box">
+            $$v = \frac{c\,\Delta f}{2f_0} = \frac{(3.0 \times 10^8)(2.1 \times 10^3)}{2(10.5 \times 10^9)} = \frac{6.3 \times 10^{11}}{2.1 \times 10^{10}} = 30\text{ m/s}$$
+        </div>
+        <p>
+            In $\text{km/h}$: $v = 30 \times 3.6 = 108\text{ km/h}$.
+        </p>
+        <p>
+            (b) The factor of $2$ accounts for two Doppler shifts: the first when the moving car acts as an observer receiving the wave, and the second when the car acts as a moving source reflecting the wave back to the radar gun.
+        </p>
+    </div>
+
+    <div class="example-box">
+        <p><strong>Problem 3:</strong></p>
+        <p>
+            An ultrasound Doppler probe emitting waves of frequency $4.0\text{ MHz}$ is held at an angle of $60^\circ$ to the direction of blood flow in a patient's artery. Given that the speed of sound in soft tissue is $1540\text{ m/s}$ and the measured frequency shift is $+1.3\text{ kHz}$, determine:
+        </p>
+        <ol type="a">
+            <li>The direction of blood flow relative to the probe.</li>
+            <li>The speed of blood flow in the artery.</li>
+        </ol>
+        <p><strong>Solution:</strong></p>
+        <p>
+            (a) Because the frequency shift is positive ($+1.3\text{ kHz}$), the blood is flowing <strong>towards the ultrasound probe</strong>.
+        </p>
+        <p>
+            (b) Given $f_0 = 4.0 \times 10^6\text{ Hz}$, $\Delta f = 1.3 \times 10^3\text{ Hz}$, $v_s = 1540\text{ m/s}$, $\cos 60^\circ = 0.5$:
+        </p>
+        <div class="formula-box">
+            $$v = \frac{v_s\,\Delta f}{2f_0 \cos\theta} = \frac{1540 \times 1.3 \times 10^3}{2 \times 4.0 \times 10^6 \times 0.5} = \frac{2.002 \times 10^6}{4.0 \times 10^6} \approx 0.50\text{ m/s}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <p><strong>Problem 4:</strong></p>
+        <p>
+            (a) Explain how the Doppler effect is used to measure the rotational speed of the Sun.<br>
+            (b) A spectral line of rest wavelength $\lambda_0 = 589.0\text{ nm}$ is observed from the opposite equatorial limbs of the Sun. The difference in wavelength between the red-shifted limb and the blue-shifted limb is $0.00785\text{ nm}$. Calculate the equatorial rotational speed of the Sun.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <p>
+            (a) As the Sun rotates, one equatorial edge moves toward the Earth (producing a blue shift) while the opposite edge moves away (producing a red shift). Measuring the total wavelength separation $\lambda_{\text{red}} - \lambda_{\text{blue}}$ between the two limbs allows the linear rotational speed to be computed.
+        </p>
+        <p>
+            (b) Given $\lambda_{\text{red}} - \lambda_{\text{blue}} = 0.00785\text{ nm}$, $\lambda_0 = 589.0\text{ nm}$, $c = 3.0 \times 10^8\text{ m/s}$:
+        </p>
+        <div class="formula-box">
+            $$v = \frac{c(\lambda_{\text{red}} - \lambda_{\text{blue}})}{2\lambda_0} = \frac{(3.0 \times 10^8)(0.00785)}{2(589.0)} \approx 2.0 \times 10^3\text{ m/s}\; (2.0\text{ km/s})$$
+        </div>
+    </div>
+
+    
+    
+    
+    
 
 
 
