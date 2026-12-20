@@ -5939,6 +5939,106 @@
     <p>
         As the star recedes from the Earth with velocity $v$, the wave crests are stretched out, increasing the apparent wavelength ($\lambda' &gt; \lambda_0$) and decreasing the apparent frequency.
     </p>
+        <h4>Relativistic Redshift and Blueshift</h4>
+    <p>Let combine the classical motion of wave crests with <strong>Einstein&rsquo;s Special Theory of Relativity</strong> (specifically, <strong>time dilation</strong>).</p>
+    <h4>Key Definitions</h4>
+    <ul>
+        <li>$\lambda_0$: True (rest) wavelength emitted by the star.</li>
+        <li>$T_0$: True (proper) period between two successive wave crests in the star&rsquo;s own frame of reference.</li>
+        <li>$\lambda'$: Apparent (observed) wavelength measured on Earth.</li>
+        <li>$T'$: Apparent (observed) period between the arrival of two successive wave crests on Earth.</li>
+        <li>$c$: Speed of light in a vacuum ($3.0 \times 10^8\text{ m/s}$), where $c = \frac{\lambda_0}{T_0} = \frac{\lambda'}{T'}$.</li>
+        <li>$v$: Relative velocity of the star along the line of sight.</li>
+    </ul>
+
+        <h4>Case A: Star Moving Away from the Earth (Redshift)</h4>
+
+    <p>As the star recedes from the Earth with velocity $v$, the wave crests are stretched out, increasing the apparent wavelength ($\lambda' &gt; \lambda_0$) and decreasing the apparent frequency.</p>
+
+    <h4>Step 1: Apply Time Dilation</h4>
+    <p>Because the star is moving relative to Earth at speed $v$, the time interval $T$ between the emission of two successive wave crests&mdash;as measured by an observer on Earth&mdash;is <strong>time-dilated</strong>:</p>
+    <div class="formula-box">
+        $$T = \gamma T_0 = \frac{T_0}{\sqrt{1 - \frac{v^2}{c^2}}}$$
+    </div>
+
+    <h4>Step 2: Account for the Extra Distance Traveled by the Star</h4>
+    <p>During the time $T$ between emitting the first crest and the second crest, the star moves a distance $vT$ <strong>away</strong> from Earth. Therefore, the second crest must travel an extra distance of $vT$ to reach Earth. The extra time it takes light (moving at speed $c$) to cover this distance is $\frac{vT}{c}$.</p>
+    <p>So, the total observed period $T'$ between the arrival of the two crests on Earth is:</p>
+    <div class="formula-box">
+        $$T' = T + \frac{vT}{c} = T\left(1 + \frac{v}{c}\right)$$
+    </div>
+
+    <h4>Step 3: Substitute $T$ into the Equation for $T'$</h4>
+    <p>Replace $T$ with the time-dilated expression from Step 1:</p>
+    <div class="formula-box">
+        $$T' = \frac{T_0}{\sqrt{1 - \frac{v^2}{c^2}}}\left(1 + \frac{v}{c}\right)$$
+    </div>
+
+    <h4>Step 4: Simplify Algebraically</h4>
+    <p>Factor the denominator using the difference of two squares, $1 - \frac{v^2}{c^2} = \left(1 - \frac{v}{c}\right)\left(1 + \frac{v}{c}\right)$, and write $\left(1 + \frac{v}{c}\right)$ as $\sqrt{\left(1 + \frac{v}{c}\right)^2}$:</p>
+    <div class="formula-box">
+        $$T' = T_0 \sqrt{\frac{\left(1 + \frac{v}{c}\right)^2}{\left(1 - \frac{v}{c}\right)\left(1 + \frac{v}{c}\right)}} = T_0 \sqrt{\frac{1 + \frac{v}{c}}{1 - \frac{v}{c}}}$$
+    </div>
+
+    <h4>Step 5: Convert Period to Wavelength</h4>
+    <p>Since light always travels at speed $c$ in a vacuum, $\lambda = cT$. Multiply both sides by $c$ (so $cT' = \lambda'$ and $cT_0 = \lambda_0$):</p>
+    <div class="formula-box">
+        $$\lambda' = \lambda_0 \sqrt{\frac{1 + \frac{v}{c}}{1 - \frac{v}{c}}}$$
+    </div>
+
+    <h4>Step 6: Non-Relativistic Approximation ($v \ll c$)</h4>
+    <p>When $v$ is much smaller than $c$, let $\beta = \frac{v}{c} \ll 1$. Rewrite the equation as:</p>
+    <div class="formula-box">
+        $$\lambda' = \lambda_0 (1 + \beta)^{1/2} (1 - \beta)^{-1/2}$$
+    </div>
+    <p>Applying the binomial expansion $(1 + x)^n \approx 1 + nx$ and keeping only first-order terms:</p>
+    <ul>
+        <li>$(1 + \beta)^{1/2} \approx 1 + \frac{1}{2}\beta$</li>
+        <li>$(1 - \beta)^{-1/2} \approx 1 + \frac{1}{2}\beta$</li>
+    </ul>
+    <p>Multiplying them together and dropping the negligible $\beta^2$ term gives:</p>
+    <div class="formula-box">
+        $$\lambda' \approx \lambda_0 \left(1 + \frac{1}{2}\beta\right)\left(1 + \frac{1}{2}\beta\right) \approx \lambda_0 \left(1 + \beta\right)$$
+    </div>
+    <p>Substituting $\beta = \frac{v}{c}$:</p>
+    <div class="formula-box">
+        $$\lambda' = \lambda_0 \left(1 + \frac{v}{c}\right) \quad \text{or} \quad \Delta\lambda = \lambda' - \lambda_0 = \frac{v}{c}\lambda_0$$
+    </div>
+        <h4>Case B: Star Moving Towards the Earth (Blueshift)</h4>
+    <p>As the star approaches the Earth with velocity $v$, the wave crests are compressed together, decreasing the apparent wavelength ($\lambda' &lt; \lambda_0$) and increasing the apparent frequency.</p>
+    <ol>
+        <li><strong>Time Dilation:</strong> Still applies identically since it depends on $v^2$:
+            <div class="formula-box">
+                $$T = \frac{T_0}{\sqrt{1 - \frac{v^2}{c^2}}}$$
+            </div>
+        </li>
+        <li><strong>Shorter Travel Distance:</strong> During time $T$, the star moves a distance $vT$ closer to Earth, so the second crest arrives earlier by $\frac{vT}{c}$:
+            <div class="formula-box">
+                $$T' = T - \frac{vT}{c} = T\left(1 - \frac{v}{c}\right)$$
+            </div>
+        </li>
+        <li><strong>Substitute and Simplify:</strong>
+            <div class="formula-box">
+                $$T' = \frac{T_0\left(1 - \frac{v}{c}\right)}{\sqrt{\left(1 - \frac{v}{c}\right)\left(1 + \frac{v}{c}\right)}} = T_0 \sqrt{\frac{1 - \frac{v}{c}}{1 + \frac{v}{c}}}$$
+            </div>
+        </li>
+        <li><strong>Convert Period to Wavelength</strong> ($\lambda = cT$):
+            <div class="formula-box">
+                $$\lambda' = \lambda_0 \sqrt{\frac{1 - \frac{v}{c}}{1 + \frac{v}{c}}}$$
+            </div>
+        </li>
+        <li><strong>Non-Relativistic Approximation ($v \ll c$):</strong> Using the same binomial expansion with $\beta = \frac{v}{c}$:
+            <div class="formula-box">
+                $$\lambda' = \lambda_0(1 - \beta)^{1/2}(1 + \beta)^{-1/2} \approx \lambda_0\left(1 - \frac{1}{2}\beta\right)\left(1 - \frac{1}{2}\beta\right) \approx \lambda_0(1 - \beta)$$
+            </div>
+            <div class="formula-box">
+                $$\lambda' = \lambda_0\left(1 - \frac{v}{c}\right) \quad \text{or} \quad \Delta\lambda = \lambda_0 - \lambda' = \frac{v}{c}\lambda_0$$
+            </div>
+        </li>
+    </ol>
+    <div class="example-box">
+        <p><strong>Shortcut Tip:</strong> You can also obtain the Case B (Blueshift) formula directly from Case A (Redshift) by replacing $v$ with $-v$.</p>
+    </div>
     <div class="formula-box">
         $$\lambda' = \lambda_0 \sqrt{\frac{1 + \frac{v}{c}}{1 - \frac{v}{c}}}$$
     </div>
@@ -5962,6 +6062,114 @@
     <div class="formula-box">
         $$\lambda' = \lambda_0 \left(1 - \frac{v}{c}\right) \quad \text{or} \quad \Delta\lambda = \lambda_0 - \lambda' = \frac{v}{c}\lambda_0$$
     </div>
+
+    <div class="section-header">
+        <h3>Case C: Source and Observer Chasing Each Other (Apparent Wavelength)</h3>
+    </div>
+
+    <p>When both the source and the observer move in the same direction along the line of sight with speeds $u_s$ and $u_o$ relative to a stationary frame, the apparent wavelength $\lambda'$ is found using their relativistic relative velocity $v_{\text{rel}}$.</p>
+
+    <h4>Step 1: Signed Relative Velocity</h4>
+    <p>Using the observer-to-source axis as positive for separation, Einstein&rsquo;s velocity addition formula gives:</p>
+    <div class="formula-box">
+        $$v_{\text{rel}} = \frac{u_s - u_o}{1 - \frac{u_s u_o}{c^2}}$$
+    </div>
+
+    <h4>Step 2: Apparent Wavelength ($\lambda'$) Formula</h4>
+    <p>Substitute $v_{\text{rel}}$ directly into the relativistic Doppler wavelength equation:</p>
+    <div class="formula-box">
+        $$\lambda' = \lambda_0 \sqrt{\frac{1 + \frac{v_{\text{rel}}}{c}}{1 - \frac{v_{\text{rel}}}{c}}}$$
+    </div>
+
+    <h4>Step 3: Explicit Forms for Chasing</h4>
+    <ul>
+        <li><strong>Gap increasing (leading object faster, $v_{\text{rel}} &gt; 0$ &mdash; Redshift):</strong>
+            <div class="formula-box">
+                $$\lambda' = \lambda_0 \sqrt{\frac{1 + \frac{1}{c}\left(\frac{u_s - u_o}{1 - \frac{u_s u_o}{c^2}}\right)}{1 - \frac{1}{c}\left(\frac{u_s - u_o}{1 - \frac{u_s u_o}{c^2}}\right)}}$$
+            </div>
+        </li>
+        <li><strong>Gap decreasing (chaser faster, $v_{\text{rel}} &lt; 0$ &mdash; Blueshift):</strong>
+            <div class="formula-box">
+                $$\lambda' = \lambda_0 \sqrt{\frac{1 - \frac{|v_{\text{rel}}|}{c}}{1 + \frac{|v_{\text{rel}}|}{c}}}$$
+            </div>
+        </li>
+        <li><strong>Non-relativistic limit ($u_s, u_o \ll c$):</strong>
+            <div class="formula-box">
+                $$\lambda' \approx \lambda_0 \left(1 + \frac{u_s - u_o}{c}\right)$$
+            </div>
+        </li>
+    </ul>
+<div class="notes-container">
+    <div class="section-header">
+        <h3>Comparison: Classical Sound vs. Relativistic Light (Including Chasing)</h3>
+    </div>
+
+    <p>The handwritten formula $f_o = \left(\frac{v \pm v_o}{v \mp v_s}\right) f_s$ (or $f' = \left(\frac{v \pm v_o}{v \mp v_s}\right) f$) applies to <strong>classical sound waves</strong> in a medium[span_0](start_span)[span_0](end_span), not directly as an exact formula for <strong>relativistic light</strong>.</p>
+
+    <table class="matching-table">
+        <tr>
+            <th>Feature</th>
+            <th>Sound (Classical Doppler Effect)</th>
+            <th>Light (Relativistic Doppler Effect)</th>
+        </tr>
+        <tr>
+            <td><strong>Medium</strong></td>
+            <td>Requires a medium (e.g., air); wave speed $v$ is relative to that medium.</td>
+            <td>Requires no medium; speed $c$ is constant in all inertial frames.</td>
+        </tr>
+        <tr>
+            <td><strong>General Formula</strong></td>
+            <td>$$f' = \left(\frac{v \pm v_o}{v \mp v_s}\right) f_0$$</td>
+            <td>$$\lambda' = \lambda_0 \sqrt{\frac{1 + \frac{v_{\text{rel}}}{c}}{1 - \frac{v_{\text{rel}}}{c}}}, \quad f' = f_0 \sqrt{\frac{1 - \beta}{1 + \beta}}$$</td>
+        </tr>
+        <tr>
+            <td><strong>Chasing Case ($u_s, u_o$ same direction)</strong></td>
+            <td>Depends separately on $v_o$ and $v_s$ relative to the medium (asymmetry between source chasing and observer chasing).</td>
+            <td>Depends only on relativistic relative velocity $v_{\text{rel}} = \frac{u_s - u_o}{1 - \frac{u_s u_o}{c^2}}$ and whether the gap grows or shrinks.</td>
+        </tr>
+        <tr>
+            <td><strong>Time Dilation</strong></td>
+            <td>Ignored ($\gamma \approx 1$).</td>
+            <td>Included via $\gamma = \left(1 - \frac{v^2}{c^2}\right)^{-1/2}$.</td>
+        </tr>
+        <tr>
+            <td><strong>Low-Speed Limit</strong></td>
+            <td>Exact classical form for $v_o, v_s \ll v$.</td>
+            <td>$\lambda' \approx \lambda_0\left(1 \pm \frac{v_{\text{rel}}}{c}\right)$, $f' \approx f_0\left(1 \mp \frac{v_{\text{rel}}}{c}\right)$.</td>
+        </tr>
+    </table>
+
+    <div class="example-box">
+        <p><strong>Sign Convention Reminder (Sound):</strong> Using the source-to-observer direction as reference, take $+v_o$ when the observer moves toward the source ($-v_o$ if away) and $-v_s$ when the source moves toward the observer ($+v_s$ if away).</p>
+    </div>
+
+    <table class="matching-table">
+        <tr>
+            <th>Condition (Same Direction)</th>
+            <th>Effect</th>
+            <th>Observed Wavelength ($\lambda'$)</th>
+        </tr>
+        <tr>
+            <td>Gap is <strong>increasing</strong> (leading object is faster)</td>
+            <td><strong>Redshift</strong> ($\lambda' &gt; \lambda_0$)</td>
+            <td>$$\lambda' = \lambda_0 \sqrt{\frac{1 + \frac{v_{\text{rel}}}{c}}{1 - \frac{v_{\text{rel}}}{c}}}$$</td>
+        </tr>
+        <tr>
+            <td>Gap is <strong>decreasing</strong> (chaser is faster)</td>
+            <td><strong>Blueshift</strong> ($\lambda' &lt; \lambda_0$)</td>
+            <td>$$\lambda' = \lambda_0 \sqrt{\frac{1 - \frac{v_{\text{rel}}}{c}}{1 + \frac{v_{\text{rel}}}{c}}}$$</td>
+        </tr>
+        <tr>
+            <td>Same speed ($u_s = u_o$)</td>
+            <td><strong>No Shift</strong> ($v_{\text{rel}} = 0$)</td>
+            <td>$$\lambda' = \lambda_0$$</td>
+        </tr>
+    </table>
+
+    <div class="example-box">
+        <p><strong>Key Note:</strong> Unlike sound waves in air, light has <em>no medium</em>. Therefore, it does not matter whether the source is chasing the observer or the observer is chasing the source&mdash;only their relative speed $v_{\text{rel}}$ and whether they are getting closer or farther apart determine the shift.</p>
+    </div>
+
 
     <table class="matching-table">
         <thead>
@@ -6048,22 +6256,74 @@
         $$\text{Subtracting: } \quad \lambda_{\text{red}} - \lambda_{\text{blue}} = \frac{2v}{c}\lambda_0$$
         $$v = \frac{c(\lambda_{\text{red}} - \lambda_{\text{blue}})}{2\lambda_0}$$
     </div>
+<div class="notes-container">
+    <div class="topic-header">
+        <h2>DOPPLER BROADENING</h2>
+        <h3>Measuring Plasma Temperature Step-by-Step</h3>
+    </div>
 
-    <h4>(vi) Measuring Plasma Temperature (Doppler Broadening)</h4>
-    <p>
-        In thermal equilibrium at temperature $T$, the one-dimensional velocity component $v_x$ along the line of sight follows the Maxwell–Boltzmann distribution:
-    </p>
-    <div class="example-box">
-        $$P(v_x) \propto \exp\!\left(-\frac{m v_x^2}{2k_B T}\right), \qquad \text{with } v_x = c\frac{\lambda - \lambda_0}{\lambda_0}$$
-        $$I(\lambda) \propto \exp\!\left(-\frac{m c^2 (\lambda - \lambda_0)^2}{2 k_B T \lambda_0^2}\right)$$
+    <img src="doppler_broadening_plasma.png" alt="Gaussian broadened spectral line profile used to measure plasma temperature" class="note-image">
+
+    <p>In a hot plasma, atoms or ions move in random directions. Particles moving toward the detector shift light to shorter wavelengths (blueshift), while particles moving away shift light to longer wavelengths (redshift). This thermal spread broadens a sharp rest line $\lambda_0$ into an intensity profile $I(\lambda)$.</p>
+
+    <div class="section-header">
+        <h3>Step-by-Step Derivation</h3>
     </div>
-    <p>
-        At half-maximum intensity, let $\lambda - \lambda_0 = \frac{1}{2}\Delta\lambda_{\text{FWHM}}$ so that $I(\lambda) / I(\lambda_0) = \frac{1}{2}$:
-    </p>
-    <div class="example-box">
-        $$\exp\!\left(-\frac{m c^2 (\Delta\lambda_{\text{FWHM}})^2}{8 k_B T \lambda_0^2}\right) = \frac{1}{2} \implies \frac{m c^2 (\Delta\lambda_{\text{FWHM}})^2}{8 k_B T \lambda_0^2} = \ln 2$$
-        $$\Delta\lambda_{\text{FWHM}} = \lambda_0\sqrt{\frac{8 k_B T \ln 2}{m c^2}}, \qquad T = \frac{m c^2}{8 k_B \ln 2}\left(\frac{\Delta\lambda_{\text{FWHM}}}{\lambda_0}\right)^2$$
+
+    <h4>Step 1: Velocity Distribution Along the Line of Sight</h4>
+    <p>In thermal equilibrium at temperature $T$, the one-dimensional Maxwell&ndash;Boltzmann distribution for the line-of-sight velocity component $v_x$ of a particle of mass $m$ is:</p>
+    <div class="formula-box">
+        $$P(v_x) \propto \exp\left(-\frac{m v_x^2}{2 k_B T}\right)$$
     </div>
+
+    <h4>Step 2: Relate Velocity to Wavelength Shift</h4>
+    <p>Using the non-relativistic Doppler relation $\Delta\lambda = \lambda - \lambda_0 \approx \frac{v_x}{c}\lambda_0$, solve for $v_x$:</p>
+    <div class="formula-box">
+        $$v_x = c\frac{\lambda - \lambda_0}{\lambda_0}$$
+    </div>
+
+    <h4>Step 3: Convert to Spectral Intensity $I(\lambda)$</h4>
+    <p>Since the intensity at wavelength $\lambda$ is proportional to the fraction of particles with that line-of-sight velocity, square $v_x$ and substitute into $P(v_x)$:</p>
+    <div class="formula-box">
+        $$I(\lambda) \propto \exp\left(-\frac{m c^2 (\lambda - \lambda_0)^2}{2 k_B T \lambda_0^2}\right)$$
+    </div>
+    <p>At the line center ($\lambda = \lambda_0$), the intensity equals the peak value $I(\lambda_0)$, so the normalized profile is:</p>
+    <div class="formula-box">
+        $$\frac{I(\lambda)}{I(\lambda_0)} = \exp\left(-\frac{m c^2 (\lambda - \lambda_0)^2}{2 k_B T \lambda_0^2}\right)$$
+    </div>
+
+    <h4>Step 4: Apply Full Width at Half Maximum (FWHM)</h4>
+    <p>By symmetry, moving from the line center to half-maximum intensity corresponds to $\lambda - \lambda_0 = \frac{1}{2}\Delta\lambda_{\text{FWHM}}$, so $(\lambda - \lambda_0)^2 = \frac{(\Delta\lambda_{\text{FWHM}})^2}{4}$. Setting $\frac{I(\lambda)}{I(\lambda_0)} = \frac{1}{2}$ gives:</p>
+    <div class="formula-box">
+        $$\exp\left(-\frac{m c^2 (\Delta\lambda_{\text{FWHM}})^2}{8 k_B T \lambda_0^2}\right) = \frac{1}{2}$$
+    </div>
+
+    <h4>Step 5: Take the Natural Logarithm</h4>
+    <p>Apply $\ln$ to both sides to isolate the exponent:</p>
+    <div class="formula-box">
+        $$-\frac{m c^2 (\Delta\lambda_{\text{FWHM}})^2}{8 k_B T \lambda_0^2} = \ln\left(\frac{1}{2}\right) = -\ln 2 \implies \frac{m c^2 (\Delta\lambda_{\text{FWHM}})^2}{8 k_B T \lambda_0^2} = \ln 2$$
+    </div>
+
+    <h4>Step 6: Solve for Width and Temperature</h4>
+    <p>Rearranging for the Doppler width $\Delta\lambda_{\text{FWHM}}$ and for plasma temperature $T$:</p>
+    <div class="formula-box">
+        $$\Delta\lambda_{\text{FWHM}} = \lambda_0 \sqrt{\frac{8 k_B T \ln 2}{m c^2}}$$
+    </div>
+    <div class="formula-box">
+        $$T = \frac{m c^2}{8 k_B \ln 2}\left(\frac{\Delta\lambda_{\text{FWHM}}}{\lambda_0}\right)^2$$
+    </div>
+
+    <div class="example-box">
+        <p><strong>Physical Check:</strong> At fixed temperature $T$, heavier particles (larger $m$) move more slowly and produce a narrower line; at fixed mass $m$, higher temperature $T$ broadens the line.</p>
+    </div>
+
+    <div class="footer-credit">
+        <span>Waziri Science School</span>
+        <span>Physics Notes &bull; Doppler Broadening</span>
+    </div>
+</div>
+
+  
     <!-- SECTION 3: NECTA-STYLE EXAMINATION PROBLEMS -->
         <h4>NECTA-Style Examination Problems</h4>
     <div class="example-box">
