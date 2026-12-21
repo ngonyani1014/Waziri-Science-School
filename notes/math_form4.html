@@ -963,22 +963,191 @@
             $$\det(A) = (2)(6) - (4)(3) = 12 - 12 = 0$$
             Because $\det(A) = 0$, matrix $A$ is singular and $A^{-1}$ does not exist. Furthermore, dividing the first equation by $2$ gives $x + 2y = 3$, while dividing the second by $3$ gives $x + 2y = \frac{10}{3}$ (contradiction), so the system has no solution.
         </div>
+    <div class="topic-header">
+        <h2>LINEAR TRANSFORMATIONS</h2>
+        <h3>Concept of Transformation, Reflection Derivation &amp; NECTA Problems</h3>
+    </div>
 
-     
+    <!-- SECTION 1: CONCEPT OF TRANSFORMATION -->
+    <div class="section-header">
+        <h3>1. Concept of Transformation</h3>
+    </div>
+
+    <p>
+        In mathematics, a <strong>transformation</strong> is a rule or mapping $T$ that moves or changes a geometric
+        figure (called the <strong>object</strong>) from one position, orientation, or size to another (called the
+        <strong>image</strong>) in a plane. Every point $P(x, y)$ on the object is mapped to a unique corresponding
+        point $P'(x', y')$ on the image:
+    </p>
+    <div class="formula-box">
+        $$T(x, y) = (x', y') \qquad \text{or} \qquad \begin{pmatrix} x' \\ y' \end{pmatrix} = M \begin{pmatrix} x \\ y \end{pmatrix}$$
+    </div>
+
+    <h4>Key Properties of Transformations</h4>
+    <ul>
+        <li><strong>One-to-one correspondence:</strong> Each object point maps to one image point, and distinct object points have distinct images under invertible transformations.</li>
+        <li><strong>Isometries (Rigid transformations):</strong> Transformations such as reflection, rotation, and translation preserve lengths, angles, and area.</li>
+        <li><strong>Linear transformations:</strong> A transformation $T$ is linear if $T(\mathbf{u} + \mathbf{v}) = T(\mathbf{u}) + T(\mathbf{v})$ and $T(k\mathbf{u}) = kT(\mathbf{u})$ for any scalar $k$. Every linear transformation in $\mathbb{R}^2$ fixes the origin $(0, 0)$ and can be written as a $2 \times 2$ matrix.</li>
+    </ul>
+
+    <div class="law-quote">
+        For a reflection in a plane mirror, the perpendicular distance from the object to the mirror equals the
+        perpendicular distance from the image to the mirror ($d_{\text{object}} = d_{\text{image}}$), and the segment
+        joining $P$ and $P'$ is perpendicular to the mirror line.
+    </div>
+
+    <img src="1000157367.png" alt="Figure 7.3: Reflection on the mirror" class="note-image">
+
+    <!-- SECTION 2: DERIVATION --
+    <p>
+        Consider a point $P(x, y)$ reflected across a line passing through the origin $O(0, 0)$ inclined at an angle
+        $\alpha$ with the positive $x$-axis, producing the image $P'(x', y')$. Let $OP$ make an angle $\beta$ with the
+        positive $x$-axis and have length $r = |OP| = |OP'|$.
+    </p>
+
+    <img src="1000157369.png" alt="Figure 7.4: Reflection of a line" class="note-image">
+
+    <h4>Step 1: Polar Coordinates of the Object</h4>
+    <p>From the right-angled triangle formed with the $x$-axis:</p>
+    <div class="formula-box">
+        $$x = r \cos \beta \qquad \text{and} \qquad y = r \sin \beta$$
+    </div>
+
+    <h4>Step 2: Angle of the Image Vector</h4>
+    <p>
+        Because the mirror line bisects $\angle POP'$, the angular offset from the mirror line to $OP$ is
+        $\alpha - \beta$, so the image vector $OP'$ makes an angle $\theta$ with the positive $x$-axis:
+    </p>
+    <div class="formula-box">
+        $$\theta = \alpha + (\alpha - \beta) = 2\alpha - \beta$$
+    </div>
+
+    <h4>Step 3: Expand Image Coordinates</h4>
+    <p>Using $x' = r\cos(2\alpha - \beta)$ and $y' = r\sin(2\alpha - \beta)$ with compound-angle identities:</p>
+    <div class="formula-box">
+        $$\begin{aligned}
+        x' &= r(\cos 2\alpha \cos \beta + \sin 2\alpha \sin \beta) = x\cos 2\alpha + y\sin 2\alpha \\
+        y' &= r(\sin 2\alpha \cos \beta - \cos 2\alpha \sin \beta) = x\sin 2\alpha - y\cos 2\alpha
+        \end{aligned}$$
+    </div>
+
+    <h4>Step 4: Matrix Representation</h4>
+    <div class="formula-box">
+        $$\begin{pmatrix} x' \\ y' \end{pmatrix} = \begin{pmatrix} \cos 2\alpha & \sin 2\alpha \\ \sin 2\alpha & -\cos 2\alpha \end{pmatrix} \begin{pmatrix} x \\ y \end{pmatrix}$$
+    </div>
+
+    <table class="matching-table">
+        <thead>
+            <tr>
+                <th>Mirror Line</th>
+                <th>$\alpha$</th>
+                <th>$2\alpha$</th>
+                <th>Reflection Matrix $M_\alpha$</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>$x$-axis ($y = 0$)</td>
+                <td>$0^\circ$</td>
+                <td>$0^\circ$</td>
+                <td>$\begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$</td>
+            </tr>
+            <tr>
+                <td>$y$-axis ($x = 0$)</td>
+                <td>$90^\circ$</td>
+                <td>$180^\circ$</td>
+                <td>$\begin{pmatrix} -1 & 0 \\ 0 & 1 \end{pmatrix}$</td>
+            </tr>
+            <tr>
+                <td>Line $y = x$</td>
+                <td>$45^\circ$</td>
+                <td>$90^\circ$</td>
+                <td>$\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$</td>
+            </tr>
+            <tr>
+                <td>Line $y = -x$</td>
+                <td>$135^\circ$</td>
+                <td>$270^\circ$</td>
+                <td>$\begin{pmatrix} 0 & -1 \\ -1 & 0 \end{pmatrix}$</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- SECTION 3: FOUR NECTA EXAMINATION STYLE SOLVED PROBLEMS -->
+    <div class="section-header">
+        <h3>3. Four NECTA Examination Style Solved Problems</h3>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 1: Image Under Reflection in $y = x$</h4>
+        <p><strong>Question:</strong> Find the image of the point $A(3, -5)$ after a reflection in the line $y = x$.</p>
+        <p><strong>Solution:</strong></p>
+        <p>Here $\alpha = 45^\circ$, so $2\alpha = 90^\circ$ and $M = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$.</p>
+        <div class="formula-box">
+            $$\begin{pmatrix} x' \\ y' \end{pmatrix} = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} \begin{pmatrix} 3 \\ -5 \end{pmatrix} = \begin{pmatrix} -5 \\ 3 \end{pmatrix}$$
+        </div>
+        <p><strong>Answer:</strong> $A'(-5, 3)$.</p>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 2: Reflection Across a Line at $30^\circ$</h4>
+        <p>
+            <strong>Question:</strong> Write down the reflection matrix for a line through the origin making $30^\circ$
+            with the positive $x$-axis, and find the image of $P(4, 0)$.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <p>With $\alpha = 30^\circ$, $2\alpha = 60^\circ$, $\cos 60^\circ = \frac{1}{2}$, and $\sin 60^\circ = \frac{\sqrt{3}}{2}$:</p>
+        <div class="formula-box">
+            $$\begin{pmatrix} x' \\ y' \end{pmatrix} = \begin{pmatrix} \frac{1}{2} & \frac{\sqrt{3}}{2} \\ \frac{\sqrt{3}}{2} & -\frac{1}{2} \end{pmatrix} \begin{pmatrix} 4 \\ 0 \end{pmatrix} = \begin{pmatrix} 2 \\ 2\sqrt{3} \end{pmatrix}$$
+        </div>
+        <p><strong>Answer:</strong> $P'\left(2, 2\sqrt{3}\right)$.</p>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 3: Finding the Line of Reflection</h4>
+        <p>
+            <strong>Question:</strong> A reflection maps $B(2, 4)$ onto $B'(-4, -2)$. Find the equation of the line
+            of reflection passing through the origin.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <p>The midpoint of $BB'$ is:</p>
+        <div class="formula-box">
+            $$M = \left(\frac{2 + (-4)}{2}, \frac{4 + (-2)}{2}\right) = (-1, 1)$$
+        </div>
+        <p>The gradient of the line through $O(0, 0)$ and $M(-1, 1)$ is $m = \frac{1 - 0}{-1 - 0} = -1$.</p>
+        <p><strong>Answer:</strong> $y = -x$.</p>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 4: Image of a Line Under Reflection in the $y$-axis</h4>
+        <p>
+            <strong>Question:</strong> Find the equation of the image of the line $2x - 3y = 6$ after a reflection
+            in the $y$-axis.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <p>
+            For reflection in the $y$-axis, $x' = -x$ and $y' = y$, so $x = -x'$ and $y = y'$. Substituting into
+            $2x - 3y = 6$:
+        </p>
+        <div class="formula-box">
+            $$2(-x') - 3(y') = 6 \implies -2x' - 3y' = 6 \implies 2x' + 3y' = -6$$
+        </div>
+        <p><strong>Answer:</strong> $2x + 3y = -6$ (or $2x + 3y + 6 = 0$).</p>
+    </div>
+
+    <div class="footer-credit">
+        <span>Mathematics &amp; Linear Transformations Notes</span>
+        <span>NECTA Examination Preparation</span>
+    </div>
+
+</div>
+
+</body>
+</html>
 
 
-       
 
-
-
-
-  
-  
-  
-  
-  
-  
-  
+    
 <script src="physics_form2.js"></script>
 </body>
 </html>
