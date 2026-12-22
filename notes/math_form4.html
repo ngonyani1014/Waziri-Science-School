@@ -1152,6 +1152,177 @@
         </div>
         <p><strong>Answer:</strong> $2x + 3y = -6$ (or $2x + 3y + 6 = 0$).</p>
     </div>
+    <!-- SECTION 1: CONCEPT OF ROTATION -->
+    <div class="section-header">
+        <h3>1. Concept of Rotation</h3>
+    </div>
+    <p>
+        <strong>Rotation</strong> is a rigid geometric transformation (isometry) that turns every point of an object
+        through a fixed angle $\theta$ about a fixed point called the <strong>centre of rotation</strong>. In NECTA
+        mathematics, rotations are standardly taken about the origin $O(0, 0)$ unless stated otherwise.
+    </p>
+
+    <div class="law-quote">
+        Sign convention for rotation: an anticlockwise (counter-clockwise) angle $\theta$ is positive ($+\theta$),
+        while a clockwise angle is negative ($-\theta$). Distance from the centre of rotation is preserved
+        ($|OP'| = |OP| = r$).
+    </div>
+
+    <h4>Key Properties of Rotation</h4>
+    <ul>
+        <li><strong>Preserves distance and angles:</strong> Lengths of segments, interior angles, parallelism, and area remain unchanged.</li>
+        <li><strong>Preserves orientation:</strong> Unlike reflection, rotation does not flip a figure; a clockwise figure stays clockwise.</li>
+        <li><strong>Fixed point:</strong> The centre of rotation is the only invariant point (unless $\theta$ is an integer multiple of $360^\circ$, where every point is fixed).</li>
+        <li><strong>Linearity about the origin:</strong> Rotation about $O(0, 0)$ is a linear transformation represented by a $2 \times 2$ orthogonal matrix with determinant $+1$.</li>
+    </ul>
+
+    <img src="rotation of a point.png" alt="Figure 7.5: Rotation of a point" class="note-image">
+
+    <!-- SECTION 2: DERIVATION -->
+    <p>
+        Referring to Figure 7.5, let $P(x, y)$ be rotated anticlockwise through an angle $\theta$ about the origin
+        $O(0, 0)$ to the image $P'(x', y')$. Let $r = |OP| = |OP'|$, and let $OP$ make an angle $\beta$ with the
+        positive $x$-axis so that $OP'$ makes an angle $\beta + \theta$ with the positive $x$-axis.
+    </p>
+
+    <h4>Step 1: Polar Form of the Object Coordinates</h4>
+    <p>From the right-angled triangle $\triangle OAP$ with $A(x, 0)$:</p>
+    <div class="formula-box">
+        $$x = r \cos \beta \qquad \text{and} \qquad y = r \sin \beta$$
+    </div>
+
+    <h4>Step 2: Polar Form of the Image Coordinates</h4>
+    <p>From the right-angled triangle $\triangle OBP'$ with $B(x', 0)$:</p>
+    <div class="formula-box">
+        $$x' = r \cos(\beta + \theta) \qquad \text{and} \qquad y' = r \sin(\beta + \theta)$$
+    </div>
+
+    <h4>Step 3: Expand Using Compound Angle Identities</h4>
+    <p>Applying $\cos(\beta + \theta) = \cos\beta\cos\theta - \sin\beta\sin\theta$ and $\sin(\beta + \theta) = \sin\beta\cos\theta + \cos\beta\sin\theta$:</p>
+    <div class="formula-box">
+        $$\begin{aligned}
+        x' &= r(\cos\beta\cos\theta - \sin\beta\sin\theta) = (r\cos\beta)\cos\theta - (r\sin\beta)\sin\theta = x\cos\theta - y\sin\theta \\
+        y' &= r(\sin\beta\cos\theta + \cos\beta\sin\theta) = (r\sin\beta)\cos\theta + (r\cos\beta)\sin\theta = x\sin\theta + y\cos\theta
+        \end{aligned}$$
+    </div>
+
+    <h4>Step 4: Write in Matrix Form</h4>
+    <div class="formula-box">
+        $$\begin{pmatrix} x' \\ y' \end{pmatrix} = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix} \begin{pmatrix} x \\ y \end{pmatrix}$$
+    </div>
+
+    <table class="matching-table">
+        <thead>
+            <tr>
+                <th>Rotation About Origin</th>
+                <th>Angle $\theta$</th>
+                <th>Rotation Matrix $R_\theta$</th>
+                <th>Coordinate Rule $(x', y')$</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>$90^\circ$ anticlockwise</td>
+                <td>$+90^\circ$</td>
+                <td>$\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$</td>
+                <td>$(-y, x)$</td>
+            </tr>
+            <tr>
+                <td>$90^\circ$ clockwise ($270^\circ$ ACW)</td>
+                <td>$-90^\circ$</td>
+                <td>$\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$</td>
+                <td>$(y, -x)$</td>
+            </tr>
+            <tr>
+                <td>$180^\circ$ (half turn)</td>
+                <td>$180^\circ$</td>
+                <td>$\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}$</td>
+                <td>$(-x, -y)$</td>
+            </tr>
+            <tr>
+                <td>$60^\circ$ anticlockwise</td>
+                <td>$+60^\circ$</td>
+                <td>$\begin{pmatrix} \frac{1}{2} & -\frac{\sqrt{3}}{2} \\ \frac{\sqrt{3}}{2} & \frac{1}{2} \end{pmatrix}$</td>
+                <td>$\left(\frac{x - \sqrt{3}y}{2}, \frac{\sqrt{3}x + y}{2}\right)$</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- SECTION 3: FOUR NECTA EXAMINATION STYLE SOLVED PROBLEMS -->
+    <div class="section-header">
+        <h3>3. Four NECTA Examination Style Solved Problems</h3>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 1: Image Under $90^\circ$ Anticlockwise Rotation</h4>
+        <p>
+            <strong>Question:</strong> Find the image of the point $A(4, -2)$ after a rotation of $90^\circ$
+            anticlockwise about the origin.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <p>For $\theta = 90^\circ$, $\cos 90^\circ = 0$ and $\sin 90^\circ = 1$, so:</p>
+        <div class="formula-box">
+            $$\begin{pmatrix} x' \\ y' \end{pmatrix} = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix} \begin{pmatrix} 4 \\ -2 \end{pmatrix} = \begin{pmatrix} 0(4) + (-1)(-2) \\ 1(4) + 0(-2) \end{pmatrix} = \begin{pmatrix} 2 \\ 4 \end{pmatrix}$$
+        </div>
+        <p><strong>Answer:</strong> $A'(2, 4)$.</p>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 2: Rotation Through $60^\circ$ Anticlockwise</h4>
+        <p>
+            <strong>Question:</strong> Determine the rotation matrix for an anticlockwise rotation of $60^\circ$ about
+            the origin, and hence find the image of $P(2, 0)$.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <p>Using $\cos 60^\circ = \frac{1}{2}$ and $\sin 60^\circ = \frac{\sqrt{3}}{2}$:</p>
+        <div class="formula-box">
+            $$R_{60^\circ} = \begin{pmatrix} \frac{1}{2} & -\frac{\sqrt{3}}{2} \\ \frac{\sqrt{3}}{2} & \frac{1}{2} \end{pmatrix}$$
+        </div>
+        <p>Applying $R_{60^\circ}$ to $P(2, 0)$:</p>
+        <div class="formula-box">
+            $$\begin{pmatrix} x' \\ y' \end{pmatrix} = \begin{pmatrix} \frac{1}{2} & -\frac{\sqrt{3}}{2} \\ \frac{\sqrt{3}}{2} & \frac{1}{2} \end{pmatrix} \begin{pmatrix} 2 \\ 0 \end{pmatrix} = \begin{pmatrix} 1 \\ \sqrt{3} \end{pmatrix}$$
+        </div>
+        <p><strong>Answer:</strong> $P'\left(1, \sqrt{3}\right)$.</p>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 3: Finding the Angle of Rotation About the Origin</h4>
+        <p>
+            <strong>Question:</strong> A rotation about the origin maps $B(3, 4)$ onto $B'(-4, 3)$. Find the angle and
+            direction of rotation.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <p>Let $R_\theta \begin{pmatrix} 3 \\ 4 \end{pmatrix} = \begin{pmatrix} -4 \\ 3 \end{pmatrix}$:</p>
+        <div class="formula-box">
+            $$3\cos\theta - 4\sin\theta = -4 \qquad \text{and} \qquad 3\sin\theta + 4\cos\theta = 3$$
+        </div>
+        <p>Solving the simultaneous equations (or using dot product $\mathbf{u}\cdot\mathbf{v} = r^2\cos\theta$ with $r^2 = 25$):</p>
+        <div class="formula-box">
+            $$\cos\theta = \frac{3(-4) + 4(3)}{25} = 0, \qquad \sin\theta = \frac{3(3) - 4(-4)}{25} = 1 \implies \theta = 90^\circ$$
+        </div>
+        <p><strong>Answer:</strong> Rotation of $90^\circ$ anticlockwise about the origin.</p>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 4: Image of a Line Under $180^\circ$ Rotation</h4>
+        <p>
+            <strong>Question:</strong> Find the equation of the image of the line $3x - 2y = 6$ after a rotation of
+            $180^\circ$ about the origin.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <p>For $\theta = 180^\circ$, $x' = -x$ and $y' = -y$, so $x = -x'$ and $y = -y'$. Substituting into $3x - 2y = 6$:</p>
+        <div class="formula-box">
+            $$3(-x') - 2(-y') = 6 \implies -3x' + 2y' = 6 \implies 3x' - 2y' = -6$$
+        </div>
+        <p><strong>Answer:</strong> $3x - 2y = -6$ (or $3x - 2y + 6 = 0$).</p>
+    </div>
+
+    
+
+    
+
+
+
 
     
 
