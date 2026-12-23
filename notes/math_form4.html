@@ -1316,6 +1316,176 @@
         </div>
         <p><strong>Answer:</strong> $3x - 2y = -6$ (or $3x - 2y + 6 = 0$).</p>
     </div>
+        <h4>1. Concept of Translation</h4>
+    </div>
+    <p>
+        <strong>Translation</strong> is a rigid geometric transformation (isometry) that slides every point of a figure
+        the same distance in the same direction without rotating, reflecting, or resizing it. The movement is
+        completely specified by a <strong>translation vector</strong> $\mathbf{t} = \begin{pmatrix} a \\ b \end{pmatrix}$,
+        where $a$ is the horizontal shift and $b$ is the vertical shift.
+    </p>
+
+    <div class="law-quote">
+        Under a translation by $\mathbf{t} = \begin{pmatrix} a \\ b \end{pmatrix}$, every point $P(x, y)$ moves to
+        $P'(x + a, y + b)$ such that the displacement vector $\overrightarrow{PP'}$ is equal to $\mathbf{t}$ for all
+        points on the object.
+    </div>
+
+    <h4>Key Properties of Translation</h4>
+    <ul>
+        <li><strong>Preserves shape, size, and orientation:</strong> Lengths, angles, area, and clockwise/anticlockwise sense are unchanged.</li>
+        <li><strong>Parallel displacement:</strong> Segments joining corresponding points ($AA'$, $BB'$, $CC'$) are parallel and equal in length.</li>
+        <li><strong>No fixed points (for $\mathbf{t} \neq \mathbf{0}$):</strong> No point remains in its original position.</li>
+        <li><strong>Affine (not strictly linear) in $\mathbb{R}^2$:</strong> Because the origin shifts to $(a, b)$, translation cannot be represented by a single $2 \times 2$ matrix multiplication alone; it is written as a vector sum.</li>
+    </ul>
+
+    <img src="translation.png" alt="Figure 7.8: Translation of object by a vector" class="note-image">
+
+    <!-- SECTION 2: DERIVATION -->
+    <p>
+        Refer to Figure 7.8, where triangle $OPQ$ with vertices $O(0, 0)$, $P(3, 1)$, and $Q(3, 0)$ is translated to
+        $O'(2, 3)$, $P'(5, 4)$, and $Q'(5, 3)$.
+    </p>
+
+    <h4>Step 1: Position Vectors of Object and Image</h4>
+    <p>
+        Let $\mathbf{r} = \overrightarrow{OP} = \begin{pmatrix} x \\ y \end{pmatrix}$ be the position vector of an object
+        point $P(x, y)$, and $\mathbf{r}' = \overrightarrow{OP'} = \begin{pmatrix} x' \\ y' \end{pmatrix}$ be the
+        position vector of its image $P'(x', y')$.
+    </p>
+
+    <h4>Step 2: Vector Addition Rule</h4>
+    <p>By triangle vector addition, $\overrightarrow{OP'} = \overrightarrow{OP} + \overrightarrow{PP'}$:</p>
+    <div class="formula-box">
+        $$\begin{pmatrix} x' \\ y' \end{pmatrix} = \begin{pmatrix} x \\ y \end{pmatrix} + \begin{pmatrix} a \\ b \end{pmatrix}$$
+    </div>
+
+    <h4>Step 3: Component Equations &amp; Inverse Translation</h4>
+    <p>Equating horizontal and vertical components gives the forward translation equations:</p>
+    <div class="formula-box">
+        $$x' = x + a \qquad \text{and} \qquad y' = y + b$$
+    </div>
+    <p>Rearranging for $(x, y)$ gives the inverse translation (used to transform curves and lines):</p>
+    <div class="formula-box">
+        $$x = x' - a \qquad \text{and} \qquad y = y' - b$$
+    </div>
+
+    <h4>Step 4: Verification from Figure 7.8</h4>
+    <div class="formula-box">
+        $$\mathbf{t} = \overrightarrow{OO'} = \begin{pmatrix} 2 - 0 \\ 3 - 0 \end{pmatrix} = \begin{pmatrix} 2 \\ 3 \end{pmatrix}, \quad
+        \overrightarrow{PP'} = \begin{pmatrix} 5 - 3 \\ 4 - 1 \end{pmatrix} = \begin{pmatrix} 2 \\ 3 \end{pmatrix}, \quad
+        \overrightarrow{QQ'} = \begin{pmatrix} 5 - 3 \\ 3 - 0 \end{pmatrix} = \begin{pmatrix} 2 \\ 3 \end{pmatrix}$$
+    </div>
+
+    <table class="matching-table">
+        <thead>
+            <tr>
+                <th>Translation Description</th>
+                <th>Vector $\mathbf{t} = \begin{pmatrix} a \\ b \end{pmatrix}$</th>
+                <th>Forward Rule $(x', y')$</th>
+                <th>Inverse Rule $(x, y)$</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>$4$ units right, $2$ units up</td>
+                <td>$\begin{pmatrix} 4 \\ 2 \end{pmatrix}$</td>
+                <td>$(x + 4, y + 2)$</td>
+                <td>$(x' - 4, y' - 2)$</td>
+            </tr>
+            <tr>
+                <td>$3$ units left, $5$ units down</td>
+                <td>$\begin{pmatrix} -3 \\ -5 \end{pmatrix}$</td>
+                <td>$(x - 3, y - 5)$</td>
+                <td>$(x' + 3, y' + 5)$</td>
+            </tr>
+            <tr>
+                <td>Horizontal shift only ($h$ units)</td>
+                <td>$\begin{pmatrix} h \\ 0 \end{pmatrix}$</td>
+                <td>$(x + h, y)$</td>
+                <td>$(x' - h, y')$</td>
+            </tr>
+            <tr>
+                <td>Vertical shift only ($k$ units)</td>
+                <td>$\begin{pmatrix} 0 \\ k \end{pmatrix}$</td>
+                <td>$(x, y + k)$</td>
+                <td>$(x', y' - k)$</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- SECTION 3: FOUR NECTA EXAMINATION STYLE SOLVED PROBLEMS -->
+    <div class="section-header">
+        <h3>3. Four NECTA Examination Style Solved Problems</h3>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 1: Image of a Point Under Translation</h4>
+        <p>
+            <strong>Question:</strong> Find the image of the point $A(-2, 5)$ under the translation
+            $\mathbf{t} = \begin{pmatrix} 6 \\ -3 \end{pmatrix}$.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <div class="formula-box">
+            $$\begin{pmatrix} x' \\ y' \end{pmatrix} = \begin{pmatrix} -2 \\ 5 \end{pmatrix} + \begin{pmatrix} 6 \\ -3 \end{pmatrix} = \begin{pmatrix} 4 \\ 2 \end{pmatrix}$$
+        </div>
+        <p><strong>Answer:</strong> $A'(4, 2)$.</p>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 2: Finding the Translation Vector</h4>
+        <p>
+            <strong>Question:</strong> A translation maps $P(1, -4)$ onto $P'(5, 7)$. Find the translation vector
+            $\mathbf{t}$ and hence find the image of $Q(-3, 2)$.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <div class="formula-box">
+            $$\mathbf{t} = \begin{pmatrix} 5 - 1 \\ 7 - (-4) \end{pmatrix} = \begin{pmatrix} 4 \\ 11 \end{pmatrix}$$
+        </div>
+        <p>Applying $\mathbf{t}$ to $Q(-3, 2)$:</p>
+        <div class="formula-box">
+            $$\begin{pmatrix} x' \\ y' \end{pmatrix} = \begin{pmatrix} -3 \\ 2 \end{pmatrix} + \begin{pmatrix} 4 \\ 11 \end{pmatrix} = \begin{pmatrix} 1 \\ 13 \end{pmatrix}$$
+        </div>
+        <p><strong>Answer:</strong> $\mathbf{t} = \begin{pmatrix} 4 \\ 11 \end{pmatrix}$ and $Q'(1, 13)$.</p>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 3: Image of a Line Under Translation</h4>
+        <p>
+            <strong>Question:</strong> Find the equation of the image of the line $3x - 2y = 6$ under the translation
+            $\mathbf{t} = \begin{pmatrix} 2 \\ -1 \end{pmatrix}$.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <p>Here $x' = x + 2 \implies x = x' - 2$, and $y' = y - 1 \implies y = y' + 1$. Substituting into $3x - 2y = 6$:</p>
+        <div class="formula-box">
+            $$3(x' - 2) - 2(y' + 1) = 6 \implies 3x' - 6 - 2y' - 2 = 6 \implies 3x' - 2y' = 14$$
+        </div>
+        <p><strong>Answer:</strong> $3x - 2y = 14$.</p>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 4: Combined (Successive) Translations</h4>
+        <p>
+            <strong>Question:</strong> A point $R(x, y)$ is translated by $\mathbf{t}_1 = \begin{pmatrix} -2 \\ 4 \end{pmatrix}$
+            followed by $\mathbf{t}_2 = \begin{pmatrix} 5 \\ -1 \end{pmatrix}$ to reach $R'(6, 0)$. Find the coordinates
+            of $R$.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <p>The combined translation vector is $\mathbf{t} = \mathbf{t}_1 + \mathbf{t}_2$:</p>
+        <div class="formula-box">
+            $$\mathbf{t} = \begin{pmatrix} -2 \\ 4 \end{pmatrix} + \begin{pmatrix} 5 \\ -1 \end{pmatrix} = \begin{pmatrix} 3 \\ 3 \end{pmatrix}$$
+        </div>
+        <p>Using $\mathbf{r} = \mathbf{r}' - \mathbf{t}$:</p>
+        <div class="formula-box">
+            $$\begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} 6 \\ 0 \end{pmatrix} - \begin{pmatrix} 3 \\ 3 \end{pmatrix} = \begin{pmatrix} 3 \\ -3 \end{pmatrix}$$
+        </div>
+        <p><strong>Answer:</strong> $R(3, -3)$.</p>
+    </div>
+
+    
+
+</body>
+</html>
 
     
 
