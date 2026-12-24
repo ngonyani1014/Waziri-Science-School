@@ -20,6 +20,599 @@
         Print/download
     </button>
 </div>
+
+
+
+
+<div class="notes-container">
+    <div class="section-header">
+        <h3>3.4: Concept of Uniform Circular Motion</h3>
+    </div>
+    <p>
+        <strong>Uniform circular motion</strong> is the motion of an object traveling along a circular path of constant radius at a constant speed. Even though the magnitude of the velocity (speed) remains constant, the <em>direction</em> of the velocity vector is continuously changing as it remains tangent to the circle at every point.
+    </p>
+    <p>
+        Because velocity is a vector quantity, a continuous change in direction means the object is constantly accelerating. This acceleration is directed toward the center of the circle and is called <strong>centripetal acceleration</strong> ($a_c$). According to Newton's Second Law, this acceleration is produced by a net inward force known as the <strong>centripetal force</strong> ($F_c$), which acts perpendicular to the instantaneous velocity vector ($v$).
+    </p>
+    <div class="law-quote">
+        "In uniform circular motion, the speed is constant, but the velocity and acceleration vectors continuously change direction."
+    </div>
+    <img src="Screenshot_20261224-141709.png" alt="Figure 3.28: Forces in uniform circular motion" class="note-image">
+
+    <div class="section-header">
+        <h3>2. Key Derivations</h3>
+    </div>
+
+    <h4>(i) Angular Displacement ($\theta$)</h4>
+    <p>
+        Consider a body moving along a circular path of radius $r$ from point $A$ to point $B$, covering an arc length $l$ in time $t$. The <strong>angular displacement</strong> $\theta$ is the angle subtended by the arc at the center $O$ of the circle.
+    </p>
+    <img src="Screenshot_20261224-141737.png" alt="Figure 3.29: A body moving along a circular path" class="note-image">
+    <p>
+        By the geometric definition of a radian (where one complete revolution covers a circumference of $2\pi r$ and an angle of $2\pi$ radians):
+    </p>
+    <div class="formula-box">
+        $$\text{Angle in radians} = \frac{\text{Arc length}}{\text{Radius}}$$
+        $$\theta = \frac{l}{r} \implies l = r\theta$$
+    </div>
+    <p>The SI unit of angular displacement is the <strong>radian (rad)</strong>.</p>
+
+    <h4>(ii) Angular Velocity ($\omega$)</h4>
+    <p>
+        <strong>Angular velocity</strong> is the rate of change of angular displacement with respect to time. From the relation $\theta = \frac{l}{r}$, dividing both sides by the time interval $t$ (or differentiating with respect to $t$):
+    </p>
+    <div class="formula-box">
+        $$\omega = \frac{d\theta}{dt} = \frac{1}{r}\frac{dl}{dt}$$
+    </div>
+    <p>
+        Since the linear (tangential) speed is $v = \frac{dl}{dt}$, we obtain the relationship between angular velocity and linear velocity:
+    </p>
+    <div class="formula-box">
+        $$\omega = \frac{v}{r} \implies v = r\omega$$
+    </div>
+    <p>For one complete revolution of period $T$ ($\theta = 2\pi$ rad) and frequency $f = \frac{1}{T}$:</p>
+    <div class="formula-box">
+        $$\omega = \frac{2\pi}{T} = 2\pi f$$
+    </div>
+
+    <h4>(iii) Centripetal Acceleration ($a_c$)</h4>
+    <p>
+        Consider a body moving with constant speed $v$ along a circle of radius $r$ from point $A$ to point $B$, sweeping out a total angle $2\theta$ around the center $O$ in time $t$. Let line $OP$ bisect the angle $AOB$ into two equal angles $\theta$.
+    </p>
+    <img src="Screenshot_20261224-141833.png" alt="Figure 3.30: Acceleration of a body in circular path" class="note-image">
+    <p>Resolving the velocity vectors at points $A$ and $B$ into horizontal (parallel to chord $AB$) and vertical (parallel to $OP$) components:</p>
+    <ul>
+        <li><strong>Horizontal component at $A$:</strong> $v \cos\theta$ (to the right)</li>
+        <li><strong>Horizontal component at $B$:</strong> $v \cos\theta$ (to the right)</li>
+        <li><strong>Vertical component at $A$:</strong> $-v \sin\theta$ (downward)</li>
+        <li><strong>Vertical component at $B$:</strong> $+v \sin\theta$ (upward)</li>
+    </ul>
+    <p>The change in horizontal velocity is zero: $\Delta v_x = v\cos\theta - v\cos\theta = 0$.</p>
+    <p>The change in vertical velocity (directed toward the center $O$) is:</p>
+    <div class="formula-box">
+        $$\Delta v_y = v\sin\theta - (-v\sin\theta) = 2v\sin\theta$$
+    </div>
+    <p>The time taken to travel from $A$ to $B$ along the arc length $l = r(2\theta)$ at constant speed $v$ is:</p>
+    <div class="formula-box">
+        $$t = \frac{2r\theta}{v}$$
+    </div>
+    <p>The average acceleration directed toward the center $O$ is:</p>
+    <div class="formula-box">
+        $$a_c = \frac{\Delta v_y}{t} = \frac{2v\sin\theta}{\frac{2r\theta}{v}} = \frac{v^2}{r}\left(\frac{\sin\theta}{\theta}\right)$$
+    </div>
+    <p>As $B$ approaches $A$, $\theta \to 0$, and in radians $\lim_{\theta \to 0} \frac{\sin\theta}{\theta} = 1$. Therefore:</p>
+    <div class="formula-box">
+        $$a_c = \frac{v^2}{r} = r\omega^2$$
+    </div>
+    <p>
+        <em>Note:</em> In non-uniform circular motion, there is also a tangential acceleration ($a_t$) acting perpendicular to the radial/centripetal acceleration ($a_c$), giving a resultant acceleration $a_R = \sqrt{a_c^2 + a_t^2}$.
+    </p>
+    <img src="Screenshot_20261224-141914.png" alt="Figure 3.31: Tangential and radial acceleration" class="note-image">
+    
+    <div class="section-header">
+        <h3>1. Motion in a Horizontal Circle</h3>
+    </div>
+    <p>
+        In <strong>horizontal circular motion</strong>, a body of mass $m$ moves at constant speed $v$ around a horizontal circular path of radius $r$ centered at $O$. Because the motion is strictly horizontal, gravitational weight ($mg$) and normal reaction ($N$) act vertically and balance each other, leaving the horizontal inward force to supply the entire centripetal force.
+    </p>
+    <p>
+        For a stone whirled on a light inextensible string across a smooth horizontal surface, the string tension $T$ acts radially inward toward $O$ and provides the centripetal acceleration $a_c = \frac{v^2}{r} = r\omega^2$:
+    </p>
+    <div class="formula-box">
+        $$T = F_c = \frac{mv^2}{r} = mr\omega^2$$
+    </div>
+    <div class="law-quote">
+        "In horizontal circular motion, vertical forces are in equilibrium while the net horizontal radial force equals the centripetal force."
+    </div>
+    <img src="Screenshot_20261224-183231.png" alt="Figure 3.32: Motion in a horizontal circle" class="note-image">
+
+    <div class="section-header">
+        <h3>2. Derivation: Period of Revolution of a Conical Pendulum</h3>
+    </div>
+    <p>
+        A <strong>conical pendulum</strong> consists of a bob of mass $m$ suspended from a fixed support $B$ by a light inextensible string of length $l$, revolving in a horizontal circle of radius $r$ about center $O$ while the string maintains a constant angle $\theta$ with the vertical.
+    </p>
+    <img src="Screenshot_20261224-142012_2.png" alt="Figure 3.33: Conical pendulum" class="note-image">
+    <p>
+        Resolving the string tension $T$ into vertical and horizontal components at bob $A$:
+    </p>
+    <ul>
+        <li><strong>Vertical equilibrium:</strong> $T\cos\theta = mg$</li>
+        <li><strong>Horizontal centripetal force:</strong> $T\sin\theta = \frac{mv^2}{r} = mr\omega^2$</li>
+    </ul>
+    <p>Dividing the horizontal equation by the vertical equation eliminates $T$ and $m$:</p>
+    <div class="formula-box">
+        $$\frac{T\sin\theta}{T\cos\theta} = \frac{mr\omega^2}{mg} \implies \tan\theta = \frac{r\omega^2}{g}$$
+    </div>
+    <p>From the right triangle formed by the string, vertical axis, and radius, $r = l\sin\theta$ and the vertical height is $h = l\cos\theta$. Substituting $r = l\sin\theta$ and $\tan\theta = \frac{\sin\theta}{\cos\theta}$:</p>
+    <div class="formula-box">
+        $$\frac{\sin\theta}{\cos\theta} = \frac{(l\sin\theta)\omega^2}{g} \implies \omega^2 = \frac{g}{l\cos\theta} = \frac{g}{h}$$
+    </div>
+    <p>Using $\omega = \frac{2\pi}{T_p}$, where $T_p$ is the period of one complete revolution:</p>
+    <div class="formula-box">
+        $$\left(\frac{2\pi}{T_p}\right)^2 = \frac{g}{l\cos\theta} \implies T_p = 2\pi\sqrt{\frac{l\cos\theta}{g}} = 2\pi\sqrt{\frac{h}{g}}$$
+    </div>
+
+    <div class="section-header">
+        <h3>3. Advanced Physics NECTA-Style Solved Problems</h3>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 1: Horizontal Circular Motion on a Smooth Surface</h4>
+        <p>
+            A $0.60\text{ kg}$ puck is attached to a string of length $0.75\text{ m}$ and moves in a horizontal circle on a frictionless table at $90\text{ revolutions per minute}$. Calculate:
+            <br>(a) The angular velocity $\omega$ and linear speed $v$ of the puck.
+            <br>(b) The tension $T$ in the string.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <p>Given: $m = 0.60\text{ kg}$, $r = 0.75\text{ m}$, $f = \frac{90}{60} = 1.5\text{ Hz}$.</p>
+        <div class="formula-box">
+            $$\omega = 2\pi f = 2\pi(1.5) \approx \mathbf{9.42\text{ rad/s}}$$
+            $$v = r\omega = 0.75 \times 9.42 \approx \mathbf{7.07\text{ m/s}}$$
+        </div>
+        <div class="formula-box">
+            $$T = mr\omega^2 = 0.60 \times 0.75 \times (9.42)^2 \approx \mathbf{39.9\text{ N}}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 2: Period and Angle of a Conical Pendulum</h4>
+        <p>
+            A conical pendulum has a string of length $1.20\text{ m}$ and revolves with a period of $1.80\text{ s}$ (take $g = 9.81\text{ m/s}^2$). Determine:
+            <br>(a) The angle $\theta$ the string makes with the vertical.
+            <br>(b) The radius $r$ of the horizontal circle.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <div class="formula-box">
+            $$T_p = 2\pi\sqrt{\frac{l\cos\theta}{g}} \implies \cos\theta = \frac{g T_p^2}{4\pi^2 l} = \frac{9.81 \times (1.80)^2}{4\pi^2 \times 1.20} \approx 0.6716$$
+            $$\theta = \cos^{-1}(0.6716) \approx \mathbf{47.8^\circ}$$
+        </div>
+        <div class="formula-box">
+            $$r = l\sin\theta = 1.20 \times \sin(47.8^\circ) \approx \mathbf{0.89\text{ m}}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 3: Tension and Speed in a Conical Pendulum</h4>
+        <p>
+            A $0.35\text{ kg}$ bob swings as a conical pendulum on a cord of length $0.90\text{ m}$ inclined at $25^\circ$ to the vertical (take $g = 9.81\text{ m/s}^2$). Calculate:
+            <br>(a) The tension in the cord.
+            <br>(b) The horizontal speed of the bob.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <div class="formula-box">
+            $$T = \frac{mg}{\cos\theta} = \frac{0.35 \times 9.81}{\cos 25^\circ} \approx \mathbf{3.79\text{ N}}$$
+        </div>
+        <p>Radius $r = l\sin 25^\circ = 0.90 \times 0.4226 = 0.380\text{ m}$:</p>
+        <div class="formula-box">
+            $$v = \sqrt{rg\tan\theta} = \sqrt{0.380 \times 9.81 \times \tan 25^\circ} \approx \mathbf{1.32\text{ m/s}}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 4: Maximum Safe Speed on a Banked Curve (Conical Pendulum Analogy)</h4>
+        <p>
+            An aircraft flies in a horizontal circle of radius $1.50\text{ km}$ at a constant speed of $120\text{ m/s}$ (take $g = 9.81\text{ m/s}^2$). Calculate:
+            <br>(a) The required bank angle $\theta$ (ignoring aerodynamic drag).
+            <br>(b) The period of one complete turn.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <p>Horizontal lift component provides centripetal force and vertical lift balances weight, giving $\tan\theta = \frac{v^2}{rg}$:</p>
+        <div class="formula-box">
+            $$\tan\theta = \frac{120^2}{1500 \times 9.81} \approx 0.9786 \implies \theta \approx \mathbf{44.4^\circ}$$
+        </div>
+        <div class="formula-box">
+            $$T_p = \frac{2\pi r}{v} = \frac{2\pi \times 1500}{120} \approx \mathbf{78.5\text{ s}}$$
+        </div>
+    </div>
+
+
+    <div class="section-header">
+        <h3>3. Advanced Physics NECTA-Style Solved Problems</h3>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 1: Motion in a Horizontal Circle</h4>
+        <p>
+            A stone of mass $0.5\text{ kg}$ is tied to one end of a light inextensible string of length $1.2\text{ m}$ and whirled in a horizontal circle on a smooth frictionless table at a constant angular speed. If the maximum tension the string can withstand before breaking is $150\text{ N}$, calculate:
+            <br>(a) The maximum linear speed the stone can attain.
+            <br>(b) The maximum frequency of rotation in revolutions per second (Hz).
+        </p>
+        <img src="Screenshot_20261224-141945.png" alt="Figure 3.32: Motion in a horizontal circle" class="note-image">
+        <p><strong>Solution:</strong></p>
+        <p>Given: $m = 0.5\text{ kg}$, $r = 1.2\text{ m}$, $T_{\max} = 150\text{ N}$.</p>
+        <p>(a) The tension $T$ in the string provides the required centripetal force:</p>
+        <div class="formula-box">
+            $$T_{\max} = \frac{mv_{\max}^2}{r} \implies v_{\max} = \sqrt{\frac{r T_{\max}}{m}}$$
+            $$v_{\max} = \sqrt{\frac{1.2 \times 150}{0.5}} = \sqrt{360} \approx \mathbf{18.97\text{ m/s}}$$
+        </div>
+        <p>(b) Using $v_{\max} = r\omega_{\max} = 2\pi r f_{\max}$:</p>
+        <div class="formula-box">
+            $$f_{\max} = \frac{v_{\max}}{2\pi r} = \frac{18.97}{2 \times \pi \times 1.2} \approx \mathbf{2.52\text{ Hz}}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 2: The Conical Pendulum</h4>
+        <p>
+            A small bob of mass $0.2\text{ kg}$ is suspended from a fixed point $B$ by a light string of length $l = 1.0\text{ m}$. The bob moves in a horizontal circle of radius $r$ such that the string makes a constant angle $\theta = 30^\circ$ with the vertical. (Take $g = 9.81\text{ m/s}^2$). Calculate:
+            <br>(a) The tension $T$ in the string.
+            <br>(b) The linear speed $v$ of the bob.
+            <br>(c) The period $T_p$ of one complete revolution.
+        </p>
+        <img src="Screenshot_20261224-142012.png" alt="Figure 3.33: Conical pendulum" class="note-image">
+        <p><strong>Solution:</strong></p>
+        <p>(a) Resolving the tension $T$ vertically, it balances the weight $mg$:</p>
+        <div class="formula-box">
+            $$T\cos\theta = mg \implies T = \frac{mg}{\cos 30^\circ} = \frac{0.2 \times 9.81}{0.8660} \approx \mathbf{2.27\text{ N}}$$
+        </div>
+        <p>(b) Horizontally, $T\sin\theta$ provides the centripetal force, where $r = l\sin\theta = 1.0 \times \sin 30^\circ = 0.5\text{ m}$:</p>
+        <div class="formula-box">
+            $$T\sin\theta = \frac{mv^2}{r} \implies \tan\theta = \frac{v^2}{rg}$$
+            $$v = \sqrt{rg\tan 30^\circ} = \sqrt{0.5 \times 9.81 \times 0.5774} \approx \mathbf{1.68\text{ m/s}}$$
+        </div>
+        <p>(c) The period of revolution is:</p>
+        <div class="formula-box">
+            $$T_p = \frac{2\pi r}{v} = \frac{2 \times \pi \times 0.5}{1.68} \approx \mathbf{1.87\text{ s}}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 3: Motion in a Vertical Circle</h4>
+        <p>
+            A particle of mass $0.4\text{ kg}$ attached to a string of length $r = 0.8\text{ m}$ is whirled in a vertical circle. At the instant the string makes an angle $\theta = 60^\circ$ with the downward vertical (at point $D$), the speed of the particle is $v_D = 6.0\text{ m/s}$. (Take $g = 9.81\text{ m/s}^2$). Calculate:
+            <br>(a) The tension $T_D$ in the string at point $D$.
+            <br>(b) The minimum speed required at the highest point $A$ to keep the string taut.
+        </p>
+        <img src="Screenshot_20261224-142107.png" alt="Figure 3.34: Motion in vertical circle" class="note-image">
+        <p><strong>Solution:</strong></p>
+        <p>(a) At point $D$, the net radial force toward the center $O$ is $T_D - mg\cos\theta$:</p>
+        <div class="formula-box">
+            $$T_D - mg\cos\theta = \frac{mv_D^2}{r} \implies T_D = \frac{mv_D^2}{r} + mg\cos\theta$$
+            $$T_D = \frac{0.4 \times 6.0^2}{0.8} + (0.4 \times 9.81 \times \cos 60^\circ) = 18.0 + 1.96 = \mathbf{19.96\text{ N}}$$
+        </div>
+        <p>(b) At the highest point $A$, the critical condition to keep the string taut is $T_A = 0$, so weight alone provides the centripetal force:</p>
+        <div class="formula-box">
+            $$mg = \frac{mv_{\min}^2}{r} \implies v_{\min} = \sqrt{gr} = \sqrt{9.81 \times 0.8} \approx \mathbf{2.80\text{ m/s}}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 4: Resultant Acceleration in Non-Uniform Circular Motion</h4>
+        <p>
+            A car travels around a circular track of radius $50\text{ m}$. At a certain instant, its speed is $15\text{ m/s}$ and it is uniformly increasing its speed at a rate of $3.0\text{ m/s}^2$. Determine:
+            <br>(a) The centripetal (radial) acceleration $a_c$ at that instant.
+            <br>(b) The magnitude and direction of the resultant acceleration $a_R$ relative to the tangent.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <p>Given: $r = 50\text{ m}$, $v = 15\text{ m/s}$, tangential acceleration $a_t = 3.0\text{ m/s}^2$.</p>
+        <p>(a) Centripetal acceleration:</p>
+        <div class="formula-box">
+            $$a_c = \frac{v^2}{r} = \frac{15^2}{50} = \mathbf{4.5\text{ m/s}^2}$$
+        </div>
+        <p>(b) Since $a_c$ and $a_t$ are perpendicular to each other:</p>
+        <div class="formula-box">
+            $$a_R = \sqrt{a_c^2 + a_t^2} = \sqrt{4.5^2 + 3.0^2} = \sqrt{20.25 + 9.0} = \sqrt{29.25} \approx \mathbf{5.41\text{ m/s}^2}$$
+        </div>
+        <p>Direction $\alpha$ relative to the tangent (direction of $a_t$):</p>
+        <div class="formula-box">
+            $$\tan\alpha = \frac{a_c}{a_t} = \frac{4.5}{3.0} = 1.5 \implies \alpha = \tan^{-1}(1.5) \approx \mathbf{56.3^\circ}$$
+        </div>
+    </div>
+<div class="section-header">
+        <h3>1. Motion in a Vertical Circle</h3>
+    </div>
+    <p>
+        <strong>Motion in a vertical circle</strong> is a type of non-uniform circular motion in which a body of mass $m$ moves along a circular path of radius $r$ in a vertical plane under the influence of gravity. Unlike horizontal circular motion, the speed $v$ of the object is not constant: it decreases as the body rises (kinetic energy converts into gravitational potential energy) and increases as it descends.
+    </p>
+    <p>
+        Because both the speed and the radial component of the object's weight ($mg\cos\theta$) vary with position, the tension $T$ in the string also changes continuously around the circle. The tension is <strong>maximum</strong> at the lowest point ($C$) and <strong>minimum</strong> at the highest point ($A$).
+    </p>
+    <div class="law-quote">
+        "In a vertical circle, both the speed and tension vary continuously with position; the net radial force toward the center provides the instantaneous centripetal force."
+    </div>
+    <img src="Screenshot_20261224-142107_2.png" alt="Figure 3.34: Motion in vertical circle" class="note-image">
+
+    <div class="section-header">
+        <h3>2. Key Derivations</h3>
+    </div>
+
+    <h4>(i) Tension at Any Point on the Circle ($T_D$)</h4>
+    <p>
+        Consider a particle of mass $m$ attached to a light inextensible string of length $r$, moving in a vertical circle about center $O$. At an arbitrary point $D$, let the string make an angle $\theta$ with the downward vertical $OC$, and let the instantaneous speed be $v_D$.
+    </p>
+    <p>Resolving the weight $mg$ at point $D$ into radial and tangential components:</p>
+    <ul>
+        <li><strong>Tangential component:</strong> $mg\sin\theta$ (opposes upward motion)</li>
+        <li><strong>Radial component:</strong> $mg\cos\theta$ (directed outward, away from center $O$)</li>
+    </ul>
+    <p>The net radial force directed toward the center $O$ provides the centripetal force:</p>
+    <div class="formula-box">
+        $$T_D - mg\cos\theta = \frac{mv_D^2}{r}$$
+        $$T_D = \frac{mv_D^2}{r} + mg\cos\theta$$
+    </div>
+    <p>From this general equation, we can determine the tension at key positions:</p>
+    <ul>
+        <li><strong>Lowest point $C$ ($\theta = 0^\circ$, $\cos 0^\circ = 1$):</strong> $T_C = \frac{mv_C^2}{r} + mg$ (Maximum tension)</li>
+        <li><strong>Horizontal points $B$ and $E$ ($\theta = 90^\circ$, $\cos 90^\circ = 0$):</strong> $T_B = \frac{mv_B^2}{r}$</li>
+        <li><strong>Highest point $A$ ($\theta = 180^\circ$, $\cos 180^\circ = -1$):</strong> $T_A = \frac{mv_A^2}{r} - mg$ (Minimum tension)</li>
+    </ul>
+
+    <h4>(ii) Critical Velocity ($v_c$)</h4>
+    <p>
+        The <strong>critical velocity</strong> is the minimum speed a body must have at the highest point $A$ (or lowest point $C$) to just complete the vertical circle without the string becoming slack.
+    </p>
+    <p>At the highest point $A$, the string is just about to go slack when tension drops to zero ($T_A = 0$):</p>
+    <div class="formula-box">
+        $$0 = \frac{mv_A^2}{r} - mg \implies \frac{mv_A^2}{r} = mg$$
+        $$v_{\text{top}} = \sqrt{gr}$$
+    </div>
+    <p>To find the corresponding minimum speed at the <strong>lowest point $C$</strong> ($v_C$), apply conservation of mechanical energy between $C$ and $A$ (vertical height difference $\Delta h = 2r$):</p>
+    <div class="formula-box">
+        $$\frac{1}{2}mv_C^2 = \frac{1}{2}mv_A^2 + mg(2r)$$
+    </div>
+    <p>Substitute $v_A^2 = gr$ into the energy equation:</p>
+    <div class="formula-box">
+        $$\frac{1}{2}mv_C^2 = \frac{1}{2}mgr + 2mgr = \frac{5}{2}mgr$$
+        $$v_{\text{bottom}} = \sqrt{5gr}$$
+    </div>
+    <p>At the horizontal position $B$ ($\Delta h = r$), conservation of energy gives $v_B = \sqrt{3gr}$.</p>
+
+    <div class="section-header">
+        <h3>3. Advanced Physics NECTA-Style Solved Problems</h3>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 1: Tension at Lowest and Highest Points</h4>
+        <p>
+            A stone of mass $0.50\text{ kg}$ is tied to a string of length $1.0\text{ m}$ and whirled in a vertical circle. If the speed of the stone at the lowest point $C$ is $9.0\text{ m/s}$ (take $g = 9.81\text{ m/s}^2$), calculate:
+            <br>(a) The tension in the string at the lowest point $C$.
+            <br>(b) The speed and tension in the string at the highest point $A$.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <p>Given: $m = 0.50\text{ kg}$, $r = 1.0\text{ m}$, $v_C = 9.0\text{ m/s}$.</p>
+        <p>(a) Tension at the lowest point $C$:</p>
+        <div class="formula-box">
+            $$T_C = \frac{mv_C^2}{r} + mg = \frac{0.50 \times 9.0^2}{1.0} + (0.50 \times 9.81) = 40.5 + 4.91 = \mathbf{45.41\text{ N}}$$
+        </div>
+        <p>(b) By conservation of energy between $C$ and $A$ ($\Delta h = 2r = 2.0\text{ m}$):</p>
+        <div class="formula-box">
+            $$v_A^2 = v_C^2 - 4gr = 9.0^2 - 4(9.81)(1.0) = 81.0 - 39.24 = 41.76$$
+            $$v_A = \sqrt{41.76} \approx \mathbf{6.46\text{ m/s}}$$
+        </div>
+        <p>Tension at the highest point $A$:</p>
+        <div class="formula-box">
+            $$T_A = \frac{mv_A^2}{r} - mg = \frac{0.50 \times 41.76}{1.0} - (0.50 \times 9.81) = 20.88 - 4.91 = \mathbf{15.97\text{ N}}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 2: Tension at an Arbitrary Angle</h4>
+        <p>
+            A small bob of mass $0.40\text{ kg}$ attached to a light string of length $0.80\text{ m}$ is whirled in a vertical circle. At the instant the string makes an angle $\theta = 60^\circ$ with the downward vertical (at point $D$), the speed of the bob is $6.0\text{ m/s}$. Calculate the tension $T_D$ in the string at this position. (Take $g = 9.81\text{ m/s}^2$).
+        </p>
+        <p><strong>Solution:</strong></p>
+        <p>Given: $m = 0.40\text{ kg}$, $r = 0.80\text{ m}$, $\theta = 60^\circ$, $v_D = 6.0\text{ m/s}$.</p>
+        <div class="formula-box">
+            $$T_D = \frac{mv_D^2}{r} + mg\cos\theta$$
+            $$T_D = \frac{0.40 \times 6.0^2}{0.80} + (0.40 \times 9.81 \times \cos 60^\circ)$$
+            $$T_D = 18.0 + 1.96 = \mathbf{19.96\text{ N}}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 3: Critical Velocity and Bucket of Water</h4>
+        <p>
+            A bucket containing $2.5\text{ kg}$ of water is swung in a vertical circle of radius $1.2\text{ m}$ (take $g = 9.81\text{ m/s}^2$).
+            <br>(a) What is the minimum speed required at the top of the circle so that no water spills out?
+            <br>(b) What is the minimum speed required at the bottom of the circle to maintain this critical condition?
+        </p>
+        <p><strong>Solution:</strong></p>
+        <p>(a) At the top, the water just stays in the bucket when the normal reaction $N = 0$:</p>
+        <div class="formula-box">
+            $$v_{\text{top}} = \sqrt{gr} = \sqrt{9.81 \times 1.2} = \sqrt{11.772} \approx \mathbf{3.43\text{ m/s}}$$
+        </div>
+        <p>(b) At the bottom, using $v_{\text{bottom}} = \sqrt{5gr}$:</p>
+        <div class="formula-box">
+            $$v_{\text{bottom}} = \sqrt{5 \times 9.81 \times 1.2} = \sqrt{58.86} \approx \mathbf{7.67\text{ m/s}}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 4: Maximum Safe Speed at the Top of a Loop-the-Loop Track</h4>
+        <p>
+            A small toy car of mass $0.25\text{ kg}$ travels along the inside of a smooth vertical circular loop of radius $0.50\text{ m}$. If its speed at the bottom of the loop is $6.0\text{ m/s}$ (take $g = 9.81\text{ m/s}^2$), determine:
+            <br>(a) The speed of the car when it reaches the horizontal point $B$ ($\theta = 90^\circ$).
+            <br>(b) The normal reaction force exerted by the track on the car at point $B$.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <p>(a) By conservation of energy between the bottom $C$ and horizontal point $B$ ($\Delta h = r = 0.50\text{ m}$):</p>
+        <div class="formula-box">
+            $$v_B^2 = v_C^2 - 2gr = 6.0^2 - 2(9.81)(0.50) = 36.0 - 9.81 = 26.19$$
+            $$v_B = \sqrt{26.19} \approx \mathbf{5.12\text{ m/s}}$$
+        </div>
+        <p>(b) At the horizontal point $B$, the weight acts vertically downward and has no radial component, so the normal reaction $N_B$ alone provides the centripetal force:</p>
+        <div class="formula-box">
+            $$N_B = \frac{mv_B^2}{r} = \frac{0.25 \times 26.19}{0.50} = \mathbf{13.10\text{ N}}$$
+        </div>
+    </div>
+    <div class="section-header">
+        <h3>Vehicle on a Level and Banked Curved Road</h3>
+    </div>
+    <p>
+        When a vehicle negotiates a circular curve of radius $r$, a net inward centripetal force $\frac{mv^2}{r}$ is required to keep it on the curved path. On a level road, this force comes solely from lateral tire friction; on a banked road, both the horizontal component of the normal reaction and lateral friction cooperate to provide centripetal acceleration.
+    </p>
+    <div class="law-quote">
+        "Safe cornering requires balancing translational centripetal force against rotational overturning moments."
+    </div>
+
+    <h4>(a) Car on a Level Rough Curved Road</h4>
+    <p>
+        Consider a car of mass $m$ with center of gravity at height $h$ above the road and track width (distance between wheels) $a$, taking a turn of radius $r$. Let $R_1$ and $R_2$ be the normal reactions on the inner and outer wheels ($R = R_1 + R_2$), and $f_1, f_2$ be the inward frictional forces ($f = f_1 + f_2$).
+    </p>
+    <img src="Screenshot_20261224-211435.png" alt="Figure 3.35: A car taking a turn on a rough level road" class="note-image">
+    <p><strong>(i) Derivation of Maximum Speed Without Toppling</strong></p>
+    <p>
+        Vertical equilibrium gives $R_1 + R_2 = mg$, while inward centripetal equilibrium gives $f_1 + f_2 = \frac{mv^2}{r}$. Toppling (overturning outward) is imminent when the inner wheel just lifts off the ground, so $R_1 = 0$ and $R_2 = mg$.
+    </p>
+    <p>Taking moments about the center of gravity $G$ (assuming symmetric track width $\frac{a}{2}$ from $G$ to each wheel):</p>
+    <div class="formula-box">
+        $$R_2\left(\frac{a}{2}\right) - R_1\left(\frac{a}{2}\right) = (f_1 + f_2)h$$
+    </div>
+    <p>Substitute $R_1 = 0$, $R_2 = mg$, and $f_1 + f_2 = \frac{mv^2}{r}$:</p>
+    <div class="formula-box">
+        $$mg\left(\frac{a}{2}\right) = \frac{mv^2}{r}h \implies v_{\max} = \sqrt{\frac{rga}{2h}}$$
+    </div>
+    <p>To avoid skidding first, the frictional limit requires $\frac{v^2}{rg} \le \mu$, whereas to avoid toppling first, $\frac{v^2}{rg} \le \frac{a}{2h}$.</p>
+
+    <h4>(b) Car on a Banked Rough Curved Road</h4>
+    <p>
+        A road is banked at an angle $\theta$ above the horizontal with coefficient of static friction $\mu$ between tires and road. Let $R = R_1 + R_2$ be the total normal reaction and $f = f_1 + f_2$ be the total friction along the incline.
+    </p>
+    <img src="Screenshot_20261224-211550.png" alt="Figure 3.36: A car on a rough banked road" class="note-image">
+    <p><strong>(i) Derivation of Maximum Speed Before Skidding Upward</strong></p>
+    <p>
+        At impending outward skid, limiting friction $f = \mu R$ acts down the slope. Resolving vertically and horizontally:
+    </p>
+    <div class="formula-box">
+        $$R\cos\theta - \mu R\sin\theta = mg \implies R(\cos\theta - \mu\sin\theta) = mg$$
+        $$R\sin\theta + \mu R\cos\theta = \frac{mv_{\max}^2}{r} \implies R(\sin\theta + \mu\cos\theta) = \frac{mv_{\max}^2}{r}$$
+    </div>
+    <p>Dividing the horizontal equation by the vertical equation:</p>
+    <div class="formula-box">
+        $$\frac{v_{\max}^2}{rg} = \frac{\sin\theta + \mu\cos\theta}{\cos\theta - \mu\sin\theta} = \frac{\tan\theta + \mu}{1 - \mu\tan\theta}$$
+        $$v_{\max} = \sqrt{rg\left(\frac{\tan\theta + \mu}{1 - \mu\tan\theta}\right)}$$
+    </div>
+    <p><strong>(ii) Derivation of Minimum Possible Speed Before Skidding Downward</strong></p>
+    <p>
+        At very low speed, the car tends to slide inward (down the slope), so limiting friction $f = \mu R$ acts up the slope:
+    </p>
+    <div class="formula-box">
+        $$R\cos\theta + \mu R\sin\theta = mg \implies R(\cos\theta + \mu\sin\theta) = mg$$
+        $$R\sin\theta - \mu R\cos\theta = \frac{mv_{\min}^2}{r} \implies R(\sin\theta - \mu\cos\theta) = \frac{mv_{\min}^2}{r}$$
+    </div>
+    <p>Dividing the horizontal equation by the vertical equation:</p>
+    <div class="formula-box">
+        $$v_{\min} = \sqrt{rg\left(\frac{\tan\theta - \mu}{1 + \mu\tan\theta}\right)}$$
+    </div>
+    <p><em>Note:</em> If $\mu > \tan\theta$, $v_{\min}$ is real; if $\mu \le \tan\theta$, banking alone prevents inward sliding even at $v = 0$.</p>
+
+    <h4>(c) Car on a Banked Smooth Curved Road</h4>
+    <p>
+        When friction is negligible ($\mu = 0$), only the normal reaction $R$ acts perpendicular to the banked surface.
+    </p>
+    <img src="Screenshot_20261224-211504.png" alt="Figure 3.37: A car on banked smooth road" class="note-image">
+    <p><strong>(i) Derivation of Maximum (Design) Speed Without Skidding</strong></p>
+    <p>
+        Equating vertical and horizontal components of $R$:
+    </p>
+    <div class="formula-box">
+        $$R\cos\theta = mg, \qquad R\sin\theta = \frac{mv^2}{r}$$
+    </div>
+    <p>Dividing gives the ideal banking relation:</p>
+    <div class="formula-box">
+        $$\tan\theta = \frac{v^2}{rg} \implies v = \sqrt{rg\tan\theta}$$
+    </div>
+
+    <div class="section-header">
+        <h3>2. Advanced Physics NECTA-Style Solved Problems</h3>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 1: Toppling vs. Skidding on a Level Rough Curve</h4>
+        <p>
+            A car of track width $a = 1.60\text{ m}$ and center of gravity height $h = 0.85\text{ m}$ rounds a level curve of radius $r = 75\text{ m}$. If the coefficient of static friction is $\mu = 0.65$ (take $g = 9.81\text{ m/s}^2$), determine:
+            <br>(a) The maximum speed before skidding.
+            <br>(b) The maximum speed before toppling, and state which occurs first.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <div class="formula-box">
+            $$v_{\text{skid}} = \sqrt{\mu rg} = \sqrt{0.65 \times 75 \times 9.81} \approx \mathbf{21.8\text{ m/s}}$$
+            $$v_{\text{topple}} = \sqrt{\frac{rga}{2h}} = \sqrt{\frac{75 \times 9.81 \times 1.60}{2 \times 0.85}} \approx \mathbf{29.6\text{ m/s}}$$
+        </div>
+        <p>Because $21.8\text{ m/s} &lt; 29.6\text{ m/s}$, the car <strong>skids before toppling</strong>.</p>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 2: Speed Range on a Banked Rough Highway Curve</h4>
+        <p>
+            A highway curve of radius $120\text{ m}$ is banked at $\theta = 20^\circ$. The coefficient of static friction between tires and pavement is $\mu = 0.30$ (take $g = 9.81\text{ m/s}^2$). Calculate:
+            <br>(a) The maximum safe speed $v_{\max}$.
+            <br>(b) The minimum speed $v_{\min}$ before sliding inward.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <p>Given $\tan 20^\circ \approx 0.3640$:</p>
+        <div class="formula-box">
+            $$v_{\max} = \sqrt{120 \times 9.81 \times \frac{0.3640 + 0.30}{1 - 0.30(0.3640)}} = \sqrt{1177.2 \times \frac{0.6640}{0.8908}} \approx \mathbf{29.6\text{ m/s}}$$
+            $$v_{\min} = \sqrt{120 \times 9.81 \times \frac{0.3640 - 0.30}{1 + 0.30(0.3640)}} = \sqrt{1177.2 \times \frac{0.0640}{1.1092}} \approx \mathbf{8.24\text{ m/s}}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 3: Optimal Banking Angle on a Frictionless Track</h4>
+        <p>
+            A velodrome track has a circular curve of radius $45\text{ m}$ and is designed for cyclists traveling at $14\text{ m/s}$ without relying on friction (take $g = 9.81\text{ m/s}^2$). Calculate:
+            <br>(a) The required banking angle $\theta$.
+            <br>(b) The vertical height difference between the outer and inner edges if the track width is $8.0\text{ m}$.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <div class="formula-box">
+            $$\tan\theta = \frac{14^2}{45 \times 9.81} \approx 0.4440 \implies \theta \approx \mathbf{23.9^\circ}$$
+            $$\Delta y = w\sin\theta = 8.0 \times \sin(23.9^\circ) \approx \mathbf{3.24\text{ m}}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 4: Unbanked vs. Banked Speed Comparison</h4>
+        <p>
+            A $1400\text{ kg}$ vehicle travels around a curve of radius $90\text{ m}$ where $\mu = 0.40$ (take $g = 9.81\text{ m/s}^2$). Find the percentage increase in maximum safe speed when the road is banked at $\theta = 15^\circ$ compared to a level road.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <p>Level road limit: $v_{\text{level}} = \sqrt{\mu rg} = \sqrt{0.40 \times 90 \times 9.81} \approx 18.76\text{ m/s}$.</p>
+        <p>Banked rough road limit ($\tan 15^\circ \approx 0.2679$):</p>
+        <div class="formula-box">
+            $$v_{\text{bank}} = \sqrt{90 \times 9.81 \times \frac{0.2679 + 0.40}{1 - 0.40(0.2679)}} \approx 25.95\text{ m/s}$$
+            $$\text{Percentage increase} = \frac{25.95 - 18.76}{18.76} \times 100\% \approx \mathbf{38.3\%}$$
+        </div>
+    </div>
+
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+
+
+
+
+
+
   <div class="notes-container">
       <div class="topic-header">
           <h2>TOPIC-05: FLUID MECHANICS </h2>
