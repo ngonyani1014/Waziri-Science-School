@@ -1482,10 +1482,188 @@
         <p><strong>Answer:</strong> $R(3, -3)$.</p>
     </div>
 
+
+    <!-- SECTION 1: CONCEPT OF ENLARGEMENT -->
+    <div class="section-header">
+        <h3>1. Concept of Enlargement</h3>
+    </div>
+
+    <p>
+        <strong>Enlargement</strong> (dilation or scaling) is a geometric transformation that changes the size of an
+        object by a constant <strong>scale factor</strong> $k$ relative to a fixed point called the
+        <strong>centre of enlargement</strong>. Unlike reflection, rotation, and translation, enlargement does not
+        generally preserve lengths or area, though it preserves angle measures and geometric similarity.
+    </p>
+
+    <div class="law-quote">
+        For an enlargement with centre $O$ and scale factor $k \neq 0$, every object point $P$ maps to $P'$ such
+        that $\overrightarrow{OP'} = k\,\overrightarrow{OP}$, so $O$, $P$, and $P'$ are collinear and
+        $|OP'| = |k|\,|OP|$.
+    </div>
+
+    <h4>Key Properties of Enlargement</h4>
+    <ul>
+        <li><strong>Collinearity and ray alignment:</strong> Dashed rays from the centre $O$ pass through each object vertex and its corresponding image vertex ($P \to P'$, $Q \to Q'$, $R \to R'$).</li>
+        <li><strong>Parallelism and similarity:</strong> Corresponding sides are parallel ($P'Q' \parallel PQ$, $Q'R' \parallel QR$, $R'P' \parallel RP$), so $\triangle P'Q'R' \sim \triangle PQR$.</li>
+        <li><strong>Effect of the scale factor $k$:</strong>
+            <ul>
+                <li>$k &gt; 1$: Magnified image on the same side of $O$ (as in Figure 7.9 where $k = 2$).</li>
+                <li>$0 &lt; k &lt; 1$: Reduced image on the same side of $O$.</li>
+                <li>$k &lt; 0$: Inverted image on the opposite side of $O$.</li>
+            </ul>
+        </li>
+        <li><strong>Area scaling:</strong> If the object has area $A$, its image has area $A' = k^2 A$.</li>
+    </ul>
+
+    <img src="enlargement.png" alt="Figure 7.9: Geometric enlargement" class="note-image">
+
+    <p>
+        Let $P(x, y)$ be mapped to $P'(x', y')$ by an enlargement with scale factor $k$ about the origin $O(0, 0)$.
+        Using $\overrightarrow{OP'} = k\,\overrightarrow{OP}$:
+    </p>
+    <div class="formula-box">
+        $$\begin{pmatrix} x' \\ y' \end{pmatrix} = k \begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} kx \\ ky \end{pmatrix}$$
+    </div>
+    <p>In $2 \times 2$ matrix form, the enlargement matrix $E_k$ is:</p>
+    <div class="formula-box">
+        $$E_k = \begin{pmatrix} k & 0 \\ 0 & k \end{pmatrix}, \qquad \begin{pmatrix} x' \\ y' \end{pmatrix} = \begin{pmatrix} k & 0 \\ 0 & k \end{pmatrix} \begin{pmatrix} x \\ y \end{pmatrix}$$
+    </div>
+
+    <h4>Step 2: Enlargement About an Arbitrary Centre $C(x_c, y_c)$</h4>
+    <p>
+        Since $\overrightarrow{OP'} = \overrightarrow{OC} + \overrightarrow{CP'}$ and $\overrightarrow{CP'} = k(\overrightarrow{OP} - \overrightarrow{OC})$:
+    </p>
+    <div class="formula-box">
+        $$\begin{pmatrix} x' \\ y' \end{pmatrix} = \begin{pmatrix} x_c \\ y_c \end{pmatrix} + k\left[\begin{pmatrix} x \\ y \end{pmatrix} - \begin{pmatrix} x_c \\ y_c \end{pmatrix}\right]$$
+    </div>
+    <div class="formula-box">
+        $$x' = k(x - x_c) + x_c \qquad \text{and} \qquad y' = k(y - y_c) + y_c$$
+    </div>
+
+    <h4>Step 3: Area Scale Factor &amp; Inverse Enlargement</h4>
+    <p>The determinant of $E_k$ gives the ratio of image area to object area:</p>
+    <div class="formula-box">
+        $$\det(E_k) = k \cdot k - 0 \cdot 0 = k^2 \implies A' = k^2 A$$
+    </div>
+    <p>For enlargement about the origin, the inverse transformation is:</p>
+    <div class="formula-box">
+        $$E_k^{-1} = \begin{pmatrix} \frac{1}{k} & 0 \\ 0 & \frac{1}{k} \end{pmatrix} \implies x = \frac{x'}{k}, \quad y = \frac{y'}{k}$$
+    </div>
+
+    <table class="matching-table">
+        <thead>
+            <tr>
+                <th>Enlargement Type</th>
+                <th>Scale Factor $k$</th>
+                <th>Matrix / Rule</th>
+                <th>Area Ratio ($A'/A$)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Identity</td>
+                <td>$1$</td>
+                <td>$\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}$</td>
+                <td>$1$</td>
+            </tr>
+            <tr>
+                <td>Magnification ($k = 2$)</td>
+                <td>$2$</td>
+                <td>$\begin{pmatrix} 2 & 0 \\ 0 & 2 \end{pmatrix}$</td>
+                <td>$4$</td>
+            </tr>
+            <tr>
+                <td>Contraction</td>
+                <td>$\frac{1}{2}$</td>
+                <td>$\begin{pmatrix} \frac{1}{2} & 0 \\ 0 & \frac{1}{2} \end{pmatrix}$</td>
+                <td>$\frac{1}{4}$</td>
+            </tr>
+            <tr>
+                <td>Inverted enlargement</td>
+                <td>$-3$</td>
+                <td>$\begin{pmatrix} -3 & 0 \\ 0 & -3 \end{pmatrix}$</td>
+                <td>$9$</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- SECTION 3: FOUR NECTA EXAMINATION STYLE SOLVED PROBLEMS -->
+    <div class="section-header">
+        <h3>3. Four NECTA Examination Style Solved Problems</h3>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 1: Image of a Point Under Enlargement About the Origin</h4>
+        <p>
+            <strong>Question:</strong> Find the image of $A(-3, 4)$ under an enlargement with scale factor $k = 2.5$
+            about the origin.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <div class="formula-box">
+            $$\begin{pmatrix} x' \\ y' \end{pmatrix} = \begin{pmatrix} 2.5 & 0 \\ 0 & 2.5 \end{pmatrix} \begin{pmatrix} -3 \\ 4 \end{pmatrix} = \begin{pmatrix} -7.5 \\ 10 \end{pmatrix}$$
+        </div>
+        <p><strong>Answer:</strong> $A'(-7.5, 10)$.</p>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 2: Enlargement About a Non-Origin Centre</h4>
+        <p>
+            <strong>Question:</strong> Find the image of $P(5, 1)$ under an enlargement with centre $C(1, 3)$ and
+            scale factor $k = -2$.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <div class="formula-box">
+            $$\begin{pmatrix} x' \\ y' \end{pmatrix} = \begin{pmatrix} 1 \\ 3 \end{pmatrix} + (-2)\left[\begin{pmatrix} 5 \\ 1 \end{pmatrix} - \begin{pmatrix} 1 \\ 3 \end{pmatrix}\right] = \begin{pmatrix} 1 \\ 3 \end{pmatrix} - 2\begin{pmatrix} 4 \\ -2 \end{pmatrix} = \begin{pmatrix} -7 \\ 7 \end{pmatrix}$$
+        </div>
+        <p><strong>Answer:</strong> $P'(-7, 7)$.</p>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 3: Finding the Centre and Scale Factor of Enlargement</h4>
+        <p>
+            <strong>Question:</strong> An enlargement maps $B(2, 1)$ onto $B'(8, 7)$ and $D(4, 2)$ onto $D'(14, 9)$.
+            Find the scale factor $k$ and the coordinates of the centre of enlargement $C$.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <div class="formula-box">
+            $$\overrightarrow{BD} = \begin{pmatrix} 4 - 2 \\ 2 - 1 \end{pmatrix} = \begin{pmatrix} 2 \\ 1 \end{pmatrix}, \qquad \overrightarrow{B'D'} = \begin{pmatrix} 14 - 8 \\ 9 - 7 \end{pmatrix} = \begin{pmatrix} 6 \\ 2 \end{pmatrix}$$
+        </div>
+        <p>Comparing horizontal components gives $2k = 6 \implies k = 3$. Now solve for $C(x_c, y_c)$ using $\overrightarrow{OB'} = \overrightarrow{OC} + k(\overrightarrow{OB} - \overrightarrow{OC})$:</p>
+        <div class="formula-box">
+            $$\begin{pmatrix} 8 \\ 7 \end{pmatrix} = (1 - 3)\begin{pmatrix} x_c \\ y_c \end{pmatrix} + 3\begin{pmatrix} 2 \\ 1 \end{pmatrix} \implies -2\begin{pmatrix} x_c \\ y_c \end{pmatrix} = \begin{pmatrix} 2 \\ 4 \end{pmatrix} \implies \begin{pmatrix} x_c \\ y_c \end{pmatrix} = \begin{pmatrix} -1 \\ -2 \end{pmatrix}$$
+        </div>
+        <p><strong>Answer:</strong> Scale factor $k = 3$ and centre of enlargement $C(-1, -2)$.</p>
+    </div>
+
+    <div class="example-box">
+        <h4>Problem 4: Area of Image and Equation of a Transformed Line</h4>
+        <p>
+            <strong>Question:</strong> A triangle of area $12\text{ cm}^2$ undergoes an enlargement about the origin with
+            matrix $E = \begin{pmatrix} -3 & 0 \\ 0 & -3 \end{pmatrix}$. (a) Find the area of its image.
+            (b) Find the image equation of the line $2x + 5y = 10$.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <p>(a) Since $k = -3$, the area scale factor is $k^2 = (-3)^2 = 9$:</p>
+        <div class="formula-box">
+            $$\text{Area}' = 9 \times 12 = 108\text{ cm}^2$$
+        </div>
+        <p>(b) Since $x' = -3x$ and $y' = -3y$, we have $x = -\frac{x'}{3}$ and $y = -\frac{y'}{3}$. Substituting into $2x + 5y = 10$:</p>
+        <div class="formula-box">
+            $$2\left(-\frac{x'}{3}\right) + 5\left(-\frac{y'}{3}\right) = 10 \implies -2x' - 5y' = 30 \implies 2x + 5y = -30$$
+        </div>
+        <p><strong>Answer:</strong> (a) $108\text{ cm}^2$; (b) $2x + 5y = -30$.</p>
+    </div>
+
+
+
     
 
-</body>
-</html>
+
+
+
+    
+    
+
 
     
 
