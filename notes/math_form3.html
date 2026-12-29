@@ -1,1 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mathematics Form 4 Notes</title>
+    <link rel="stylesheet" href="physics_form2.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<div class="notes-container">
+          <!-- Topic Header -->
+        <div class="topic-header">
+            <h2>TOPIC-03:LINEAR PROGRAMMING</h2>
+            <h3>3.1:Concept of Linear programming </h3>
+        </div>
+        <p>
+            <strong>Linear Programming (LP)</strong> is a mathematical technique used to find the best possible outcome (such as maximum profit or minimum cost) in a mathematical model whose requirements are represented by linear relationships.
+        </p>
+        <div class="law-quote">
+            "Linear programming is the method of optimizing (maximizing or minimizing) a linear objective function subject to a set of linear inequalities or equations called constraints."
+        </div>
+        <p>
+            It is widely used in business, economics, manufacturing, transportation, and agriculture to allocate limited resources (such as time, labour, raw materials, and capital) efficiently.
+        </p>
 
+        <!-- Section 2: Formulation of Linear Programming Problems -->
+        <div class="section-header">
+            <h3>3.2:Formulation of Linear Programming Problems</h3>
+        </div>
+        <p>
+            To solve a real-world problem using linear programming, the word problem must first be translated into a mathematical model. A standard LP model consists of four key components:
+        </p>
+
+        <h4>(i) Decision Variables</h4>
+        <p>
+            Decision variables are the unknown quantities that the decision-maker wants to determine in order to achieve the optimal outcome. They are usually denoted by letters such as $x$ and $y$.
+        </p>
+        <div class="formula-box">
+            Let $x =$ number of units of Product A, &nbsp; $y =$ number of units of Product B.
+        </div>
+        <h4>(ii) Constraints</h4>
+        <p>
+            Constraints are the restrictions or limitations on the available resources (e.g., maximum machine hours, minimum nutritional requirements, or limited budget). They are expressed mathematically as linear inequalities ($\le$ or $\ge$) or equations ($=$).
+        </p>
+        <ul>
+            <li><strong>At most / Maximum / Available:</strong> Use $\le$ (e.g., $a_1x + b_1y \le c_1$).</li>
+            <li><strong>At least / Minimum / Required:</strong> Use $\ge$ (e.g., $a_2x + b_2y \ge c_2$).</li>
+        </ul>
+
+        <h4>(iii) Non-Negativity Constraints</h4>
+        <p>
+            In practical situations, quantities such as products manufactured, hours worked, or litres mixed cannot be negative. Therefore, all decision variables must be greater than or equal to zero:
+        </p>
+        <div class="formula-box">
+            $$x \ge 0, \quad y \ge 0$$
+        </div>
+
+        <h4>(iv) Objective Function</h4>
+        <p>
+            The objective function is the linear equation that represents the goal to be <strong>maximized</strong> (e.g., profit, revenue, output) or <strong>minimized</strong> (e.g., cost, time, waste). It is typically written as:
+        </p>
+        <div class="formula-box">
+            $$\text{Maximize or Minimize } Z = ax + by$$
+        </div>
+
+        <!-- Section 3: NECTA Examination Style Solved Problems -->
+        
+            <h4>Examples</h4>
+
+        <!-- Problem 1 -->
+        <div class="example-box">
+            <h4>Example-1</h4>
+            <p>
+                A manufacturer produces two types of products, $P_1$ and $P_2$, using machine and labour hours as summarized in the table below:
+            </p>
+            <table class="matching-table">
+                <thead>
+                    <tr>
+                        <th>Products</th>
+                        <th>Machine (hrs)</th>
+                        <th>Labour (hrs)</th>
+                        <th>Profit (Tshs)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>$P_1$</td>
+                        <td>1.5</td>
+                        <td>2.5</td>
+                        <td>1,600</td>
+                    </tr>
+                    <tr>
+                        <td>$P_2$</td>
+                        <td>2</td>
+                        <td>1</td>
+                        <td>1,280</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Available hours</strong></td>
+                        <td><strong>300</strong></td>
+                        <td><strong>240</strong></td>
+                        <td>—</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p><strong>Question:</strong> Formulate the linear programming problem and determine the number of units of $P_1$ and $P_2$ to produce in order to maximize profit.</p>
+            <p><strong>Solution:</strong></p>
+            <ol>
+                <li><strong>Decision variables:</strong> Let $x$ be the number of units of $P_1$ and $y$ be the number of units of $P_2$.</li>
+                <li><strong>Objective function:</strong> Maximize $Z = 1600x + 1280y$.</li>
+                <li><strong>Constraints:</strong>
+                    <ul>
+                        <li>Machine hours: $1.5x + 2y \le 300 \implies 3x + 4y \le 600$</li>
+                        <li>Labour hours: $2.5x + y \le 240 \implies 5x + 2y \le 480$</li>
+                        <li>Non-negativity: $x \ge 0,\; y \ge 0$</li>
+                    </ul>
+                </li>
+                <img src="Screenshot_20261229-114509.png" alt="Table showing Vitamin A and B contents and cost per litre for drinks D1 and D2" class="note-image">
+                <li><strong>Intersection (Boundary lines):</strong>
+                    <div class="formula-box">
+                        $$3x + 4y = 600 \quad \text{and} \quad 5x + 2y = 480$$
+                        Multiply the second equation by 2: $10x + 4y = 960$. Subtract the first equation:
+                        $$7x = 360 \implies x = \frac{360}{7} \approx 51.43$$
+                        Substitute $x$ into $3x + 4y = 600$:
+                        $$y = \frac{600 - 3(360/7)}{4} = \frac{780}{7} \approx 111.43$$
+                    </div>
+                </li>
+                <li><strong>Corner Point Evaluation:</strong>
+                    <ul>
+                        <li>$O(0, 0)$: $Z = 0$</li>
+                        <li>$A(96, 0)$: $Z = 1600(96) + 0 = \text{Tshs } 153,600$</li>
+                        <li>$B(51.43, 111.43)$: $Z = 1600(360/7) + 1280(780/7) = \text{Tshs } 224,914.29$</li>
+                        <li>$C(0, 150)$: $Z = 0 + 1280(150) = \text{Tshs } 192,000$</li>
+                    </ul>
+                </li>
+            </ol>
+            <p><strong>Conclusion:</strong> To maximize profit, produce approximately <strong>51 units of $P_1$</strong> and <strong>111 units of $P_2$</strong> (exact vertex $(51.43, 111.43)$ gives a maximum profit of <strong>Tshs 224,914.29</strong>).</p>
+        </div>
+
+        <!-- Problem 2 -->
+        <div class="example-box">
+            <h4>Example-2</h4>
+            <p>
+                A workshop hires two tailors, Tailor A and Tailor B, to sew shirts and pairs of trousers. Their daily outputs, minimum requirements, and daily labour costs are given below:
+            </p>
+            <table class="matching-table">
+                <thead>
+                    <tr>
+                        <th>Products</th>
+                        <th>Tailor A</th>
+                        <th>Tailor B</th>
+                        <th>Minimum requirements</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Shirts</td>
+                        <td>6</td>
+                        <td>10</td>
+                        <td>60</td>
+                    </tr>
+                    <tr>
+                        <td>Pair of trousers</td>
+                        <td>4</td>
+                        <td>4</td>
+                        <td>32</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Labour cost per day (Tshs)</strong></td>
+                        <td><strong>80,000</strong></td>
+                        <td><strong>100,000</strong></td>
+                        <td>—</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p><strong>Question:</strong> Find the number of days each tailor should work to minimize the total labour cost.</p>
+            <p><strong>Solution:</strong></p>
+            <ol>
+                <li><strong>Decision variables:</strong> Let $x$ be the number of days Tailor A works and $y$ be the number of days Tailor B works.</li>
+                <li><strong>Objective function:</strong> Minimize $C = 80,000x + 100,000y$.</li>
+                <li><strong>Constraints:</strong>
+                    <ul>
+                        <li>Shirts: $6x + 10y \ge 60 \implies 3x + 5y \ge 30$</li>
+                        <li>Trousers: $4x + 4y \ge 32 \implies x + y \ge 8$</li>
+                        <li>Non-negativity: $x \ge 0,\; y \ge 0$</li>
+                    </ul>
+                </li>
+                <img src="Screenshot_261229-114509.png" alt="Table showing Vitamin A and B contents and cost per litre for drinks D1 and D2" class="note-image">
+                <li><strong>Intersection of boundary lines:</strong>
+                    <div class="formula-box">
+                        $$3x + 5y = 30 \quad \text{and} \quad x + y = 8 \implies y = 8 - x$$
+                        $$3x + 5(8 - x) = 30 \implies 40 - 2x = 30 \implies 2x = 10 \implies x = 5,\; y = 3$$
+                    </div>
+                </li>
+                <li><strong>Corner Point Evaluation (Unbounded region above the lines):</strong>
+                    <ul>
+                        <li>$A(10, 0)$: $C = 80,000(10) + 0 = \text{Tshs } 800,000$</li>
+                        <li>$B(5, 3)$: $C = 80,000(5) + 100,000(3) = 400,000 + 300,000 = \text{Tshs } 700,000$</li>
+                        <li>$C(0, 8)$: $C = 0 + 100,000(8) = \text{Tshs } 800,000$</li>
+                    </ul>
+                </li>
+            </ol>
+            <p><strong>Conclusion:</strong> To minimize cost, <strong>Tailor A should work 5 days</strong> and <strong>Tailor B should work 3 days</strong> for a minimum total labour cost of <strong>Tshs 700,000</strong>.</p>
+        </div>
+
+        <!-- Problem 3 -->
+        <div class="example-box">
+            <h4>Example-1</h4>
+            <p>
+                Two nutritional drinks, $D_1$ and $D_2$, contain vitamins A and B as shown in the table below:
+            </p>
+            <table class="matching-table">
+                <thead>
+                    <tr>
+                        <th>Vitamin</th>
+                        <th>$D_1$</th>
+                        <th>$D_2$</th>
+                        <th>Minimum requirements (Units)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>A</td>
+                        <td>3</td>
+                        <td>4</td>
+                        <td>8</td>
+                    </tr>
+                    <tr>
+                        <td>B</td>
+                        <td>5</td>
+                        <td>2</td>
+                        <td>11</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Cost (Tshs) per litre</strong></td>
+                        <td><strong>8,880</strong></td>
+                        <td><strong>11,840</strong></td>
+                        <td>—</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p><strong>Question:</strong> Determine the number of litres of each drink to buy in order to minimize the total cost while meeting the minimum vitamin requirements.</p>
+            <p><strong>Solution:</strong></p>
+            <ol>
+                <li><strong>Decision variables:</strong> Let $x$ be the number of litres of drink $D_1$ and $y$ be the number of litres of drink $D_2$.</li>
+                <li><strong>Objective function:</strong> Minimize $C = 8,880x + 11,840y$.</li>
+                <li><strong>Constraints:</strong>
+                    <ul>
+                        <li>Vitamin A: $3x + 4y \ge 8$</li>
+                        <li>Vitamin B: $5x + 2y \ge 11$</li>
+                        <li>Non-negativity: $x \ge 0,\; y \ge 0$</li>
+                    </ul>
+                </li>
+                <img src="Screenshot_20261229-1109.png" alt="Table showing Vitamin A and B contents and cost per litre for drinks D1 and D2" class="note-image">
+                <li><strong>Intersection of boundary lines:</strong>
+                    <div class="formula-box">
+                        $$3x + 4y = 8 \quad \text{and} \quad 5x + 2y = 11$$
+                        Multiply the second equation by 2: $10x + 4y = 22$. Subtract the first equation:
+                        $$7x = 14 \implies x = 2$$
+                        Substitute $x = 2$ into $3x + 4y = 8$:
+                        $$6 + 4y = 8 \implies y = 0.5$$
+                    </div>
+                </li>
+                <li><strong>Corner Point Evaluation:</strong>
+                    <ul>
+                        <li>$A(8/3, 0) \approx (2.67, 0)$: $C = 8,880(8/3) = \text{Tshs } 23,680$</li>
+                        <li>$B(2, 0.5)$: $C = 8,880(2) + 11,840(0.5) = 17,760 + 5,920 = \text{Tshs } 23,680$</li>
+                        <li>$C(0, 5.5)$: $C = 11,840(5.5) = \text{Tshs } 65,120$</li>
+                    </ul>
+                </li>
+            </ol>
+            <p><strong>Conclusion:</strong> The minimum cost is <strong>Tshs 23,680</strong>, which is achieved at both $B(2, 0.5)$ (2 litres of $D_1$ and 0.5 litres of $D_2$) and $A(2.67, 0)$ (2.67 litres of $D_1$ and 0 litres of $D_2$).</p>
+        </div>
+
+        <!-- Problem 4 -->
+        <div class="example-box">
+            <h4>Problem 4: Production Profit Maximization (Chairs and Tables)</h4>
+            <p>
+                A carpenter makes chairs and tables. Each chair requires 4 units of wood and 3 hours of labour, while each table requires 6 units of wood and 2 hours of labour. The carpenter has 120 units of wood and 60 hours of labour available. If the profit is Tshs 20,000 per chair and Tshs 30,000 per table, how many of each should be made to maximize profit?
+            </p>
+            <p><strong>Solution:</strong></p>
+            <ol>
+                <li><strong>Decision variables:</strong> Let $x$ be the number of chairs and $y$ be the number of tables.</li>
+                <li><strong>Objective function:</strong> Maximize $Z = 20,000x + 30,000y$.</li>
+                <li><strong>Constraints:</strong>
+                    <ul>
+                        <li>Wood: $4x + 6y \le 120 \implies 2x + 3y \le 60$</li>
+                        <li>Labour: $3x + 2y \le 60$</li>
+                        <li>Non-negativity: $x \ge 0,\; y \ge 0$</li>
+                    </ul>
+                </li>
+                <img src="Screenshot_20261229-1149.png" alt="Table showing Vitamin A and B contents and cost per litre for drinks D1 and D2" class="note-image">
+                <li><strong>Intersection of boundary lines:</strong>
+                    <div class="formula-box">
+                        $$2x + 3y = 60 \quad \text{and} \quad 3x + 2y = 60$$
+                        Multiply the first by 2 ($4x + 6y = 120$) and the second by 3 ($9x + 6y = 180$). Subtract:
+                        $$5x = 60 \implies x = 12$$
+                        Substitute $x = 12$ into $2x + 3y = 60$:
+                        $$24 + 3y = 60 \implies 3y = 36 \implies y = 12$$
+                    </div>
+                </li>
+                <li><strong>Corner Point Evaluation:</strong>
+                    <ul>
+                        <li>$O(0, 0)$: $Z = 0$</li>
+                        <li>$A(20, 0)$: $Z = 20,000(20) = \text{Tshs } 400,000$</li>
+                        <li>$B(12, 12)$: $Z = 20,000(12) + 30,000(12) = 240,000 + 360,000 = \text{Tshs } 600,000$</li>
+                        <li>$C(0, 20)$: $Z = 30,000(20) = \text{Tshs } 600,000$</li>
+                    </ul>
+                </li>
+            </ol>
+            <p><strong>Conclusion:</strong> The maximum profit is <strong>Tshs 600,000</strong>, achieved by making <strong>12 chairs and 12 tables</strong> (or <strong>0 chairs and 20 tables</strong>, or any integer point on the segment joining them).</p>
+        </div>
+
+  
+  
+ 
+    
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <script src="physics_form2.js"></script>
+</body>
+</html>
+ 
