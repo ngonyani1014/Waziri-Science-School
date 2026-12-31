@@ -317,7 +317,132 @@ window.downloadNotesPDF = function downloadNotesPDF(button) {
     const title = containers[0]?.getAttribute('data-pdf-title') || 'Physics_Notes';
     downloadPdfDirect(target, makePdfFileName(title, 'Physics_Notes'), button);
 };
+window.setPrintTopic = function () {};
 
+window.printSelectedTopic = async function (button) {
+    const select = document.getElementById('topicPrintSelect');
+    const choice = select ? select.value : 'all';
+
+    let sources = [];
+    let title = 'Physics_Notes';
+
+    if (choice === 'all') {
+        const allNotes = document.getElementById('allNotes');
+        if (allNotes) {
+            const containers = Array.from(allNotes.querySelectorAll('.notes-container'));
+            sources = containers.length ? containers : [allNotes];
+        } else {
+            sources = Array.from(document.querySelectorAll('.notes-container'));
+        }
+        title = sources[0]?.getAttribute('data-pdf-title') || 'All_Physics_Notes';
+    } else {
+        const code = choice.trim().toUpperCase(); // e.g. TOPIC-05
+        const heading = Array.from(document.querySelectorAll('.topic-header h2'))
+            .find((h) => h.textContent.toUpperCase().includes(code));
+
+        if (!heading) {
+            alert(code + ' was not found.');
+            return;
+        }
+
+        const container = heading.closest('.notes-container');
+        if (!container) {
+            alert('Notes container for ' + code + ' was not found.');
+            return;
+        }
+
+        sources = [container];
+        title = container.getAttribute('data-pdf-title') || code;
+    }
+
+    if (!sources.length) {
+        alert('No notes found to download.');
+        return;
+    }
+
+    // Keep MathJax SVG + normal-weight formula styling inside the export stage
+    const stageStyle = document.getElementById('pdf-export-mathjax-fix');
+    if (!stageStyle) {
+        const style = document.createElement('style');
+        style.id = 'pdf-export-mathjax-fix';
+        style.textContent = `
+            .pdf-export-stage .notes-container {
+                max-width: 1000px !important;
+                padding: 10px 12px !important;
+            }
+            .pdf-export-stage mjx-container,
+            .pdf-export-stage mjx-container * {
+                font-weight: 400 !important;
+            }
+        `;
+        document.head.appendChild(style);
+    }
+
+    await downloadPdfDirect(sources, makePdfFileName(title, 'Physics_Notes'), button);
+};
+window.setPrintTopic = function () {};
+
+window.printSelectedTopic = async function (button) {
+    const select = document.getElementById('topicPrintSelect');
+    const choice = select ? select.value : 'all';
+
+    let sources = [];
+    let title = 'Physics_Notes';
+
+    if (choice === 'all') {
+        const allNotes = document.getElementById('allNotes');
+        if (allNotes) {
+            const containers = Array.from(allNotes.querySelectorAll('.notes-container'));
+            sources = containers.length ? containers : [allNotes];
+        } else {
+            sources = Array.from(document.querySelectorAll('.notes-container'));
+        }
+        title = sources[0]?.getAttribute('data-pdf-title') || 'All_Physics_Notes';
+    } else {
+        const code = choice.trim().toUpperCase(); // e.g. TOPIC-05
+        const heading = Array.from(document.querySelectorAll('.topic-header h2'))
+            .find((h) => h.textContent.toUpperCase().includes(code));
+
+        if (!heading) {
+            alert(code + ' was not found.');
+            return;
+        }
+
+        const container = heading.closest('.notes-container');
+        if (!container) {
+            alert('Notes container for ' + code + ' was not found.');
+            return;
+        }
+
+        sources = [container];
+        title = container.getAttribute('data-pdf-title') || code;
+    }
+
+    if (!sources.length) {
+        alert('No notes found to download.');
+        return;
+    }
+
+    // Keep MathJax SVG + normal-weight formula styling inside the export stage
+    const stageStyle = document.getElementById('pdf-export-mathjax-fix');
+    if (!stageStyle) {
+        const style = document.createElement('style');
+        style.id = 'pdf-export-mathjax-fix';
+        style.textContent = `
+            .pdf-export-stage .notes-container {
+                max-width: 1000px !important;
+                padding: 10px 12px !important;
+            }
+            .pdf-export-stage mjx-container,
+            .pdf-export-stage mjx-container * {
+                font-weight: 400 !important;
+            }
+        `;
+        document.head.appendChild(style);
+    }
+
+    await downloadPdfDirect(sources, makePdfFileName(title, 'Physics_Notes'), button);
+};
 document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('.solution-toggle, .toggle-sol-btn').forEach((btn) => {
         if (!btn.hasAttribute('aria-expanded')) {
