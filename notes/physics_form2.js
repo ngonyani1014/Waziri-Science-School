@@ -142,11 +142,22 @@ function ensureFastPrintStyles() {
             .topic-action-row,
             .solution-toggle,
             .toggle-sol-btn,
-            .quick-print-btn {
-                display: none !important;
-            }
+            .quick-print-btn,
             .notes-container.print-hidden {
                 display: none !important;
+            }
+            body, .notes-container {
+                width: 100% !important;
+                max-width: 100% !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                box-shadow: none !important;
+            }
+            img, svg, mjx-container {
+                max-width: 100% !important;
+                height: auto !important;
+                break-inside: avoid;
+                page-break-inside: avoid;
             }
             mjx-container,
             mjx-container * {
@@ -157,28 +168,46 @@ function ensureFastPrintStyles() {
     document.head.appendChild(style);
 }
 
-// Fast native print (instant, crisp MathJax SVG, no DOM cloning or html2canvas)
-window.quickPrintNotes = function quickPrintNotes(button) {
-    ensureFastPrintStyles();
+function runNativePrintWithCleanup(button, cleanupFn) {
     const oldHTML = button ? button.innerHTML : '';
     if (button) {
         button.disabled = true;
         button.textContent = 'Opening...';
     }
 
-    const restore = setSolutionsOpen(document, true);
-
-    requestAnimationFrame(() => {
+    let cleaned = false;
+    const finish = () => {
+        if (cleaned) return;
+        cleaned = true;
+        window.removeEventListener('afterprint', finish);
         try {
-            window.print();
+            cleanupFn();
         } finally {
-            restore();
             if (button) {
                 button.disabled = false;
                 button.innerHTML = oldHTML;
             }
         }
-    });
+    };
+
+    window.addEventListener('afterprint', finish, { once: true });
+
+    setTimeout(() => {
+        try {
+            window.print();
+        } catch (_) {
+            finish();
+        }
+        setTimeout(finish, 15000);
+    }, 60);
+}
+
+window.quickPrintNotes = function quickPrintNotes(button) {
+    ensureFastPrintStyles();
+    const totalSolutions = document.querySelectorAll('.solution-content, .solution-box').length;
+    const restoreSolutions = totalSolutions <= 25 ? setSolutionsOpen(document, true) : () => {};
+
+    runNativePrintWithCleanup(button, restoreSolutions);
 };
 
 window.setPrintTopic = function setPrintTopic(topic) {
@@ -197,20 +226,20 @@ window.printSelectedTopic = function printSelectedTopic(button) {
         return;
     }
 
+    let targetContainer = null;
     const hiddenContainers = [];
 
     if (choice !== 'all') {
-        const code = choice.toUpperCase(); // e.g. TOPIC-05
+        const code = choice.toUpperCase();
         const targetHeading = Array.from(document.querySelectorAll('.topic-header h2'))
             .find((h) => h.textContent.toUpperCase().includes(code));
 
-        const targetContainer = targetHeading ? targetHeading.closest('.notes-container') : null;
+        targetContainer = targetHeading ? targetHeading.closest('.notes-container') : null;
         if (!targetContainer) {
             alert(code + ' was not found.');
             return;
         }
 
-        // Hide unselected topics with CSS instead of cloning the whole page
         containers.forEach((c) => {
             if (c !== targetContainer) {
                 c.classList.add('print-hidden');
@@ -219,30 +248,13 @@ window.printSelectedTopic = function printSelectedTopic(button) {
         });
     }
 
-    const oldHTML = button ? button.innerHTML : '';
-    if (button) {
-        button.disabled = true;
-        button.textContent = 'Opening...';
-    }
+    const scope = targetContainer || document;
+    const solCount = scope.querySelectorAll('.solution-content, .solution-box').length;
+    const restoreSolutions = solCount <= 25 ? setSolutionsOpen(scope, true) : () => {};
 
-    const scope =
-        choice === 'all'
-            ? document
-            : containers.find((c) => !c.classList.contains('print-hidden')) || document;
-    const restoreSolutions = setSolutionsOpen(scope, true);
-
-    // Let browser paint button state once, then open print/Save-as-PDF immediately
-    requestAnimationFrame(() => {
-        try {
-            window.print();
-        } finally {
-            restoreSolutions();
-            hiddenContainers.forEach((c) => c.classList.remove('print-hidden'));
-            if (button) {
-                button.disabled = false;
-                button.innerHTML = oldHTML;
-            }
-        }
+    runNativePrintWithCleanup(button, () => {
+        restoreSolutions();
+        hiddenContainers.forEach((c) => c.classList.remove('print-hidden'));
     });
 };
 
@@ -291,14 +303,12 @@ document.addEventListener('DOMContentLoaded', () => {
                     }
                 });
 
-                const restoreSolutions = setSolutionsOpen(container, true);
-                requestAnimationFrame(() => {
-                    try {
-                        window.print();
-                    } finally {
-                        restoreSolutions();
-                        hidden.forEach((c) => c.classList.remove('print-hidden'));
-                    }
+                const solCount = container.querySelectorAll('.solution-content, .solution-box').length;
+                const restoreSolutions = solCount <= 25 ? setSolutionsOpen(container, true) : () => {};
+
+                runNativePrintWithCleanup(btn, () => {
+                    restoreSolutions();
+                    hidden.forEach((c) => c.classList.remove('print-hidden'));
                 });
             });
         }
