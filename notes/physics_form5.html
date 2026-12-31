@@ -16,9 +16,14 @@
         <option value="topic-05">TOPIC-05: Fluid Mechanics</option>
         <option value="topic-07">TOPIC-07: Oscillations and Waves</option>
     </select>
-    <button type="button" class="quick-print-btn" onclick="printSelectedTopic(this)">
-        Print/download
-    </button>
+  <button type="button" class="quick-print-btn" onclick="printSelectedTopic(this)">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none"
+         stroke="currentColor" stroke-width="2.4"
+         stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 3v12M7 10l5 5 5-5M5 21h14"/>
+    </svg>
+    <span>Print / Save PDF</span>
+</button>
 </div>
 
 
@@ -26,7 +31,7 @@
 
 <div class="notes-container">
     <div class="section-header">
-        <h3>3.4: Concept of Uniform Circular Motion</h3>
+        <h3>3.4:Uniform Circular Motion</h3>
     </div>
     <p>
         <strong>Uniform circular motion</strong> is the motion of an object traveling along a circular path of constant radius at a constant speed. Even though the magnitude of the velocity (speed) remains constant, the <em>direction</em> of the velocity vector is continuously changing as it remains tangent to the circle at every point.
@@ -39,10 +44,7 @@
     </div>
     <img src="Screenshot_20261224-141709.png" alt="Figure 3.28: Forces in uniform circular motion" class="note-image">
 
-    <div class="section-header">
-        <h3>2. Key Derivations</h3>
-    </div>
-
+        <h4>2. Key Derivations</h4>
     <h4>(i) Angular Displacement ($\theta$)</h4>
     <p>
         Consider a body moving along a circular path of radius $r$ from point $A$ to point $B$, covering an arc length $l$ in time $t$. The <strong>angular displacement</strong> $\theta$ is the angle subtended by the arc at the center $O$ of the circle.
@@ -109,9 +111,7 @@
     </p>
     <img src="Screenshot_20261224-141914.png" alt="Figure 3.31: Tangential and radial acceleration" class="note-image">
     
-    <div class="section-header">
-        <h3>1. Motion in a Horizontal Circle</h3>
-    </div>
+        <h4>1. Motion in a Horizontal Circle</h4>
     <p>
         In <strong>horizontal circular motion</strong>, a body of mass $m$ moves at constant speed $v$ around a horizontal circular path of radius $r$ centered at $O$. Because the motion is strictly horizontal, gravitational weight ($mg$) and normal reaction ($N$) act vertically and balance each other, leaving the horizontal inward force to supply the entire centripetal force.
     </p>
@@ -125,10 +125,7 @@
         "In horizontal circular motion, vertical forces are in equilibrium while the net horizontal radial force equals the centripetal force."
     </div>
     <img src="Screenshot_20261224-183231.png" alt="Figure 3.32: Motion in a horizontal circle" class="note-image">
-
-    <div class="section-header">
-        <h3>2. Derivation: Period of Revolution of a Conical Pendulum</h3>
-    </div>
+        <h4>Derivation: Period of Revolution of a Conical Pendulum</h4>
     <p>
         A <strong>conical pendulum</strong> consists of a bob of mass $m$ suspended from a fixed support $B$ by a light inextensible string of length $l$, revolving in a horizontal circle of radius $r$ about center $O$ while the string maintains a constant angle $\theta$ with the vertical.
     </p>
@@ -152,13 +149,10 @@
     <div class="formula-box">
         $$\left(\frac{2\pi}{T_p}\right)^2 = \frac{g}{l\cos\theta} \implies T_p = 2\pi\sqrt{\frac{l\cos\theta}{g}} = 2\pi\sqrt{\frac{h}{g}}$$
     </div>
-
-    <div class="section-header">
-        <h3>3. Advanced Physics NECTA-Style Solved Problems</h3>
-    </div>
+        <h4>Solved examples </h4>
 
     <div class="example-box">
-        <h4>Problem 1: Horizontal Circular Motion on a Smooth Surface</h4>
+        <h4>Example-1</h4>
         <p>
             A $0.60\text{ kg}$ puck is attached to a string of length $0.75\text{ m}$ and moves in a horizontal circle on a frictionless table at $90\text{ revolutions per minute}$. Calculate:
             <br>(a) The angular velocity $\omega$ and linear speed $v$ of the puck.
@@ -176,7 +170,7 @@
     </div>
 
     <div class="example-box">
-        <h4>Problem 2: Period and Angle of a Conical Pendulum</h4>
+        <h4>Example-2</h4>
         <p>
             A conical pendulum has a string of length $1.20\text{ m}$ and revolves with a period of $1.80\text{ s}$ (take $g = 9.81\text{ m/s}^2$). Determine:
             <br>(a) The angle $\theta$ the string makes with the vertical.
@@ -193,7 +187,7 @@
     </div>
 
     <div class="example-box">
-        <h4>Problem 3: Tension and Speed in a Conical Pendulum</h4>
+        <h4>Example-3</h4>
         <p>
             A $0.35\text{ kg}$ bob swings as a conical pendulum on a cord of length $0.90\text{ m}$ inclined at $25^\circ$ to the vertical (take $g = 9.81\text{ m/s}^2$). Calculate:
             <br>(a) The tension in the cord.
@@ -210,7 +204,7 @@
     </div>
 
     <div class="example-box">
-        <h4>Problem 4: Maximum Safe Speed on a Banked Curve (Conical Pendulum Analogy)</h4>
+        <h4>Example-4</h4>
         <p>
             An aircraft flies in a horizontal circle of radius $1.50\text{ km}$ at a constant speed of $120\text{ m/s}$ (take $g = 9.81\text{ m/s}^2$). Calculate:
             <br>(a) The required bank angle $\theta$ (ignoring aerodynamic drag).
@@ -224,15 +218,9 @@
         <div class="formula-box">
             $$T_p = \frac{2\pi r}{v} = \frac{2\pi \times 1500}{120} \approx \mathbf{78.5\text{ s}}$$
         </div>
-    </div>
-
-
-    <div class="section-header">
-        <h3>3. Advanced Physics NECTA-Style Solved Problems</h3>
-    </div>
-
-    <div class="example-box">
-        <h4>Problem 1: Motion in a Horizontal Circle</h4>
+        </div>
+        <div class="example-box">
+        <h4>Example-5</h4>
         <p>
             A stone of mass $0.5\text{ kg}$ is tied to one end of a light inextensible string of length $1.2\text{ m}$ and whirled in a horizontal circle on a smooth frictionless table at a constant angular speed. If the maximum tension the string can withstand before breaking is $150\text{ N}$, calculate:
             <br>(a) The maximum linear speed the stone can attain.
@@ -253,7 +241,7 @@
     </div>
 
     <div class="example-box">
-        <h4>Problem 2: The Conical Pendulum</h4>
+        <h4>Example-6</h4>
         <p>
             A small bob of mass $0.2\text{ kg}$ is suspended from a fixed point $B$ by a light string of length $l = 1.0\text{ m}$. The bob moves in a horizontal circle of radius $r$ such that the string makes a constant angle $\theta = 30^\circ$ with the vertical. (Take $g = 9.81\text{ m/s}^2$). Calculate:
             <br>(a) The tension $T$ in the string.
@@ -278,7 +266,7 @@
     </div>
 
     <div class="example-box">
-        <h4>Problem 3: Motion in a Vertical Circle</h4>
+        <h4>Example-7</h4>
         <p>
             A particle of mass $0.4\text{ kg}$ attached to a string of length $r = 0.8\text{ m}$ is whirled in a vertical circle. At the instant the string makes an angle $\theta = 60^\circ$ with the downward vertical (at point $D$), the speed of the particle is $v_D = 6.0\text{ m/s}$. (Take $g = 9.81\text{ m/s}^2$). Calculate:
             <br>(a) The tension $T_D$ in the string at point $D$.
@@ -298,7 +286,7 @@
     </div>
 
     <div class="example-box">
-        <h4>Problem 4: Resultant Acceleration in Non-Uniform Circular Motion</h4>
+        <h4>Example-8</h4>
         <p>
             A car travels around a circular track of radius $50\text{ m}$. At a certain instant, its speed is $15\text{ m/s}$ and it is uniformly increasing its speed at a rate of $3.0\text{ m/s}^2$. Determine:
             <br>(a) The centripetal (radial) acceleration $a_c$ at that instant.
@@ -319,9 +307,7 @@
             $$\tan\alpha = \frac{a_c}{a_t} = \frac{4.5}{3.0} = 1.5 \implies \alpha = \tan^{-1}(1.5) \approx \mathbf{56.3^\circ}$$
         </div>
     </div>
-<div class="section-header">
-        <h3>1. Motion in a Vertical Circle</h3>
-    </div>
+        <h4>1. Motion in a Vertical Circle</h4>
     <p>
         <strong>Motion in a vertical circle</strong> is a type of non-uniform circular motion in which a body of mass $m$ moves along a circular path of radius $r$ in a vertical plane under the influence of gravity. Unlike horizontal circular motion, the speed $v$ of the object is not constant: it decreases as the body rises (kinetic energy converts into gravitational potential energy) and increases as it descends.
     </p>
@@ -333,10 +319,7 @@
     </div>
     <img src="Screenshot_20261224-142107_2.png" alt="Figure 3.34: Motion in vertical circle" class="note-image">
 
-    <div class="section-header">
-        <h3>2. Key Derivations</h3>
-    </div>
-
+        <h4>2. Key Derivations</h4>
     <h4>(i) Tension at Any Point on the Circle ($T_D$)</h4>
     <p>
         Consider a particle of mass $m$ attached to a light inextensible string of length $r$, moving in a vertical circle about center $O$. At an arbitrary point $D$, let the string make an angle $\theta$ with the downward vertical $OC$, and let the instantaneous speed be $v_D$.
@@ -377,13 +360,10 @@
         $$v_{\text{bottom}} = \sqrt{5gr}$$
     </div>
     <p>At the horizontal position $B$ ($\Delta h = r$), conservation of energy gives $v_B = \sqrt{3gr}$.</p>
-
-    <div class="section-header">
-        <h3>3. Advanced Physics NECTA-Style Solved Problems</h3>
-    </div>
-
+    
+        <h4>Solved examples</h4>
     <div class="example-box">
-        <h4>Problem 1: Tension at Lowest and Highest Points</h4>
+        <h4>Example-1</h4>
         <p>
             A stone of mass $0.50\text{ kg}$ is tied to a string of length $1.0\text{ m}$ and whirled in a vertical circle. If the speed of the stone at the lowest point $C$ is $9.0\text{ m/s}$ (take $g = 9.81\text{ m/s}^2$), calculate:
             <br>(a) The tension in the string at the lowest point $C$.
@@ -407,7 +387,7 @@
     </div>
 
     <div class="example-box">
-        <h4>Problem 2: Tension at an Arbitrary Angle</h4>
+        <h4>Example-2</h4>
         <p>
             A small bob of mass $0.40\text{ kg}$ attached to a light string of length $0.80\text{ m}$ is whirled in a vertical circle. At the instant the string makes an angle $\theta = 60^\circ$ with the downward vertical (at point $D$), the speed of the bob is $6.0\text{ m/s}$. Calculate the tension $T_D$ in the string at this position. (Take $g = 9.81\text{ m/s}^2$).
         </p>
@@ -421,7 +401,7 @@
     </div>
 
     <div class="example-box">
-        <h4>Problem 3: Critical Velocity and Bucket of Water</h4>
+        <h4>Example-3</h4>
         <p>
             A bucket containing $2.5\text{ kg}$ of water is swung in a vertical circle of radius $1.2\text{ m}$ (take $g = 9.81\text{ m/s}^2$).
             <br>(a) What is the minimum speed required at the top of the circle so that no water spills out?
@@ -439,7 +419,7 @@
     </div>
 
     <div class="example-box">
-        <h4>Problem 4: Maximum Safe Speed at the Top of a Loop-the-Loop Track</h4>
+        <h4>Example-4</h4>
         <p>
             A small toy car of mass $0.25\text{ kg}$ travels along the inside of a smooth vertical circular loop of radius $0.50\text{ m}$. If its speed at the bottom of the loop is $6.0\text{ m/s}$ (take $g = 9.81\text{ m/s}^2$), determine:
             <br>(a) The speed of the car when it reaches the horizontal point $B$ ($\theta = 90^\circ$).
@@ -456,9 +436,7 @@
             $$N_B = \frac{mv_B^2}{r} = \frac{0.25 \times 26.19}{0.50} = \mathbf{13.10\text{ N}}$$
         </div>
     </div>
-    <div class="section-header">
-        <h3>Vehicle on a Level and Banked Curved Road</h3>
-    </div>
+        <h4>Vehicle on a Level and Banked Curved Road</h4>
     <p>
         When a vehicle negotiates a circular curve of radius $r$, a net inward centripetal force $\frac{mv^2}{r}$ is required to keep it on the curved path. On a level road, this force comes solely from lateral tire friction; on a banked road, both the horizontal component of the normal reaction and lateral friction cooperate to provide centripetal acceleration.
     </p>
@@ -533,13 +511,9 @@
     <div class="formula-box">
         $$\tan\theta = \frac{v^2}{rg} \implies v = \sqrt{rg\tan\theta}$$
     </div>
-
-    <div class="section-header">
-        <h3>2. Advanced Physics NECTA-Style Solved Problems</h3>
-    </div>
-
+        <h4>Solved examples </h4>
     <div class="example-box">
-        <h4>Problem 1: Toppling vs. Skidding on a Level Rough Curve</h4>
+        <h4>Example-1</h4>
         <p>
             A car of track width $a = 1.60\text{ m}$ and center of gravity height $h = 0.85\text{ m}$ rounds a level curve of radius $r = 75\text{ m}$. If the coefficient of static friction is $\mu = 0.65$ (take $g = 9.81\text{ m/s}^2$), determine:
             <br>(a) The maximum speed before skidding.
@@ -554,7 +528,7 @@
     </div>
 
     <div class="example-box">
-        <h4>Problem 2: Speed Range on a Banked Rough Highway Curve</h4>
+        <h4>Example-2</h4>
         <p>
             A highway curve of radius $120\text{ m}$ is banked at $\theta = 20^\circ$. The coefficient of static friction between tires and pavement is $\mu = 0.30$ (take $g = 9.81\text{ m/s}^2$). Calculate:
             <br>(a) The maximum safe speed $v_{\max}$.
@@ -569,7 +543,7 @@
     </div>
 
     <div class="example-box">
-        <h4>Problem 3: Optimal Banking Angle on a Frictionless Track</h4>
+        <h4>Example-3</h4>
         <p>
             A velodrome track has a circular curve of radius $45\text{ m}$ and is designed for cyclists traveling at $14\text{ m/s}$ without relying on friction (take $g = 9.81\text{ m/s}^2$). Calculate:
             <br>(a) The required banking angle $\theta$.
@@ -583,7 +557,7 @@
     </div>
 
     <div class="example-box">
-        <h4>Problem 4: Unbanked vs. Banked Speed Comparison</h4>
+        <h4>Example-4</h4>
         <p>
             A $1400\text{ kg}$ vehicle travels around a curve of radius $90\text{ m}$ where $\mu = 0.40$ (take $g = 9.81\text{ m/s}^2$). Find the percentage increase in maximum safe speed when the road is banked at $\theta = 15^\circ$ compared to a level road.
         </p>
@@ -595,19 +569,397 @@
             $$\text{Percentage increase} = \frac{25.95 - 18.76}{18.76} \times 100\% \approx \mathbf{38.3\%}$$
         </div>
     </div>
+        <h4>1. Cyclist on a Curved Rough Level Road</h4>
+    <p>
+        Unlike a four-wheeled car, a cyclist (or motorcyclist) cannot rely on a wide track to prevent overturning on a level curve. To maintain rotational stability, the rider leans inward toward the center of curvature at an angle $\theta$ to the vertical so that the line of action of the resultant ground reaction passes through the center of gravity $G$.
+    </p>
+    <div class="law-quote">
+        "A cyclist leans inward so that the torque due to weight about the contact point balances the torque due to the centripetal force."
+    </div>
+    <img src="Screenshot_20261225-100941.png" alt="Figure 3.38: Cyclist taking a corner" class="note-image">
 
-   
-   
-   
-   
-   
-   
-   
-   
-   
-   
-   
+    <h4>(i) Derivation of Maximum Speed Without Skidding / Toppling</h4>
+    <p>
+        Consider a cyclist and bicycle of total mass $m$ moving at speed $v$ around a horizontal circular curve of radius $r$, with center of gravity at height $h$ above the road and horizontal offset $a$ from the tire contact point.
+    </p>
+    <p>Resolving the ground reaction $R$ into vertical and horizontal components:</p>
+    <ul>
+        <li><strong>Vertical equilibrium:</strong> $R\cos\theta = mg$</li>
+        <li><strong>Horizontal centripetal force:</strong> $f = R\sin\theta = \frac{mv^2}{r}$</li>
+    </ul>
+    <p>Dividing the horizontal equation by the vertical equation gives the leaning angle condition:</p>
+    <div class="formula-box">
+        $$\tan\theta = \frac{f}{mg} = \frac{v^2}{rg}$$
+    </div>
+    <p>From the geometry of the right triangle in Figure 3.38, $\tan\theta = \frac{a}{h}$, so taking moments about the tire contact point also gives:</p>
+    <div class="formula-box">
+        $$mga = \frac{mv^2}{r}h \implies \frac{v^2}{rg} = \frac{a}{h}$$
+    </div>
+    <p>
+        If the coefficient of static friction between the tires and the road is $\mu$, the maximum available lateral friction before skidding is $f_{\max} = \mu mg$. Substituting $f_{\max} = \frac{mv_{\max}^2}{r}$ yields the maximum safe speed:
+    </p>
+    <div class="formula-box">
+        $$\mu mg = \frac{mv_{\max}^2}{r} \implies v_{\max} = \sqrt{\mu rg}$$
+    </div>
+    <p>
+        Thus, the cyclist can safely corner without skidding up to $v_{\max} = \sqrt{\mu rg}$, provided they lean at $\tan\theta = \frac{v^2}{rg} \le \mu$.
+    </p>
 
+        <h4>Applications of Uniform Circular Motion</h4>
+    <ol>
+        <li><strong>Banking of Roads and Railway Tracks:</strong> Curves on highways and railways are banked so the normal reaction supplies part of the centripetal force, reducing tire wear, flange friction, and skidding risk.</li>
+        <li><strong>Centrifuges and Cream Separators:</strong> High-speed circular rotation creates strong outward inertial effects relative to the rotating frame, separating denser particles or liquids (such as blood components or cream) from lighter ones.</li>
+        <li><strong>Satellite and Planetary Orbits:</strong> Gravitational attraction acts radially inward as the centripetal force keeping artificial satellites and planets in curved orbital paths.</li>
+        <li><strong>Governors and Rotating Machinery (e.g., Watt Governor / Flywheels):</strong> Rotational speed regulates mechanical valves or stores rotational kinetic energy to smooth out torque fluctuations in engines.</li>
+    </ol>
+
+        <h4>Solved examples </h4>
+
+    <div class="example-box">
+        <h4>Example-1</h4>
+        <p>
+            A cyclist negotiates a level circular curve of radius $36\text{ m}$. If the coefficient of static friction between the tires and the road is $\mu = 0.45$ (take $g = 9.81\text{ m/s}^2$), calculate:
+            <br>(a) The maximum speed before skidding.
+            <br>(b) The angle $\theta$ to the vertical at which the cyclist must lean at this maximum speed.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <div class="formula-box">
+            $$v_{\max} = \sqrt{\mu rg} = \sqrt{0.45 \times 36 \times 9.81} \approx \mathbf{12.6\text{ m/s}}$$
+        </div>
+        <div class="formula-box">
+            $$\tan\theta = \frac{v_{\max}^2}{rg} = \mu = 0.45 \implies \theta = \tan^{-1}(0.45) \approx \mathbf{24.2^\circ}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Example-2</h4>
+        <p>
+            A motorcyclist and machine of combined mass $210\text{ kg}$ travel at $18\text{ m/s}$ around a horizontal curve of radius $65\text{ m}$. If the center of gravity is $0.95\text{ m}$ above the ground, determine:
+            <br>(a) The required lateral frictional force.
+            <br>(b) The horizontal distance $a$ between the contact line and the center of gravity.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <div class="formula-box">
+            $$f = \frac{mv^2}{r} = \frac{210 \times 18^2}{65} \approx \mathbf{1046.8\text{ N}}$$
+        </div>
+        <div class="formula-box">
+            $$a = h\tan\theta = h\left(\frac{v^2}{rg}\right) = 0.95 \times \frac{18^2}{65 \times 9.81} \approx \mathbf{0.48\text{ m}}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Example-3</h4>
+        <p>
+            A centrifuge rotor spins test tubes at a radial distance of $0.12\text{ m}$ from the axis. Calculate the rotational frequency in revolutions per minute required to achieve a centripetal acceleration of $500g$ (take $g = 9.81\text{ m/s}^2$).
+        </p>
+        <p><strong>Solution:</strong></p>
+        <div class="formula-box">
+            $$a_c = 500 \times 9.81 = 4905\text{ m/s}^2$$
+            $$\omega = \sqrt{\frac{a_c}{r}} = \sqrt{\frac{4905}{0.12}} \approx 202.2\text{ rad/s}$$
+        </div>
+        <div class="formula-box">
+            $$N = \frac{\omega}{2\pi} \times 60 = \frac{202.2}{2\pi} \times 60 \approx \mathbf{1931\text{ rpm}}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Example-4</h4>
+        <p>
+            A communications satellite orbits Earth in a circular path of radius $4.22 \times 10^7\text{ m}$ with a period of $24\text{ hours}$. Determine:
+            <br>(a) Its orbital linear speed.
+            <br>(b) Its centripetal acceleration.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <p>Given $T = 24 \times 3600 = 86400\text{ s}$:</p>
+        <div class="formula-box">
+            $$v = \frac{2\pi r}{T} = \frac{2\pi(4.22 \times 10^7)}{86400} \approx \mathbf{3.07 \times 10^3\text{ m/s}}$$
+        </div>
+        <div class="formula-box">
+            $$a_c = \frac{v^2}{r} = \frac{(3.07 \times 10^3)^2}{4.22 \times 10^7} \approx \mathbf{0.223\text{ m/s}^2}$$
+        </div>
+    </div>
+   
+    <div class="section-header">
+        <h3>3.5:Gravitation</h3>
+    </div>
+    <p>
+        <strong>Gravitation</strong> is the fundamental attractive interaction that exists between any two bodies possessing mass. On Earth, gravity manifests as the downward pull that gives objects weight ($W = mg$) and keeps the atmosphere, oceans, and moons bound to the planet; across astronomy, it governs planetary orbits, stellar formation, and galactic structure.
+    </p>
+    <div class="law-quote">
+        "Every particle of matter attracts every other particle with a central force directed along the line joining their centers."
+    </div>
+
+        <h4>2. Kepler's Laws of Planetary Motion</h4>
+    <p>
+        Johannes Kepler formulated three empirical laws describing the motion of planets around the Sun. In Advanced Physics, these laws are derived from central-force mechanics under the inverse-square gravitational field.
+    </p>
+
+    <h4>(i) Derivation of Kepler's First Law (Law of Orbits)</h4>
+<p><em>Statement:</em> Each planet moves in an elliptical orbit with the Sun at one focus.</p>
+<div class="formula-box">
+    $$L = mr^2\dot{\phi} \implies \frac{d^2u}{d\phi^2} + u = \frac{mk}{L^2} \quad \left(u = \frac{1}{r},\; k = GMm\right)$$
+</div>
+<p>Solving as a shifted cosine gives the polar orbit equation with eccentricity $e$ and semi-latus rectum $p = \frac{L^2}{mk}$:</p>
+<div class="formula-box">
+    $$r = \frac{p}{1 + e\cos\phi} \implies r = p - ex \quad (x = r\cos\phi)$$
+</div>
+<p>Squaring with $r^2 = x^2 + y^2$ and completing the square for $0 \le e &lt; 1$ yields an ellipse centered at distance $ae$ from the Sun (a focus):</p>
+<div class="formula-box">
+    $$\frac{(x + ae)^2}{a^2} + \frac{y^2}{b^2} = 1, \qquad r_{\text{peri}} = a(1-e), \quad r_{\text{aphe}} = a(1+e)$$
+</div>
+
+    <img src="Screenshot_20261225-114130.png" alt="Figure 3.41: Orbit of a planet" class="note-image">
+
+    <h4>(ii) Derivation of Kepler's Second Law (Law of Areas)</h4>
+    <p>
+        <em>Statement:</em> The radius vector drawn from the Sun to a planet sweeps out equal areas in equal intervals of time.
+    </p>
+    <p>
+        A planet speeds up near the Sun and slows down farther away so that the area swept per unit time stays constant.
+    </p>
+
+    <p><strong>1. Area Swept in a Small Time $dt$</strong></p>
+    <p>
+        As the planet turns through a small angle $d\theta$, the arc length is $r\,d\theta$. Approximating the swept sector as a thin triangle of height $r$ and base $r\,d\theta$ (any change in $r$ is a negligible second-order sliver):
+    </p>
+    <div class="formula-box">
+        $$dA = \frac{1}{2}r(r\,d\theta) = \frac{1}{2}r^2\,d\theta$$
+    </div>
+
+    <p><strong>2. Areal Velocity</strong></p>
+    <p>
+        Dividing by $dt$ and substituting $\omega = \frac{d\theta}{dt}$:
+    </p>
+    <div class="formula-box">
+        $$\frac{dA}{dt} = \frac{1}{2}r^2\omega$$
+    </div>
+
+    <p><strong>3. Why $r^2\omega$ Is Constant</strong></p>
+    <p>
+        For angular momentum $\mathbf{L} = \mathbf{r} \times m\mathbf{v}$, differentiating with respect to time gives:
+    </p>
+    <div class="formula-box">
+        $$\frac{d\mathbf{L}}{dt} = \mathbf{v} \times m\mathbf{v} + \mathbf{r} \times \mathbf{F}$$
+    </div>
+    <p>
+        Here $\mathbf{v} \times m\mathbf{v} = \mathbf{0}$ (parallel vectors), and $\mathbf{r} \times \mathbf{F} = \mathbf{0}$ because gravity acts radially along the line to the Sun. Therefore $\mathbf{L}$ is conserved. Since only the transverse component $v_\perp = r\omega$ contributes to the magnitude:
+    </p>
+    <div class="formula-box">
+        $$L = mr(r\omega) = mr^2\omega = \text{constant}$$
+    </div>
+
+    <p><strong>4. Equal Areas in Equal Times</strong></p>
+    <div class="formula-box">
+        $$\frac{dA}{dt} = \frac{L}{2m} = \text{constant} \implies A = \frac{L}{2m}\Delta t$$
+    </div>
+    <p>
+        In Figure 3.42, sectors $A$, $B$, and $C$ cover equal areas in equal times: closer to the Sun (smaller $r$), the planet sweeps a wider angle (faster); farther away (larger $r$), it sweeps a narrower angle (slower). At perihelion and aphelion, velocity is purely perpendicular to $\mathbf{r}$, giving $r_1 v_1 = r_2 v_2$.
+    </p>
+    <img src="Screenshot_20261225-114205.png" alt="Figure 3.42: Equal areas over equal times" class="note-image">
+    <h4>(iii) Derivation of Kepler's Third Law (Harmonic Law)</h4>
+    <p>
+        <em>Statement:</em> The square of a planet's orbital period $T$ is directly proportional to the cube of the semi-major axis $a$ of its elliptical orbit.
+    </p>
+    <p>
+        For a circular orbit of radius $R$ around a Sun of mass $M_s$, gravitational attraction provides the centripetal force:
+    </p>
+    <div class="formula-box">
+        $$\frac{GM_s m_p}{R^2} = m_p\omega^2 R = m_p\left(\frac{2\pi}{T}\right)^2 R$$
+    </div>
+    <p>Rearranging for $T^2$ gives:</p>
+    <div class="formula-box">
+        $$T^2 = \left(\frac{4\pi^2}{GM_s}\right)R^3$$
+    </div>
+    <p>
+        For an ellipse of semi-major axis $a$ and semi-minor axis $b$, the total area is $A = \pi ab$. Equating $\frac{A}{T} = \frac{dA}{dt} = \frac{L}{2m}$ with $L = \sqrt{GM_s m a}$ confirms that $T^2 = \frac{4\pi^2}{GM_s}a^3$, so $T^2 \propto a^3$.
+    </p>
+
+        <h4>3. Newton's Law of Universal Gravitation</h4>
+    <p>
+        Every point mass attracts every other point mass by a force acting along the line intersecting both points. The magnitude of the force is directly proportional to the product of their masses and inversely proportional to the square of the distance between them.
+    </p>
+    <img src="Screenshot_20261225-114240.png" alt="Figure 3.43: Mutual gravitation force" class="note-image">
+
+    <h4>(i) Derivation of Newton's Law of Universal Gravitation</h4>
+    <p>
+        From Kepler's third law, the centripetal acceleration of a planet in a circular orbit of radius $R$ is:
+    </p>
+    <div class="formula-box">
+        $$a_c = \omega^2 R = \left(\frac{2\pi}{T}\right)^2 R = \frac{4\pi^2 R}{T^2}$$
+    </div>
+    <p>Since $T^2 = k R^3$ (where $k$ is Kepler's constant), substituting $T^2$ yields:</p>
+    <div class="formula-box">
+        $$a_c = \frac{4\pi^2}{k}\,\frac{1}{R^2} \propto \frac{1}{R^2}$$
+    </div>
+    <p>
+        By Newton's second law, the force on the planet of mass $m_p$ is $F = m_p a_c \propto \frac{m_p}{R^2}$. By Newton's third law, the mutual gravitational force is symmetric in the two interacting masses ($m_1$ and $m_2$), introducing the universal gravitational constant $G$:
+    </p>
+    <div class="formula-box">
+        $$F = G\frac{m_1 m_2}{r^2}$$
+    </div>
+
+        <h4>4. Kepler's Third Law and Newton's Law of Universal Gravitation</h4>
+    <p>
+        Combining both laws links orbital kinematics directly to celestial masses. For two bodies orbiting their common center of mass (total mass $M + m$), the exact harmonic relation is:
+    </p>
+    <div class="formula-box">
+        $$T^2 = \frac{4\pi^2 a^3}{G(M + m)}$$
+    </div>
+    <p>
+        When the central body is much more massive than the orbiting body ($M \gg m$), this simplifies to $T^2 = \frac{4\pi^2}{GM}a^3$. Thus, measuring $T$ and $a$ for planets or moons allows direct determination of the mass of the Sun, planets, or exoplanet host stars.
+    </p>
+    <img src="Screenshot_20261225-114311.png" alt="Figure 3.44: Planetary orbit around the sun" class="note-image">
+
+        <h4>5. Solved examples</h4>
+
+    <div class="example-box">
+        <h4>Example-1</h4>
+        <p>
+            Given that Earth orbits the Sun at an average distance of $1.496 \times 10^{11}\text{ m}$ with a sidereal period of $365.25\text{ days}$, and $G = 6.67 \times 10^{-11}\text{ N}\cdot\text{m}^2/\text{kg}^2$, calculate the mass of the Sun.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <p>Convert period to seconds: $T = 365.25 \times 86400 = 3.1558 \times 10^7\text{ s}$.</p>
+        <div class="formula-box">
+            $$M_s = \frac{4\pi^2 R^3}{G T^2} = \frac{4\pi^2 (1.496 \times 10^{11})^3}{(6.67 \times 10^{-11})(3.1558 \times 10^7)^2} \approx \mathbf{1.99 \times 10^{30}\text{ kg}}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Example-2</h4>
+        <p>
+            A planet has a semi-major axis of $4.0\text{ AU}$. Calculate its orbital period in Earth years, and determine its ratio of orbital speed at perihelion to aphelion if its eccentricity is $e = 0.25$.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <div class="formula-box">
+            $$T = a^{3/2} = (4.0)^{3/2} = \mathbf{8.0\text{ years}}$$
+        </div>
+        <p>Using $r_p = a(1 - e)$ and $r_a = a(1 + e)$ with conservation of angular momentum ($r_p v_p = r_a v_a$):</p>
+        <div class="formula-box">
+            $$\frac{v_p}{v_a} = \frac{r_a}{r_p} = \frac{1 + e}{1 - e} = \frac{1.25}{0.75} = \mathbf{1.67}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Example-3</h4>
+        <p>
+            A neutron star has a mass of $1.5 \times 1.99 \times 10^{30}\text{ kg}$ and a radius of $1.2 \times 10^4\text{ m}$. Using $G = 6.67 \times 10^{-11}\text{ N}\cdot\text{m}^2/\text{kg}^2$, calculate:
+            <br>(a) The surface gravitational acceleration $g_s$.
+            <br>(b) The escape speed $v_e$ from its surface.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <div class="formula-box">
+            $$g_s = \frac{GM}{R^2} = \frac{(6.67 \times 10^{-11})(2.985 \times 10^{30})}{(1.2 \times 10^4)^2} \approx \mathbf{1.38 \times 10^{12}\text{ m/s}^2}$$
+            $$v_e = \sqrt{\frac{2GM}{R}} = \sqrt{2 g_s R} = \sqrt{2(1.38 \times 10^{12})(1.2 \times 10^4)} \approx \mathbf{1.82 \times 10^8\text{ m/s}}$$
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h4>Example-4</h4>
+        <p>
+            Two stars in a binary system orbit their common center of mass with a separation of $a = 2.0 \times 10^{11}\text{ m}$ and an orbital period of $T = 1.50 \times 10^7\text{ s}$. Calculate the sum of their masses $(M_1 + M_2)$ using $G = 6.67 \times 10^{-11}\text{ N}\cdot\text{m}^2/\text{kg}^2$.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <div class="formula-box">
+            $$M_1 + M_2 = \frac{4\pi^2 a^3}{G T^2} = \frac{4\pi^2 (2.0 \times 10^{11})^3}{(6.67 \times 10^{-11})(1.50 \times 10^7)^2} \approx \mathbf{2.10 \times 10^{31}\text{ kg}}$$
+        </div>
+    </div>
+
+        <h4>Acceleration Due to Gravity</h4>
+    <p>
+        <strong>Acceleration due to gravity ($g$)</strong> is the acceleration acquired by a body falling freely under the gravitational attraction of the Earth (in the absence of air resistance). Near the Earth's surface its standard value is approximately $9.81\text{ m/s}^2$, directed radially toward the Earth's center.
+    </p>
+    <div class="law-quote">
+        "In a uniform gravitational field, free-fall acceleration is independent of the falling body's mass."
+    </div>
+        <h4>2. Expressions for g, Mass of the Earth, and Density of the Earth</h4>
+    <p>
+        Consider a body of mass $m$ placed on the surface of a spherical Earth of mass $m_e$ and radius $r_e$. By Newton's law of universal gravitation, the gravitational pull equals the weight $mg$:
+    </p>
+    <img src="Screenshot_20261225-154637.png" alt="Figure 3.46: A body placed on the surface of the earth" class="note-image">
+
+    <h4>(i) Expression for Acceleration Due to Gravity ($g$)</h4>
+    <div class="formula-box">
+        $$mg = \frac{G m_e m}{r_e^2} \implies g = \frac{G m_e}{r_e^2}$$
+    </div>
+
+    <h4>(ii) Expression for Mass of the Earth ($m_e$)</h4>
+    <p>Rearranging the surface gravity relation for $m_e$:</p>
+    <div class="formula-box">
+        $$m_e = \frac{g r_e^2}{G}$$
+    </div>
+
+    <h4>(iii) Expression for Mean Density of the Earth ($\rho$)</h4>
+    <p>
+        Approximating the Earth as a uniform sphere of volume $V = \frac{4}{3}\pi r_e^3$, its mean density $\rho = \frac{m_e}{V}$ is:
+    </p>
+    <div class="formula-box">
+        $$\rho = \frac{g r_e^2 / G}{\frac{4}{3}\pi r_e^3} = \frac{3g}{4\pi G r_e}$$
+    </div>
+        <h4>3. Variation of Acceleration Due to Gravity</h4>
+
+    <h4>(i) Variation of g with Altitude ($h$)</h4>
+    <p>
+        At a height $h$ above the Earth's surface, the distance from the Earth's center is $R = r_e + h$. The gravitational acceleration $g'$ is:
+    </p>
+    <img src="Screenshot_20261225-154714.png" alt="Figure 3.47: Value of g above the earth's surface" class="note-image">
+    <div class="formula-box">
+        $$g' = \frac{G m_e}{(r_e + h)^2} = g\left(1 + \frac{h}{r_e}\right)^{-2}$$
+    </div>
+    <p>For small altitudes ($h \ll r_e$), binomial expansion gives the linear approximation:</p>
+    <div class="formula-box">
+        $$g' \approx g\left(1 - \frac{2h}{r_e}\right)$$
+    </div>
+
+    <h4>(ii) Variation of g with Depth ($d$)</h4>
+    <p>
+        At a depth $d$ below the Earth's surface, the distance from the center is $R = r_e - d$. Assuming uniform density $\rho$, only the inner sphere of radius $R$ exerts a net gravitational pull (the outer spherical shell contributes zero net force):
+    </p>
+    <img src="Screenshot_20261225-154754.png" alt="Figure 3.48: Variation of g with depth" class="note-image">
+    <div class="formula-box">
+        $$g'' = \frac{4}{3}\pi G \rho (r_e - d) = g\left(1 - \frac{d}{r_e}\right)$$
+    </div>
+    <p>
+        Thus $g''$ decreases linearly with depth to zero at the center ($d = r_e$). Outside the surface ($R &gt; r_e$), $g'$ falls off as $\frac{1}{R^2}$:
+    </p>
+    <img src="Screenshot_20261225-154827.png" alt="Figure 3.49: Variation of g inside and outside the earth's surface" class="note-image">
+
+    <h4>(iii) Variation of g with Latitude ($\theta$)</h4>
+    <p>
+        Because the Earth rotates about its polar axis with angular speed $\omega$, a body at latitude $\theta$ moves in a horizontal circle of radius $r = r_e\cos\theta$. The outward centrifugal effect in the rotating frame reduces apparent gravity to $g'$:
+    </p>
+    <img src="Screenshot_20261225-154908.png" alt="Figure 3.50: Effect of earth's rotation on the value of g" class="note-image">
+    <div class="formula-box">
+        $$g' = g - r_e \omega^2 \cos^2\theta$$
+    </div>
+    <p>
+        At the <strong>poles</strong> ($\theta = 90^\circ$), $\cos\theta = 0$, so $g' = g$ (maximum). At the <strong>equator</strong> ($\theta = 0^\circ$), $\cos\theta = 1$, so $g' = g - r_e\omega^2$ (minimum). Polar flattening also reinforces this difference because $r_e$ is smaller at the poles than at the equator.
+    </p>
+
+        <h4>Solved examples</h4>
+    <div class="example-box">
+        <h4>Example-1</h4>
+        <p>
+            Given $g = 9.81\text{ m/s}^2$, $r_e = 6.37 \times 10^6\text{ m}$, and $G = 6.67 \times 10^{-11}\text{ N}\cdot\text{m}^2/\text{kg}^2$, calculate:
+            <br>(a) The mass of the Earth.
+            <br>(b) The mean density of the Earth.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <div class="formula-box">
+            $$m_e = \frac{g r_e^2}{G} = \frac{9.81 \times (6.37 \times 10^6)^2}{6.67 \times 10^{-11}} \approx \mathbf{5.97 \times 10^{24}\text{ kg}}$$
+            $$\rho = \frac{3g}{4\pi G r_e} = \frac{3 \times 9.81}{4\pi (6.67 \times 10^{-11})(6.37 \times 10^6)} \approx \mathbf{5.51 \times 10^3\text{ kg/m}^3}$$
+        </div>
+    </div>
+    <div class="example-box">
+        <h4>Example-2</h4>
+        <p>
+            Taking Earth's radius as $6370\text{ km}$, estimate the altitude $h$ above the surface at which the acceleration due to gravity decreases by $2.0\%$.
+        </p>
+        <p><strong>Solution:</strong></p>
+        <p>Using $g' = 0.98g$ in the small-altitude approximation $g' \approx g\left(1 - \frac{2h}{r_e}\right)$:</p>
+        <div class="formula-box">
+            $$0.98 = 1 - \frac{2h}{r_e} \implies \frac{2h}{r_e} = 0.02 \implies h = 0.01\,r_e = \mathbf{63.7\text{ km}}$$
+        </div>
+    </div>
 
 
 
