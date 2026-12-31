@@ -585,3 +585,13 @@ mjx-container *,
 @media print {
     .notes-container .example-box { break-inside: auto; }
 }
+/* Stop boxes inside boxes from splitting into columns again */
+.notes-container .notes-container {
+    column-count: auto !important;
+    column-rule: none !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+}
