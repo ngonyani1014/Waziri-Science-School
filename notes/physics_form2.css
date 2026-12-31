@@ -541,3 +541,47 @@ mjx-container *,
         -webkit-font-smoothing: antialiased;
     }
 }
+/* Two columns */
+.notes-container {
+    column-count: 2;
+    column-gap: 16px;
+    column-rule: 1px solid #ccc;
+    max-width: none;
+    padding: 12px;
+}
+.topic-header { column-span: all; }
+.notes-container p,
+.notes-container ul,
+.notes-container ol { font-size: 13px; }
+.notes-container ul,
+.notes-container ol { padding-left: 16px; }
+.notes-container .example-box { padding: 8px; }
+
+/* Fit tables */
+.notes-container .matching-table {
+    display: table;
+    table-layout: fixed;
+    font-size: 11px;
+}
+.notes-container .matching-table th,
+.notes-container .matching-table td {
+    padding: 3px;
+    overflow-wrap: anywhere;
+}
+
+/* Fit equations */
+.notes-container .formula-box { padding: 6px; }
+.notes-container mjx-container {
+    display: inline-block;
+    max-width: 100%;
+    font-size: 85% !important;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+.notes-container mjx-container[display="true"] {
+    display: block;
+}
+
+@media print {
+    .notes-container .example-box { break-inside: auto; }
+}
