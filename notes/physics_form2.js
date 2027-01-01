@@ -329,3 +329,22 @@ window.printSelectedTopic = function() {
     }
     window.print();
 };
+async function fitEquations() {
+    await waitForMathJax(15000);
+    await window.MathJax?.startup?.promise;
+
+    document.querySelectorAll('mjx-container[display="true"] > svg')
+        .forEach(svg => {
+            const natural = svg.getAttribute('width'); // full size
+            const set = (name, value) =>
+                svg.style.setProperty(name, value, 'important');
+
+            svg.parentElement.style.setProperty('display', 'block', 'important');
+            set('display', 'block');
+            set('margin', '0 auto');
+            set('width', '100%');
+            set('max-width', natural);
+            set('height', 'auto');
+        });
+}
+window.addEventListener('load', fitEquations);
