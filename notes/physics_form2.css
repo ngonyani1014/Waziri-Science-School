@@ -666,3 +666,14 @@ mjx-container *,
     width: 100% !important;
     overflow: visible !important;
 }
+/* Thinner equations */
+mjx-container svg * {
+    stroke: none !important;
+    stroke-width: 0 !important;
+}
+
+/* Keep heading colours in the PDF */
+.topic-header, .section-header, .example-box {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+}
