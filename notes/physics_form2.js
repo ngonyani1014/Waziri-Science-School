@@ -142,22 +142,11 @@ function ensureFastPrintStyles() {
             .topic-action-row,
             .solution-toggle,
             .toggle-sol-btn,
-            .quick-print-btn,
-            .notes-container.print-hidden {
+            .quick-print-btn {
                 display: none !important;
             }
-            body, .notes-container {
-                width: 100% !important;
-                max-width: 100% !important;
-                margin: 0 !important;
-                padding: 0 !important;
-                box-shadow: none !important;
-            }
-            img, svg, mjx-container {
-                max-width: 100% !important;
-                height: auto !important;
-                break-inside: avoid;
-                page-break-inside: avoid;
+            .notes-container.print-hidden {
+                display: none !important;
             }
             mjx-container,
             mjx-container * {
@@ -168,46 +157,28 @@ function ensureFastPrintStyles() {
     document.head.appendChild(style);
 }
 
-function runNativePrintWithCleanup(button, cleanupFn) {
+// Fast native print (instant, crisp MathJax SVG, no DOM cloning or html2canvas)
+window.quickPrintNotes = function quickPrintNotes(button) {
+    ensureFastPrintStyles();
     const oldHTML = button ? button.innerHTML : '';
     if (button) {
         button.disabled = true;
         button.textContent = 'Opening...';
     }
 
-    let cleaned = false;
-    const finish = () => {
-        if (cleaned) return;
-        cleaned = true;
-        window.removeEventListener('afterprint', finish);
+    const restore = setSolutionsOpen(document, true);
+
+    requestAnimationFrame(() => {
         try {
-            cleanupFn();
+            window.print();
         } finally {
+            restore();
             if (button) {
                 button.disabled = false;
                 button.innerHTML = oldHTML;
             }
         }
-    };
-
-    window.addEventListener('afterprint', finish, { once: true });
-
-    setTimeout(() => {
-        try {
-            window.print();
-        } catch (_) {
-            finish();
-        }
-        setTimeout(finish, 15000);
-    }, 60);
-}
-
-window.quickPrintNotes = function quickPrintNotes(button) {
-    ensureFastPrintStyles();
-    const totalSolutions = document.querySelectorAll('.solution-content, .solution-box').length;
-    const restoreSolutions = totalSolutions <= 25 ? setSolutionsOpen(document, true) : () => {};
-
-    runNativePrintWithCleanup(button, restoreSolutions);
+    });
 };
 
 window.setPrintTopic = function setPrintTopic(topic) {
@@ -226,20 +197,20 @@ window.printSelectedTopic = function printSelectedTopic(button) {
         return;
     }
 
-    let targetContainer = null;
     const hiddenContainers = [];
 
     if (choice !== 'all') {
-        const code = choice.toUpperCase();
+        const code = choice.toUpperCase(); // e.g. TOPIC-05
         const targetHeading = Array.from(document.querySelectorAll('.topic-header h2'))
             .find((h) => h.textContent.toUpperCase().includes(code));
 
-        targetContainer = targetHeading ? targetHeading.closest('.notes-container') : null;
+        const targetContainer = targetHeading ? targetHeading.closest('.notes-container') : null;
         if (!targetContainer) {
             alert(code + ' was not found.');
             return;
         }
 
+        // Hide unselected topics with CSS instead of cloning the whole page
         containers.forEach((c) => {
             if (c !== targetContainer) {
                 c.classList.add('print-hidden');
@@ -248,13 +219,30 @@ window.printSelectedTopic = function printSelectedTopic(button) {
         });
     }
 
-    const scope = targetContainer || document;
-    const solCount = scope.querySelectorAll('.solution-content, .solution-box').length;
-    const restoreSolutions = solCount <= 25 ? setSolutionsOpen(scope, true) : () => {};
+    const oldHTML = button ? button.innerHTML : '';
+    if (button) {
+        button.disabled = true;
+        button.textContent = 'Opening...';
+    }
 
-    runNativePrintWithCleanup(button, () => {
-        restoreSolutions();
-        hiddenContainers.forEach((c) => c.classList.remove('print-hidden'));
+    const scope =
+        choice === 'all'
+            ? document
+            : containers.find((c) => !c.classList.contains('print-hidden')) || document;
+    const restoreSolutions = setSolutionsOpen(scope, true);
+
+    // Let browser paint button state once, then open print/Save-as-PDF immediately
+    requestAnimationFrame(() => {
+        try {
+            window.print();
+        } finally {
+            restoreSolutions();
+            hiddenContainers.forEach((c) => c.classList.remove('print-hidden'));
+            if (button) {
+                button.disabled = false;
+                button.innerHTML = oldHTML;
+            }
+        }
     });
 };
 
@@ -303,14 +291,41 @@ document.addEventListener('DOMContentLoaded', () => {
                     }
                 });
 
-                const solCount = container.querySelectorAll('.solution-content, .solution-box').length;
-                const restoreSolutions = solCount <= 25 ? setSolutionsOpen(container, true) : () => {};
-
-                runNativePrintWithCleanup(btn, () => {
-                    restoreSolutions();
-                    hidden.forEach((c) => c.classList.remove('print-hidden'));
+                const restoreSolutions = setSolutionsOpen(container, true);
+                requestAnimationFrame(() => {
+                    try {
+                        window.print();
+                    } finally {
+                        restoreSolutions();
+                        hidden.forEach((c) => c.classList.remove('print-hidden'));
+                    }
                 });
             });
         }
     });
 });
+window.printSelectedTopic = function() {
+    document.querySelectorAll('.print-hide')
+        .forEach(el => el.classList.remove('print-hide'));
+    
+    const choice = document.getElementById('topicPrintSelect').value;
+    
+    if (choice !== 'all') {
+        const code = choice.match(/0[57]/)[0];
+        const heading = Array.from(document.querySelectorAll('.topic-header h2'))
+            .find(h => h.textContent.includes('TOPIC-' + code));
+        if (!heading) return alert('Topic not found');
+        
+        let el = heading.closest('.notes-container');
+        setSolutionsOpen(el, true);
+        while (el !== document.body) {
+            Array.from(el.parentElement.children).forEach(other => {
+                if (other !== el && other.id !== 'MJX-SVG-global-cache') {
+                    other.classList.add('print-hide');
+                }
+            });
+            el = el.parentElement;
+        }
+    }
+    window.print();
+};
