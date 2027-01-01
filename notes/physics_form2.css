@@ -677,3 +677,16 @@ mjx-container svg * {
     -webkit-print-color-adjust: exact !important;
     print-color-adjust: exact !important;
 }
+/* Footer spans both columns */
+.notes-container .footer-credit {
+    column-span: all;
+    -webkit-column-span: all;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin: 16px 0;
+    break-inside: avoid;
+}
+@media print {
+    .print-hide { display: none !important; }
+}
